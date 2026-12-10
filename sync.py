@@ -12,8 +12,10 @@ from xml.sax.saxutils import escape
 from email.utils import format_datetime
 from datetime import datetime, timezone
 
-repo = sys.argv[1]
-raw_files = sys.argv[2:]
+args = [a for a in sys.argv[1:] if a != "--feed-only"]
+feed_only = "--feed-only" in sys.argv
+repo = args[0]
+raw_files = args[1:]
 
 bm_path = os.path.join(repo, "bookmarks.json")
 data = json.load(open(bm_path)) if os.path.exists(bm_path) else {"items": []}
@@ -44,8 +46,9 @@ for f in raw_files:
 
 data["items"].sort(key=lambda x: x.get("saved_at", ""), reverse=True)
 data["count"] = len(data["items"])
-data["generated_at"] = datetime.now(timezone.utc).isoformat()
-json.dump(data, open(bm_path, "w"), ensure_ascii=False, indent=1)
+if not feed_only:
+    data["generated_at"] = datetime.now(timezone.utc).isoformat()
+    json.dump(data, open(bm_path, "w"), ensure_ascii=False, indent=1)
 
 # Single monitoring feed: newest 50 non-deleted imports, real saved dates.
 items = [it for it in data["items"] if it.get("status") != "deleted"][:50]
