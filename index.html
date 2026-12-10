@@ -48,6 +48,9 @@
   <span id="msg"></span>
 </header>
 <div id="settings" style="display:none;background:#fff;border-bottom:1px solid #ddd;padding:12px 16px">
+  <label>使用者設定檔 <select id="profileSel"></select></label>
+  <button id="profileAdd">新增設定檔</button>
+  <button id="profileDel">刪除設定檔</button><br><br>
   <label>Facebook 帳號名稱 <input id="fbAccount" placeholder="例如 J.J. Wang"></label><br><br>
   <label>資料來源 GitHub 帳號 <input id="ghOwner"></label>
   <label>Repo <input id="ghRepo"></label><br><br>
@@ -80,10 +83,26 @@ const dataUrl = () => "https://raw.githubusercontent.com/" + settings.owner + "/
 const apiUrl  = f => "https://api.github.com/repos/" + settings.owner + "/" + settings.repo + "/contents/" + f;
 let items = [], filter = "inbox";
 const selected = new Set();
-const overlay = JSON.parse(localStorage.getItem("fbsaver-overlay") || "{}");
+// Overlay (local edits) is kept per data source so accounts don't mix.
+let overlay = {};
+function loadOverlay(){
+  const all = JSON.parse(localStorage.getItem("fbsaver-overlay") || "{}");
+  const key = settings.owner + "/" + settings.repo;
+  overlay = all[key] || (all.__flat ? {} : {});
+  if(!all[key] && Object.keys(all).length && !all.__flat){
+    // migrate pre-profile overlay to the current account
+    overlay = all; all[key] = all; all.__flat = 1;
+    localStorage.setItem("fbsaver-overlay", JSON.stringify(all));
+  }
+}
+loadOverlay();
 const $ = s => document.querySelector(s);
 
-function saveOverlay(){ localStorage.setItem("fbsaver-overlay", JSON.stringify(overlay)); }
+function saveOverlay(){
+  const all = JSON.parse(localStorage.getItem("fbsaver-overlay") || "{}");
+  all[settings.owner + "/" + settings.repo] = overlay;
+  localStorage.setItem("fbsaver-overlay", JSON.stringify(all));
+}
 function merged(){ return items.map(it => ({...it, ...(overlay[it.id]||{})})); }
 function visible(){
   const q = $("#q").value.trim().toLowerCase();
@@ -283,6 +302,63 @@ document.querySelectorAll("[data-f]").forEach(b => b.onclick = () => {
 $("#q").oninput = render;
 $("#sync").onclick = load;
 
+// --- User profiles: switch accounts by switching data source + token ---
+function getProfiles(){
+  let ps = JSON.parse(localStorage.getItem("fbsaver-profiles") || "null");
+  if(!ps){ ps = [{...settings}]; localStorage.setItem("fbsaver-profiles", JSON.stringify(ps)); }
+  return ps;
+}
+function profileName(pr){ return pr.fbAccount || (pr.owner + "/" + pr.repo); }
+function renderProfiles(){
+  const ps = getProfiles(); const sel = $("#profileSel"); sel.innerHTML = "";
+  ps.forEach((pr, i) => {
+    const o = document.createElement("option");
+    o.value = i; o.textContent = profileName(pr);
+    if(profileName(pr) === profileName(settings)) o.selected = true;
+    sel.append(o);
+  });
+}
+function applySettingsToForm(){
+  $("#fbAccount").value = settings.fbAccount;
+  $("#ghOwner").value = settings.owner;
+  $("#ghRepo").value = settings.repo;
+  $("#syncMin").value = settings.syncMin;
+  $("#ghToken").value = settings.token;
+}
+$("#profileSel").onchange = () => {
+  const ps = getProfiles();
+  const cur = ps.findIndex(pr => profileName(pr) === profileName(settings));
+  if(cur >= 0) ps[cur] = {...settings};
+  Object.assign(settings, ps[Number($("#profileSel").value)]);
+  localStorage.setItem("fbsaver-profiles", JSON.stringify(ps));
+  localStorage.setItem("fbsaver-settings", JSON.stringify(settings));
+  selected.clear(); loadOverlay(); applySettingsToForm(); restartTimer(); load();
+};
+$("#profileAdd").onclick = () => {
+  const name = prompt("新使用者的 Facebook 帳號名稱：");
+  if(!name) return;
+  const ps = getProfiles();
+  const cur = ps.findIndex(pr => profileName(pr) === profileName(settings));
+  if(cur >= 0) ps[cur] = {...settings};
+  const fresh = {fbAccount:name, owner:"", repo:"facebook-saved-rss", syncMin:60, token:""};
+  ps.push(fresh);
+  localStorage.setItem("fbsaver-profiles", JSON.stringify(ps));
+  Object.assign(settings, fresh);
+  localStorage.setItem("fbsaver-settings", JSON.stringify(settings));
+  selected.clear(); loadOverlay(); renderProfiles(); applySettingsToForm();
+  $("#msg").textContent = "已新增設定檔，請填入該使用者的 GitHub 帳號與 repo 後儲存設定";
+};
+$("#profileDel").onclick = () => {
+  const ps = getProfiles();
+  if(ps.length <= 1){ $("#msg").textContent = "至少保留一個設定檔"; return; }
+  const idx = Number($("#profileSel").value);
+  ps.splice(idx, 1);
+  localStorage.setItem("fbsaver-profiles", JSON.stringify(ps));
+  Object.assign(settings, ps[0]);
+  localStorage.setItem("fbsaver-settings", JSON.stringify(settings));
+  selected.clear(); loadOverlay(); renderProfiles(); applySettingsToForm(); restartTimer(); load();
+};
+
 let timer = null;
 function restartTimer(){
   clearInterval(timer);
@@ -291,11 +367,7 @@ function restartTimer(){
 $("#settingsBtn").onclick = () => {
   const panel = $("#settings");
   panel.style.display = panel.style.display === "none" ? "block" : "none";
-  $("#fbAccount").value = settings.fbAccount;
-  $("#ghOwner").value = settings.owner;
-  $("#ghRepo").value = settings.repo;
-  $("#syncMin").value = settings.syncMin;
-  $("#ghToken").value = settings.token;
+  renderProfiles(); applySettingsToForm();
 };
 $("#saveSettings").onclick = async () => {
   settings.fbAccount = $("#fbAccount").value.trim();
@@ -305,6 +377,11 @@ $("#saveSettings").onclick = async () => {
   settings.token = $("#ghToken").value.trim();
   localStorage.setItem("fbsaver-settings", JSON.stringify(settings));
   if(settings.token) localStorage.removeItem("fbsaver-no-token");
+  const ps = getProfiles();
+  const cur = ps.findIndex(pr => profileName(pr) === profileName(settings));
+  if(cur >= 0) ps[cur] = {...settings}; else ps.push({...settings});
+  localStorage.setItem("fbsaver-profiles", JSON.stringify(ps));
+  renderProfiles(); loadOverlay();
   restartTimer(); load();
   if(settings.token){
     try{
