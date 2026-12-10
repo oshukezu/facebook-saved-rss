@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-10T03:11:08.036101+00:00",
- "count": 201,
+ "generated_at": "2026-12-10T03:55:33.162990+00:00",
+ "count": 202,
  "items": [
   {
    "id": "3e5cd47cc539842b",
@@ -156,7 +156,7 @@
    "collections": [],
    "status": "inbox",
    "updated_at": "2026-10-16T19:43:30.000+08:00",
-   "preview_attempted_at": "2026-12-10T03:51:25.943940+00:00"
+   "preview_attempted_at": "2026-12-10T03:55:35.708673+00:00"
   },
   {
    "id": "2af1b6c199caf970",
@@ -169,7 +169,7 @@
    ],
    "status": "inbox",
    "updated_at": "2026-10-15T00:55:25.000+08:00",
-   "preview_attempted_at": "2026-12-10T03:51:25.943940+00:00"
+   "preview_attempted_at": "2026-12-10T03:55:35.708712+00:00"
   },
   {
    "id": "abc9cf90f33a48dc",
@@ -510,6 +510,21 @@
    "id": "c42176c6bccf0aa8",
    "title": "【NotebookLM 對話情境遊戲設計】",
    "url": "https://facebook.com/61567617167509/posts/pfbid02dqhu9Qiftx5sZAaXFuE4vjGRtRj7jgv7X4ZQtaVCvVeg6BHvMRa9MZBaS429yVqtl/",
+   "type": "post_with_photo",
+   "saved_at": "2026-06-12T11:36:34.000+08:00",
+   "collections": [],
+   "status": "inbox",
+   "updated_at": "2026-06-12T11:36:34.000+08:00",
+   "preview": {
+    "text": "【NotebookLM 對話情境遊戲設計】\n\n受到NotebookLM官方的啟發，Google官方製作了 #SherlockHolmes 的 #推理情境遊戲，主編就想到應該可以把之前古人、SEL的教案來做一點微調處理，於是就有了：\n\n【古人x SEL 冒險遊戲】\n\n🎯 遊戲目標：走進歷史的長河，成為一位古人。 在他們真實的情感困境中做出選擇， 探索你自己的社會情緒能力（SEL）。 沒有標準答案，只有你最真實的反應。\n\n🧭 10 位古人：項羽、韓信、勾踐、廉頗、諸葛亮、藺相如、荊軻、岳飛、李白、曹操\n\n🎬 每一幕的流程\n1️⃣ #讀情境：以第二人稱（「你」）沉浸進入歷史場景，每一幕都標示這一刻發生在古人生命的哪個階段。\n2️⃣ #做選擇：看見 A、B、C 三個選項，輸入你的答案。三個選項都是真實會有的想法，沒有哪個是「壞選擇」。\n3️⃣ #看故事發展：選擇讓故事往前推進，主持人描述接下來發生的事，不評判你的決定。\n4️⃣ #進入下一幕：同一位古人共有 3 幕，依序走完即進入推演。\n\n📊 每一輪情境遊戲結束後，會獲得你的 #SEL冒險報告，完成三幕後，系統自動推演五大維度分數：\n🔍 #自我覺察（SA）：我現在感受到什麼？\n🧘 #自我管理（SM）：我能控制自己的反應嗎？\n🤝 #社會覺察（SOC）：我有考慮到別人的處境嗎？\n💬 #關係技巧（REL）：我如何對待身邊的人？\n⚖️ #負責任決策（RD）：我的選擇考慮過後果嗎？\n\n你將獲得延伸遊玩功能：\n✨ #優勢型人格：你最強的 SEL 側寫描述\n🌱 #成長方向：個這週就能練習的具體行動\n➡️ #推薦下一位古人：最能挑戰你成長維度的下一關\n\n📌 遊戲規則\n✅ 選項沒有對錯，誠實回答比「選對的」更重要\n✅ 分數不代表好壞，只是讓你看見自己的傾向\n✅ 三幕中間不會告訴你分數，結束後才一次揭曉\n✅ 想重來，輸入：重新開始\n✅ 可連續挑戰不同古人，每次推演結果獨立計算\n\n#遊戲連結在留言區  想知道怎麼做的，6/12教學文已公布於粉專煩請自行觀看⚠️（不必留言+1了）\n#數位敘事力期刊 #教育科技 #NotebookLM #情境遊戲 #SEL社會情緒學習",
+    "author": "數位敘事力期刊（Journal of Digital Narrative）",
+    "image": "https://www.facebook.com/photo.php?fbid=122206971206587238&set=a.122108253992587238&type=3"
+   }
+  },
+  {
+   "id": "fb-27135659709422121",
+   "title": "【NotebookLM 對話情境遊戲設計】",
+   "url": "https://facebook.com/61567617167509/posts/pfbid0Zp7BfbX7E9cBmg1UhT7RCe2sWq6PfMLRUipToTUtKPSSfYaoW1GVAp8uzx6a5tefl/",
    "type": "post_with_photo",
    "saved_at": "2026-06-12T11:36:34.000+08:00",
    "collections": [],
@@ -897,7 +912,7 @@
    "collections": [],
    "status": "inbox",
    "updated_at": "2024-10-11T15:21:09.000+08:00",
-   "preview_attempted_at": "2026-12-10T03:51:25.943940+00:00"
+   "preview_attempted_at": "2026-12-10T03:55:36.317957+00:00"
   },
   {
    "id": "d29cc027c3be66bb",
@@ -993,7 +1008,7 @@
    ],
    "status": "inbox",
    "updated_at": "2023-05-31T10:38:45.000+08:00",
-   "preview_attempted_at": "2026-12-10T03:51:25.943940+00:00"
+   "preview_attempted_at": "2026-12-10T03:55:36.318098+00:00"
   },
   {
    "id": "05a974d317f80369",
@@ -1528,7 +1543,7 @@
    ],
    "status": "inbox",
    "updated_at": "2020-07-11T22:21:04.000+08:00",
-   "preview_attempted_at": "2026-12-10T03:51:25.943940+00:00"
+   "preview_attempted_at": "2026-12-10T03:55:36.318684+00:00"
   },
   {
    "id": "9a86904a46a6f76c",
@@ -1554,7 +1569,7 @@
    "collections": [],
    "status": "inbox",
    "updated_at": "2020-05-26T14:18:09.000+08:00",
-   "preview_attempted_at": "2026-12-10T03:51:25.943940+00:00"
+   "preview_attempted_at": "2026-12-10T03:55:36.318721+00:00"
   },
   {
    "id": "4497d280a101f637",
@@ -1565,7 +1580,7 @@
    "collections": [],
    "status": "inbox",
    "updated_at": "2020-05-25T15:24:12.000+08:00",
-   "preview_attempted_at": "2026-12-10T03:51:25.943940+00:00"
+   "preview_attempted_at": "2026-12-10T03:55:36.318741+00:00"
   },
   {
    "id": "2eaafe0bf6df6742",
@@ -1593,7 +1608,7 @@
    ],
    "status": "inbox",
    "updated_at": "2020-05-23T22:17:16.000+08:00",
-   "preview_attempted_at": "2026-12-10T03:51:25.943940+00:00"
+   "preview_attempted_at": "2026-12-10T03:55:36.318777+00:00"
   },
   {
    "id": "478de6be3067ece5",
@@ -1634,7 +1649,7 @@
    "collections": [],
    "status": "inbox",
    "updated_at": "2020-05-18T19:05:38.000+08:00",
-   "preview_attempted_at": "2026-12-10T03:51:25.943940+00:00"
+   "preview_attempted_at": "2026-12-10T03:55:36.318833+00:00"
   },
   {
    "id": "32b7af4a682515c4",
@@ -1662,7 +1677,7 @@
    ],
    "status": "inbox",
    "updated_at": "2020-05-17T08:36:10.000+08:00",
-   "preview_attempted_at": "2026-12-10T03:51:25.943940+00:00"
+   "preview_attempted_at": "2026-12-10T03:55:36.318869+00:00"
   },
   {
    "id": "61ac209cdd5eef7d",
@@ -1707,7 +1722,7 @@
    "collections": [],
    "status": "inbox",
    "updated_at": "2020-04-16T09:27:54.000+08:00",
-   "preview_attempted_at": "2026-12-10T03:51:25.943940+00:00"
+   "preview_attempted_at": "2026-12-10T03:55:36.318923+00:00"
   },
   {
    "id": "f78a9cdadda8ce2f",
@@ -1750,7 +1765,7 @@
    ],
    "status": "inbox",
    "updated_at": "2020-04-10T09:53:33.000+08:00",
-   "preview_attempted_at": "2026-12-10T03:51:25.943940+00:00"
+   "preview_attempted_at": "2026-12-10T03:55:36.318977+00:00"
   },
   {
    "id": "22c2b874b8c84ee5",
@@ -1763,7 +1778,7 @@
    ],
    "status": "inbox",
    "updated_at": "2020-04-05T10:03:49.000+08:00",
-   "preview_attempted_at": "2026-12-10T03:51:25.943940+00:00"
+   "preview_attempted_at": "2026-12-10T03:55:36.318997+00:00"
   },
   {
    "id": "c474ea1f008d4901",
@@ -1791,7 +1806,7 @@
    ],
    "status": "inbox",
    "updated_at": "2020-04-04T21:28:42.000+08:00",
-   "preview_attempted_at": "2026-12-10T03:51:25.943940+00:00"
+   "preview_attempted_at": "2026-12-10T03:55:36.319045+00:00"
   },
   {
    "id": "a87a837d6e1fbe3f",
@@ -1832,7 +1847,7 @@
    "collections": [],
    "status": "inbox",
    "updated_at": "2020-03-31T19:47:57.000+08:00",
-   "preview_attempted_at": "2026-12-10T03:51:25.943940+00:00"
+   "preview_attempted_at": "2026-12-10T03:55:36.319098+00:00"
   },
   {
    "id": "dea64943c6ff7bcb",
@@ -1875,7 +1890,7 @@
    "collections": [],
    "status": "inbox",
    "updated_at": "2020-03-16T10:13:36.000+08:00",
-   "preview_attempted_at": "2026-12-10T03:51:25.943940+00:00"
+   "preview_attempted_at": "2026-12-10T03:55:36.319152+00:00"
   },
   {
    "id": "58b5046075ecc93e",
@@ -1903,7 +1918,7 @@
    ],
    "status": "inbox",
    "updated_at": "2020-03-15T22:04:50.000+08:00",
-   "preview_attempted_at": "2026-12-10T03:51:25.943940+00:00"
+   "preview_attempted_at": "2026-12-10T03:55:36.319189+00:00"
   },
   {
    "id": "04d184c419221552",
@@ -1948,7 +1963,7 @@
    ],
    "status": "inbox",
    "updated_at": "2020-02-15T16:33:09.000+08:00",
-   "preview_attempted_at": "2026-12-10T03:51:25.943940+00:00"
+   "preview_attempted_at": "2026-12-10T03:55:36.319243+00:00"
   },
   {
    "id": "ba6379836ad29cc6",
@@ -1991,7 +2006,7 @@
    ],
    "status": "inbox",
    "updated_at": "2020-01-28T19:17:18.000+08:00",
-   "preview_attempted_at": "2026-12-10T03:51:25.943940+00:00"
+   "preview_attempted_at": "2026-12-10T03:55:36.319296+00:00"
   },
   {
    "id": "c4f63cde1b22b1f2",
@@ -2032,7 +2047,7 @@
    "collections": [],
    "status": "inbox",
    "updated_at": "2019-09-17T19:04:07.000+08:00",
-   "preview_attempted_at": "2026-12-10T03:51:25.943940+00:00"
+   "preview_attempted_at": "2026-12-10T03:55:36.319350+00:00"
   },
   {
    "id": "ba4a0bc626c1bd9b",
@@ -2073,7 +2088,7 @@
    "collections": [],
    "status": "inbox",
    "updated_at": "2019-09-11T13:00:55.000+08:00",
-   "preview_attempted_at": "2026-12-10T03:51:25.943940+00:00"
+   "preview_attempted_at": "2026-12-10T03:55:36.319405+00:00"
   },
   {
    "id": "e851d1fbf33e7756",
@@ -2099,7 +2114,7 @@
    "collections": [],
    "status": "inbox",
    "updated_at": "2019-08-20T13:15:38.000+08:00",
-   "preview_attempted_at": "2026-12-10T03:51:25.943940+00:00"
+   "preview_attempted_at": "2026-12-10T03:55:36.319442+00:00"
   },
   {
    "id": "95b490ba488bc27b",
@@ -2125,7 +2140,7 @@
    "collections": [],
    "status": "inbox",
    "updated_at": "2019-08-19T19:19:07.000+08:00",
-   "preview_attempted_at": "2026-12-10T03:51:25.943940+00:00"
+   "preview_attempted_at": "2026-12-10T03:55:36.319478+00:00"
   },
   {
    "id": "ebe5d93f6daf3346",
@@ -2136,7 +2151,7 @@
    "collections": [],
    "status": "inbox",
    "updated_at": "2019-08-04T23:08:16.000+08:00",
-   "preview_attempted_at": "2026-12-10T03:51:25.943940+00:00"
+   "preview_attempted_at": "2026-12-10T03:55:36.319498+00:00"
   },
   {
    "id": "defa48ac8c832ac2",
@@ -2192,7 +2207,7 @@
    "collections": [],
    "status": "inbox",
    "updated_at": "2019-07-30T17:45:20.000+08:00",
-   "preview_attempted_at": "2026-12-10T03:51:25.943940+00:00"
+   "preview_attempted_at": "2026-12-10T03:55:36.319581+00:00"
   },
   {
    "id": "f7a005be1583f60d",
@@ -2218,7 +2233,7 @@
    "collections": [],
    "status": "inbox",
    "updated_at": "2019-07-29T11:25:25.000+08:00",
-   "preview_attempted_at": "2026-12-10T03:51:25.943940+00:00"
+   "preview_attempted_at": "2026-12-10T03:55:36.319617+00:00"
   },
   {
    "id": "8c2f3a7a38c20229",
@@ -2274,7 +2289,7 @@
    "collections": [],
    "status": "inbox",
    "updated_at": "2019-07-02T02:41:04.000+08:00",
-   "preview_attempted_at": "2026-12-10T03:51:25.943940+00:00"
+   "preview_attempted_at": "2026-12-10T03:55:36.319689+00:00"
   },
   {
    "id": "447b175ab3b3e581",
@@ -2302,7 +2317,7 @@
    ],
    "status": "inbox",
    "updated_at": "2019-05-21T17:42:10.000+08:00",
-   "preview_attempted_at": "2026-12-10T03:51:25.943940+00:00"
+   "preview_attempted_at": "2026-12-10T03:55:36.319726+00:00"
   },
   {
    "id": "9b8fc582348d378c",
@@ -2328,7 +2343,7 @@
    "collections": [],
    "status": "inbox",
    "updated_at": "2019-04-14T13:48:19.000+08:00",
-   "preview_attempted_at": "2026-12-10T03:51:25.943940+00:00"
+   "preview_attempted_at": "2026-12-10T03:55:36.319763+00:00"
   },
   {
    "id": "1ecaa34f37316f4d",
@@ -2369,7 +2384,7 @@
    "collections": [],
    "status": "inbox",
    "updated_at": "2018-11-30T12:25:54.000+08:00",
-   "preview_attempted_at": "2026-12-10T03:51:25.943940+00:00"
+   "preview_attempted_at": "2026-12-10T03:55:36.319816+00:00"
   },
   {
    "id": "f281fbe7507cf771",
@@ -2395,7 +2410,7 @@
    "collections": [],
    "status": "inbox",
    "updated_at": "2018-11-09T12:36:59.000+08:00",
-   "preview_attempted_at": "2026-12-10T03:51:25.943940+00:00"
+   "preview_attempted_at": "2026-12-10T03:55:36.319853+00:00"
   },
   {
    "id": "8c87a07eb599c14b",
@@ -2421,7 +2436,7 @@
    "collections": [],
    "status": "inbox",
    "updated_at": "2018-06-02T02:34:23.000+08:00",
-   "preview_attempted_at": "2026-12-10T03:51:25.943940+00:00"
+   "preview_attempted_at": "2026-12-10T03:55:36.319889+00:00"
   },
   {
    "id": "f4dfcc8e96770c21",
@@ -2477,7 +2492,7 @@
    "collections": [],
    "status": "inbox",
    "updated_at": "2018-04-22T19:00:28.000+08:00",
-   "preview_attempted_at": "2026-12-10T03:51:25.943940+00:00"
+   "preview_attempted_at": "2026-12-10T03:55:36.319961+00:00"
   },
   {
    "id": "8bb3d116a6a38ee5",
@@ -2533,7 +2548,7 @@
    "collections": [],
    "status": "inbox",
    "updated_at": "2018-01-01T10:02:56.000+08:00",
-   "preview_attempted_at": "2026-12-10T03:51:25.943940+00:00"
+   "preview_attempted_at": "2026-12-10T03:55:36.320042+00:00"
   },
   {
    "id": "d42bab45df9f2ac4",
@@ -2619,7 +2634,7 @@
    "collections": [],
    "status": "inbox",
    "updated_at": "2017-07-21T09:10:29.000+08:00",
-   "preview_attempted_at": "2026-12-10T03:51:25.943940+00:00"
+   "preview_attempted_at": "2026-12-10T03:55:36.320147+00:00"
   },
   {
    "id": "0b9497a50a59f3de",
@@ -2630,7 +2645,7 @@
    "collections": [],
    "status": "inbox",
    "updated_at": "2017-07-07T12:08:58.000+08:00",
-   "preview_attempted_at": "2026-12-10T03:51:25.943940+00:00"
+   "preview_attempted_at": "2026-12-10T03:55:36.320166+00:00"
   },
   {
    "id": "fee49c92cd685592",
@@ -2641,7 +2656,7 @@
    "collections": [],
    "status": "inbox",
    "updated_at": "2017-07-07T12:08:58.000+08:00",
-   "preview_attempted_at": "2026-12-10T03:51:25.943940+00:00"
+   "preview_attempted_at": "2026-12-10T03:55:36.320186+00:00"
   },
   {
    "id": "870c56d8e8d2ea6e",
@@ -2652,7 +2667,7 @@
    "collections": [],
    "status": "inbox",
    "updated_at": "2017-06-25T22:09:39.000+08:00",
-   "preview_attempted_at": "2026-12-10T03:51:25.943940+00:00"
+   "preview_attempted_at": "2026-12-10T03:55:36.320205+00:00"
   },
   {
    "id": "fb12ecc71eefbd91",
@@ -2663,7 +2678,7 @@
    "collections": [],
    "status": "inbox",
    "updated_at": "2017-06-10T08:43:24.000+08:00",
-   "preview_attempted_at": "2026-12-10T03:51:25.943940+00:00"
+   "preview_attempted_at": "2026-12-10T03:55:36.320224+00:00"
   },
   {
    "id": "20b136089462c272",
@@ -2704,7 +2719,7 @@
    "collections": [],
    "status": "inbox",
    "updated_at": "2017-06-07T12:16:35.000+08:00",
-   "preview_attempted_at": "2026-12-10T03:51:25.943940+00:00"
+   "preview_attempted_at": "2026-12-10T03:55:36.320278+00:00"
   },
   {
    "id": "1947399700051a31",
@@ -2730,7 +2745,7 @@
    "collections": [],
    "status": "inbox",
    "updated_at": "2017-04-13T04:08:08.000+08:00",
-   "preview_attempted_at": "2026-12-10T03:51:25.943940+00:00"
+   "preview_attempted_at": "2026-12-10T03:55:36.320315+00:00"
   },
   {
    "id": "7514b5873550490a",
@@ -2756,7 +2771,7 @@
    "collections": [],
    "status": "inbox",
    "updated_at": "2017-03-19T19:16:10.000+08:00",
-   "preview_attempted_at": "2026-12-10T03:51:25.943940+00:00"
+   "preview_attempted_at": "2026-12-10T03:55:36.320351+00:00"
   },
   {
    "id": "c19708109863ffe6",
@@ -2797,7 +2812,7 @@
    "collections": [],
    "status": "inbox",
    "updated_at": "2017-03-01T22:14:22.000+08:00",
-   "preview_attempted_at": "2026-12-10T03:51:25.943940+00:00"
+   "preview_attempted_at": "2026-12-10T03:55:36.320404+00:00"
   },
   {
    "id": "e5b0bc6e8d088b65",
@@ -2808,7 +2823,7 @@
    "collections": [],
    "status": "inbox",
    "updated_at": "2017-03-01T22:14:22.000+08:00",
-   "preview_attempted_at": "2026-12-10T03:51:25.943940+00:00"
+   "preview_attempted_at": "2026-12-10T03:55:36.320424+00:00"
   },
   {
    "id": "c86864b680bf1916",
@@ -2834,7 +2849,7 @@
    "collections": [],
    "status": "inbox",
    "updated_at": "2016-08-19T10:25:54.000+08:00",
-   "preview_attempted_at": "2026-12-10T03:51:25.943940+00:00"
+   "preview_attempted_at": "2026-12-10T03:55:36.320460+00:00"
   },
   {
    "id": "e33f5ec1ed7fe56c",
@@ -2845,7 +2860,7 @@
    "collections": [],
    "status": "inbox",
    "updated_at": "2016-08-14T22:07:48.000+08:00",
-   "preview_attempted_at": "2026-12-10T03:51:25.943940+00:00"
+   "preview_attempted_at": "2026-12-10T03:55:36.320480+00:00"
   },
   {
    "id": "1f61ed286915156e",
@@ -2856,7 +2871,7 @@
    "collections": [],
    "status": "inbox",
    "updated_at": "2016-08-14T22:07:48.000+08:00",
-   "preview_attempted_at": "2026-12-10T03:51:25.943940+00:00"
+   "preview_attempted_at": "2026-12-10T03:55:36.320499+00:00"
   },
   {
    "id": "fa82cfa39ea891d2",
@@ -2882,7 +2897,7 @@
    "collections": [],
    "status": "inbox",
    "updated_at": "2016-07-10T00:58:13.000+08:00",
-   "preview_attempted_at": "2026-12-10T03:51:25.943940+00:00"
+   "preview_attempted_at": "2026-12-10T03:55:36.320557+00:00"
   },
   {
    "id": "71fbfce2643446b2",
@@ -2893,7 +2908,7 @@
    "collections": [],
    "status": "inbox",
    "updated_at": "2016-07-06T07:56:03.000+08:00",
-   "preview_attempted_at": "2026-12-10T03:51:25.943940+00:00"
+   "preview_attempted_at": "2026-12-10T03:55:36.320576+00:00"
   },
   {
    "id": "66b999801cbd126b",
@@ -2919,7 +2934,7 @@
    "collections": [],
    "status": "inbox",
    "updated_at": "2015-08-06T10:59:00.000+08:00",
-   "preview_attempted_at": "2026-12-10T03:51:25.943940+00:00"
+   "preview_attempted_at": "2026-12-10T03:55:36.320613+00:00"
   },
   {
    "id": "3047d939ee59de23",
@@ -2930,7 +2945,7 @@
    "collections": [],
    "status": "inbox",
    "updated_at": "2015-08-06T10:59:00.000+08:00",
-   "preview_attempted_at": "2026-12-10T03:51:25.943940+00:00"
+   "preview_attempted_at": "2026-12-10T03:55:36.320632+00:00"
   },
   {
    "id": "9350a79e100e29f9",
