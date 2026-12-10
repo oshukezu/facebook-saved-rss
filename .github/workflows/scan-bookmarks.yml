@@ -1,0 +1,40 @@
+name: Scan bookmarks
+
+# Checks non-Facebook links (dead or alive) and refreshes their previews.
+# Started from the GUI's 「掃描更新」 button, by hand from the Actions tab, or weekly.
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "17 19 * * 0"   # Mondays 03:17 Taipei time
+
+permissions:
+  contents: write
+
+concurrency:
+  group: scan-bookmarks
+  cancel-in-progress: false
+
+jobs:
+  scan:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Check links
+        run: python3 check_links.py check bookmarks.json "$RUNNER_TEMP/results.json"
+      - name: Apply to the latest bookmarks.json and push
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          # bookmarks.json may change while links are checked (GUI edits, Facebook sync),
+          # so apply onto the newest version and retry if someone pushes in between.
+          for attempt in 1 2 3; do
+            git fetch origin "$GITHUB_REF_NAME"
+            git reset --hard "origin/$GITHUB_REF_NAME"
+            python3 check_links.py apply bookmarks.json "$RUNNER_TEMP/results.json"
+            python3 sync.py --feed-only .
+            if git diff --quiet; then echo "nothing changed"; exit 0; fi
+            git commit -am "Scan bookmarks: link status and previews"
+            git push origin "HEAD:$GITHUB_REF_NAME" && exit 0
+            echo "push raced with another update, retrying ($attempt)"
+          done
+          exit 1
