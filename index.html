@@ -31,12 +31,26 @@
   <button data-f="deleted">已刪除</button>
   <button data-f="all">全部</button>
   <button id="sync">重新載入</button>
+  <button id="settingsBtn">設定</button>
   <span id="msg"></span>
 </header>
+<div id="settings" style="display:none;background:#fff;border-bottom:1px solid #ddd;padding:12px 16px">
+  <label>Facebook 帳號名稱 <input id="fbAccount" placeholder="例如 J.J. Wang"></label><br><br>
+  <label>資料來源 GitHub 帳號 <input id="ghOwner"></label>
+  <label>Repo <input id="ghRepo"></label><br><br>
+  <label>同步頻率（分鐘） <input id="syncMin" type="number" min="15" step="15" style="width:80px"></label>
+  <span style="color:#888;font-size:12px">預設 60，最快 15</span><br><br>
+  <label>GitHub token（選填，同步變更用） <input id="ghToken" type="password"></label><br><br>
+  <button id="saveSettings">儲存設定</button>
+  <p style="color:#888;font-size:12px;margin:8px 0 0">每位使用者設定自己的帳號與資料來源 repo；Facebook 新儲存由各自的同步程式寫入該 repo 的 bookmarks.json，GUI 依同步頻率自動重新載入。</p>
+</div>
 <main id="list"></main>
 <script>
-const DATA_URL = "https://raw.githubusercontent.com/oshukezu/facebook-saved-rss/main/bookmarks.json";
-const API_URL  = "https://api.github.com/repos/oshukezu/facebook-saved-rss/contents/bookmarks.json";
+const settings = Object.assign(
+  {fbAccount:"", owner:"oshukezu", repo:"facebook-saved-rss", syncMin:60, token:""},
+  JSON.parse(localStorage.getItem("fbsaver-settings") || "{}"));
+const dataUrl = () => "https://raw.githubusercontent.com/" + settings.owner + "/" + settings.repo + "/main/bookmarks.json";
+const apiUrl  = f => "https://api.github.com/repos/" + settings.owner + "/" + settings.repo + "/contents/" + f;
 let items = [], filter = "inbox";
 const overlay = JSON.parse(localStorage.getItem("fbsaver-overlay") || "{}");
 const $ = s => document.querySelector(s);
@@ -46,9 +60,9 @@ function merged(){ return items.map(it => ({...it, ...(overlay[it.id]||{})})); }
 
 async function load(){
   $("#msg").textContent = "載入中…";
-  const r = await fetch(DATA_URL + "?t=" + Date.now());
+  const r = await fetch(dataUrl() + "?t=" + Date.now());
   items = (await r.json()).items;
-  $("#msg").textContent = "共 " + items.length + " 篇";
+  $("#msg").textContent = (settings.fbAccount ? settings.fbAccount + " · " : "") + "共 " + items.length + " 篇";
   render();
 }
 
@@ -72,20 +86,21 @@ function download(it){
 // stored only in this browser. With it, edits/deletes/Obsidian marks reach
 // bookmarks.json, which the Obsidian plugin polls. Without it, changes stay local.
 async function writeBack(){
-  let token = localStorage.getItem("fbsaver-token");
+  let token = settings.token;
   if(!token){
     token = prompt("貼上 GitHub token 才能把變更同步回去（只存在這個瀏覽器，取消則只存本地）：");
     if(!token) return;
-    localStorage.setItem("fbsaver-token", token.trim());
+    settings.token = token = token.trim();
+    localStorage.setItem("fbsaver-settings", JSON.stringify(settings));
   }
   try{
-    const cur = await (await fetch(API_URL, {headers:{Authorization:"Bearer "+token}})).json();
+    const cur = await (await fetch(apiUrl("bookmarks.json"), {headers:{Authorization:"Bearer "+token}})).json();
     const remote = JSON.parse(decodeURIComponent(escape(atob(cur.content.replace(/\n/g,"")))));
     remote.items = remote.items.map(it => ({...it, ...(overlay[it.id]||{})}));
     remote.count = remote.items.length;
     const body = {message:"Update bookmarks from GUI", sha:cur.sha,
       content:btoa(unescape(encodeURIComponent(JSON.stringify(remote,null,1))))};
-    const res = await fetch(API_URL, {method:"PUT",
+    const res = await fetch(apiUrl("bookmarks.json"), {method:"PUT",
       headers:{Authorization:"Bearer "+token,"Content-Type":"application/json"},
       body:JSON.stringify(body)});
     $("#msg").textContent = res.ok ? "已同步回 GitHub" : "同步失敗 " + res.status;
@@ -136,6 +151,47 @@ document.querySelectorAll("[data-f]").forEach(b => b.onclick = () => {
 });
 $("#q").oninput = render;
 $("#sync").onclick = load;
+
+// Settings: own Facebook account + data source, and sync frequency.
+let timer = null;
+function restartTimer(){
+  clearInterval(timer);
+  timer = setInterval(load, Math.max(15, settings.syncMin) * 60 * 1000);
+}
+$("#settingsBtn").onclick = () => {
+  const panel = $("#settings");
+  panel.style.display = panel.style.display === "none" ? "block" : "none";
+  $("#fbAccount").value = settings.fbAccount;
+  $("#ghOwner").value = settings.owner;
+  $("#ghRepo").value = settings.repo;
+  $("#syncMin").value = settings.syncMin;
+  $("#ghToken").value = settings.token;
+};
+$("#saveSettings").onclick = async () => {
+  settings.fbAccount = $("#fbAccount").value.trim();
+  settings.owner = $("#ghOwner").value.trim() || "oshukezu";
+  settings.repo = $("#ghRepo").value.trim() || "facebook-saved-rss";
+  settings.syncMin = Math.max(15, Number($("#syncMin").value) || 60);
+  settings.token = $("#ghToken").value.trim();
+  localStorage.setItem("fbsaver-settings", JSON.stringify(settings));
+  restartTimer(); load();
+  // Publish sync frequency so the sync job can respect it (needs token).
+  if(settings.token){
+    try{
+      const cur = await fetch(apiUrl("settings.json"), {headers:{Authorization:"Bearer "+settings.token}});
+      const sha = cur.ok ? (await cur.json()).sha : undefined;
+      await fetch(apiUrl("settings.json"), {method:"PUT",
+        headers:{Authorization:"Bearer "+settings.token,"Content-Type":"application/json"},
+        body:JSON.stringify({message:"Update sync settings", sha,
+          content:btoa(unescape(encodeURIComponent(JSON.stringify(
+            {facebook_account:settings.fbAccount, sync_minutes:settings.syncMin}, null, 1))))})});
+      $("#msg").textContent = "設定已儲存並同步";
+    }catch(e){ $("#msg").textContent = "設定已存本地，同步失敗：" + e.message; }
+  } else {
+    $("#msg").textContent = "設定已儲存（本地）";
+  }
+};
+restartTimer();
 load();
 </script>
 </body>
