@@ -171,21 +171,32 @@ let items = [], filter = "inbox";
 const selected = new Set();
 // Overlay (local edits) is kept per data source so accounts don't mix.
 let overlay = {};
-function loadOverlay(){
-  const all = JSON.parse(localStorage.getItem("fbsaver-overlay") || "{}");
-  const key = settings.owner + "/" + settings.repo;
-  overlay = all[key] || (all.__flat ? {} : {});
-  if(!all[key] && Object.keys(all).length && !all.__flat){
-    // migrate pre-profile overlay to the current account
-    overlay = all; all[key] = all; all.__flat = 1;
+function readOverlayStore(){
+  let all;
+  try{ all = JSON.parse(localStorage.getItem("fbsaver-overlay") || "{}"); }catch(e){ all = null; }
+  if(!all || typeof all !== "object" || Array.isArray(all)) all = {};
+  delete all.__flat; // marker from an earlier, broken migration
+  // Before profiles existed, edits were stored flat as {itemId: patch}. Profile keys are
+  // "owner/repo" (they contain "/"); item ids never do. Move flat entries under the
+  // current profile once, keeping anything already stored there.
+  const flat = {};
+  for(const k of Object.keys(all))
+    if(!k.includes("/")){ flat[k] = all[k]; delete all[k]; }
+  if(Object.keys(flat).length){
+    const key = settings.owner + "/" + settings.repo;
+    all[key] = {...flat, ...(all[key] || {})};
     localStorage.setItem("fbsaver-overlay", JSON.stringify(all));
   }
+  return all;
+}
+function loadOverlay(){
+  overlay = readOverlayStore()[settings.owner + "/" + settings.repo] || {};
 }
 loadOverlay();
 const $ = s => document.querySelector(s);
 
 function saveOverlay(){
-  const all = JSON.parse(localStorage.getItem("fbsaver-overlay") || "{}");
+  const all = readOverlayStore();
   all[settings.owner + "/" + settings.repo] = overlay;
   localStorage.setItem("fbsaver-overlay", JSON.stringify(all));
 }
@@ -200,8 +211,14 @@ function visible(){
 
 async function load(){
   $("#msg").textContent = "載入中…";
-  const r = await fetch(dataUrl() + "?t=" + Date.now());
-  items = (await r.json()).items;
+  try{
+    const r = await fetch(dataUrl() + "?t=" + Date.now());
+    if(!r.ok) throw new Error("HTTP " + r.status);
+    items = (await r.json()).items || [];
+  }catch(e){
+    $("#msg").textContent = "讀不到 " + settings.owner + "/" + settings.repo + " 的資料（" + e.message + "），請到「設定」確認 GitHub 帳號與 repo";
+    items = []; render(); return;
+  }
   $("#msg").textContent = (settings.fbAccount ? settings.fbAccount + " · " : "") + "共 " + items.length + " 篇";
   render();
 }
@@ -496,7 +513,8 @@ $("#themeBtn").onclick = () => {
   localStorage.setItem("fbsaver-theme", themes[(themes.indexOf(t) + 1) % 3]);
   applyTheme();
 };
-matchMedia("(prefers-color-scheme: dark)").addEventListener("change", applyTheme);
+const darkMq = matchMedia("(prefers-color-scheme: dark)");
+if(darkMq.addEventListener) darkMq.addEventListener("change", applyTheme); else darkMq.addListener(applyTheme);
 applyTheme();
 restartTimer();
 load();
