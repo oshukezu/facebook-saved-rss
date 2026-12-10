@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<opml version="2.0"><head><title>J.J. Facebook Saver</title></head><body>
+<outline text="J.J. Facebook Saver (1/5)" title="J.J. Facebook Saver (1/5)" type="rss" xmlUrl="https://raw.githubusercontent.com/oshukezu/facebook-saved-rss/main/feed-all-1.xml" htmlUrl="https://www.facebook.com/saved"/>
+<outline text="J.J. Facebook Saver (2/5)" title="J.J. Facebook Saver (2/5)" type="rss" xmlUrl="https://raw.githubusercontent.com/oshukezu/facebook-saved-rss/main/feed-all-2.xml" htmlUrl="https://www.facebook.com/saved"/>
+<outline text="J.J. Facebook Saver (3/5)" title="J.J. Facebook Saver (3/5)" type="rss" xmlUrl="https://raw.githubusercontent.com/oshukezu/facebook-saved-rss/main/feed-all-3.xml" htmlUrl="https://www.facebook.com/saved"/>
+<outline text="J.J. Facebook Saver (4/5)" title="J.J. Facebook Saver (4/5)" type="rss" xmlUrl="https://raw.githubusercontent.com/oshukezu/facebook-saved-rss/main/feed-all-4.xml" htmlUrl="https://www.facebook.com/saved"/>
+<outline text="J.J. Facebook Saver (5/5)" title="J.J. Facebook Saver (5/5)" type="rss" xmlUrl="https://raw.githubusercontent.com/oshukezu/facebook-saved-rss/main/feed-all-5.xml" htmlUrl="https://www.facebook.com/saved"/>
+</body></opml>
