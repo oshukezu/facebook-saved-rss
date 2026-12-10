@@ -5,71 +5,157 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Facebook Saver</title>
 <style>
-  body{font-family:system-ui,-apple-system,"Noto Sans TC",sans-serif;margin:0;background:#f6f6f4;color:#222}
-  header{position:sticky;top:0;background:#fff;border-bottom:1px solid #ddd;padding:10px 16px;display:flex;gap:8px;flex-wrap:wrap;align-items:center;z-index:3}
-  header b{font-size:18px;margin-right:8px}
-  input[type=search]{flex:1;min-width:160px;padding:7px 10px;border:1px solid #ccc;border-radius:8px}
-  button{padding:6px 12px;border:1px solid #ccc;background:#fff;border-radius:8px;cursor:pointer}
-  button.on{background:#222;color:#fff}
-  button:disabled{opacity:.4;cursor:default}
-  #batch{position:sticky;top:53px;background:#fffdf5;border-bottom:1px solid #e5ddc0;padding:8px 16px;display:flex;gap:8px;flex-wrap:wrap;align-items:center;z-index:2}
+  /* Palette & controls follow WebMarkCity: 白練 / 錆青磁 / 鉄 (light), 紺 / 白群 / 藍鼠 (dark). */
+  :root,:root[data-theme=light]{color-scheme:light;
+    --c-paper:#fcfaf2;--c-sage:#86a697;--c-iron:#26453d;--c-ash:#bdc0ba;
+    --bg:color-mix(in srgb,var(--c-paper) 88%,var(--c-ash));
+    --surface:var(--c-paper);
+    --surface-2:color-mix(in srgb,var(--c-paper) 78%,var(--c-ash));
+    --hover:color-mix(in srgb,var(--c-paper) 78%,var(--c-sage));
+    --border:color-mix(in srgb,var(--c-ash) 65%,var(--c-paper));
+    --border-strong:var(--c-ash);
+    --text:var(--c-iron);
+    --text-2:color-mix(in srgb,var(--c-iron) 82%,var(--c-paper));
+    --muted:color-mix(in srgb,var(--c-iron) 66%,var(--c-paper));
+    --accent:color-mix(in srgb,var(--c-sage) 55%,var(--c-iron));
+    --accent-soft:color-mix(in srgb,var(--c-sage) 24%,var(--c-paper));
+    --danger:#b4322b;--ok:#2c7a45;--focus:var(--accent)}
+  :root[data-theme=dark]{color-scheme:dark;
+    --c-navy:#0f2540;--c-cyan:#78c2c4;--c-slate:#566c73;--c-paper:#fcfaf2;
+    --bg:var(--c-navy);
+    --surface:color-mix(in srgb,var(--c-navy) 88%,var(--c-slate));
+    --surface-2:color-mix(in srgb,var(--c-navy) 78%,var(--c-slate));
+    --hover:color-mix(in srgb,var(--c-navy) 68%,var(--c-slate));
+    --border:color-mix(in srgb,var(--c-navy) 58%,var(--c-slate));
+    --border-strong:var(--c-slate);
+    --text:var(--c-paper);
+    --text-2:color-mix(in srgb,var(--c-paper) 80%,var(--c-slate));
+    --muted:color-mix(in srgb,var(--c-paper) 55%,var(--c-slate));
+    --accent:var(--c-cyan);
+    --accent-soft:color-mix(in srgb,var(--c-cyan) 22%,var(--c-navy));
+    --danger:#ec7a72;--ok:#6cc28a;--focus:var(--c-cyan)}
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--text);
+    font:14px/1.45 -apple-system,BlinkMacSystemFont,"Segoe UI","PingFang TC","Noto Sans TC","Microsoft JhengHei",sans-serif;
+    -webkit-font-smoothing:antialiased}
+  a{color:var(--accent)}
+  :focus-visible{outline:2px solid var(--focus);outline-offset:-2px}
+  button,input,select{font:inherit;color:inherit}
+
+  /* Buttons */
+  button{display:inline-flex;align-items:center;gap:4px;height:26px;padding:0 8px;
+    border:1px solid var(--border);border-radius:3px;background:var(--surface);color:var(--text);
+    white-space:nowrap;cursor:pointer;transition:background-color 80ms ease,color 80ms ease,border-color 80ms ease}
+  button:hover:not(:disabled){background:var(--hover)}
+  button:disabled{opacity:.5;cursor:default}
+  button.primary{background:var(--accent);border-color:var(--accent);color:var(--surface)}
+  button.primary:hover:not(:disabled){background:var(--accent);filter:brightness(1.08)}
+  button.del{color:var(--danger)}
+  button.ghost{border-color:transparent;background:transparent;color:var(--text-2)}
+  button.ghost:hover:not(:disabled){color:var(--text)}
+  .seg{display:inline-flex;border:1px solid var(--border);border-radius:3px;overflow:hidden;flex:none}
+  .seg button{height:24px;padding:0 9px;border:0;border-radius:0;background:transparent;color:var(--text-2)}
+  .seg button+button{border-left:1px solid var(--border)}
+  .seg button.on{background:var(--accent-soft);color:var(--accent);font-weight:600}
+
+  /* Inputs */
+  input[type=search],input[type=text],input[type=password],input[type=number],input:not([type]),select{
+    height:26px;padding:0 6px;border:1px solid var(--border-strong);border-radius:3px;background:var(--bg)}
+  input[type=checkbox]{accent-color:var(--accent)}
+
+  /* Bars */
+  header{position:sticky;top:0;z-index:3;display:flex;flex-wrap:wrap;align-items:center;gap:8px;
+    padding:8px 14px;background:var(--surface);border-bottom:1px solid var(--border)}
+  header b{font-size:15px;font-weight:650;margin-right:6px}
+  header input[type=search]{flex:1;min-width:160px}
+  #settings{padding:12px 14px;background:var(--surface);border-bottom:1px solid var(--border)}
+  #settings label{color:var(--text-2)}
+  #batch{position:sticky;top:43px;z-index:2;display:flex;flex-wrap:wrap;align-items:center;gap:6px;
+    padding:6px 14px;background:var(--surface-2);border-bottom:1px solid var(--border)}
+  #selCount{color:var(--muted);font-size:12px;margin:0 4px}
+  .muted,#msg{color:var(--muted);font-size:12px}
+
+  /* Layout */
   #layout{display:flex;max-width:1080px;margin:0 auto}
-  #timeline{width:110px;flex:none;padding:16px 8px;position:sticky;top:110px;align-self:flex-start;max-height:calc(100vh - 120px);overflow:auto}
-  #timeline a{display:block;color:#555;text-decoration:none;padding:3px 8px;border-radius:6px;font-size:14px}
-  #timeline a:hover{background:#e9e9e4}
-  #timeline .n{color:#999;font-size:12px}
-  main{flex:1;min-width:0;padding:12px}
-  details.month{margin:14px 0}
-  details.month>summary{font-weight:700;font-size:17px;cursor:pointer;padding:6px 4px}
-  .item{background:#fff;border:1px solid #e2e2e2;border-radius:12px;padding:10px 14px;margin:8px 0;display:flex;gap:10px}
-  .item input[type=checkbox]{width:18px;height:18px;margin-top:4px;flex:none}
+  #timeline{width:110px;flex:none;padding:14px 8px;position:sticky;top:90px;align-self:flex-start;
+    max-height:calc(100vh - 100px);overflow:auto}
+  #timeline a{display:flex;justify-content:space-between;color:var(--text-2);text-decoration:none;
+    padding:3px 8px;border-radius:3px;font-size:13px;transition:background-color 80ms ease}
+  #timeline a:hover{background:var(--hover);color:var(--text)}
+  #timeline .n{color:var(--muted);font-size:12px}
+  main{flex:1;min-width:0;padding:10px 12px 40px}
+  details.month{margin:10px 0;background:var(--surface);border:1px solid var(--border);border-radius:4px;overflow:hidden}
+  details.month>summary{font-weight:650;font-size:14px;cursor:pointer;padding:8px 14px;
+    background:var(--surface-2);border-bottom:1px solid var(--border);color:var(--text)}
+  details.month:not([open])>summary{border-bottom:0}
+
+  /* Rows */
+  .item{display:flex;gap:10px;padding:8px 14px;border-bottom:1px solid var(--border);
+    transition:background-color 80ms ease}
+  .item:last-child{border-bottom:0}
+  .item:hover{background:var(--hover)}
+  .item:has(input[type=checkbox]:checked){background:var(--accent-soft);box-shadow:inset 2px 0 0 var(--accent)}
+  .item input[type=checkbox]{width:16px;height:16px;margin-top:4px;flex:none}
   .item .body{flex:1;min-width:0}
-  .item input.title{width:100%;font-size:16px;font-weight:600;border:none;border-bottom:1px dashed transparent;padding:2px 0;background:transparent}
-  .item input.title:focus{outline:none;border-bottom-color:#999}
-  .meta{color:#888;font-size:12px;margin:4px 0}
-  .meta a{color:#555}
-  .preview{display:none;background:#fafafa;border:1px solid #eee;border-radius:8px;padding:10px;margin-top:8px;white-space:pre-wrap;font-size:14px;line-height:1.6}
-  .preview img{max-width:100%;border-radius:8px;margin-bottom:8px}
-  .del{color:#b00}
-  #msg{color:#666;font-size:13px}
-  @media(max-width:700px){#timeline{display:none}}
+  .item input.title{width:100%;height:auto;font-size:15px;font-weight:600;border:0;border-bottom:1px dashed transparent;
+    border-radius:0;padding:2px 0;background:transparent;color:var(--text)}
+  .item input.title:focus{outline:none;border-bottom-color:var(--accent)}
+  .meta{color:var(--muted);font-size:12px;margin:3px 0 4px}
+  .meta a{color:var(--accent);text-decoration:none}
+  .meta a:hover{text-decoration:underline}
+  .item .body>button{height:22px;padding:0 7px;font-size:12px;color:var(--text-2)}
+  .preview{display:none;background:var(--bg);border:1px solid var(--border);border-radius:3px;padding:10px;margin-top:6px;
+    white-space:pre-wrap;font-size:13px;line-height:1.6;color:var(--text-2)}
+  .preview img{max-width:100%;border-radius:3px;margin-bottom:8px}
+  .empty{color:var(--muted);padding:24px 4px}
+  @media(max-width:700px){#timeline{display:none}#batch{top:0;position:static}}
+  @media(prefers-reduced-motion:reduce){*{transition:none!important}}
 </style>
+<script>
+  // Apply theme before paint to avoid a flash: system / light / dark.
+  (function(){var t=localStorage.getItem("fbsaver-theme")||"system";
+    if(t==="system")t=matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light";
+    document.documentElement.dataset.theme=t;})();
+</script>
 </head>
 <body>
 <header>
   <b>Facebook Saver</b>
   <input type="search" id="q" placeholder="搜尋標題…">
-  <button data-f="inbox" class="on">未處理</button>
-  <button data-f="obsidian">已存 Obsidian</button>
-  <button data-f="deleted">已刪除</button>
-  <button data-f="all">全部</button>
+  <span class="seg">
+    <button data-f="inbox" class="on">未處理</button>
+    <button data-f="obsidian">已存 Obsidian</button>
+    <button data-f="deleted">已刪除</button>
+    <button data-f="all">全部</button>
+  </span>
   <button id="sync">重新載入</button>
   <button id="settingsBtn">設定</button>
+  <button id="themeBtn" class="ghost" title="切換主題"></button>
   <span id="msg"></span>
 </header>
-<div id="settings" style="display:none;background:#fff;border-bottom:1px solid #ddd;padding:12px 16px">
+<div id="settings" style="display:none">
   <label>使用者設定檔 <select id="profileSel"></select></label>
   <button id="profileAdd">新增設定檔</button>
-  <button id="profileDel">刪除設定檔</button><br><br>
+  <button id="profileDel" class="del">刪除設定檔</button><br><br>
   <label>Facebook 帳號名稱 <input id="fbAccount" placeholder="例如 J.J. Wang"></label><br><br>
   <label>資料來源 GitHub 帳號 <input id="ghOwner"></label>
   <label>Repo <input id="ghRepo"></label><br><br>
-  <label>同步頻率（分鐘） <input id="syncMin" type="number" min="15" step="15" style="width:80px"></label>
-  <span style="color:#888;font-size:12px">預設 60，最快 15</span><br><br>
+  <label>同步頻率（分鐘） <input id="syncMin" type="number" min="15" step="15" style="width:72px"></label>
+  <span class="muted">預設 60，最快 15</span><br><br>
   <label>GitHub token（選填，同步變更用） <input id="ghToken" type="password"></label><br><br>
-  <button id="saveSettings">儲存設定</button>
-  <p style="color:#888;font-size:12px;margin:8px 0 0">每位使用者設定自己的帳號與資料來源 repo；Facebook 新儲存由各自的同步程式寫入該 repo 的 bookmarks.json，GUI 依同步頻率自動重新載入。</p>
+  <button id="saveSettings" class="primary">儲存設定</button>
+  <p class="muted" style="margin:8px 0 0">每位使用者設定自己的帳號與資料來源 repo；Facebook 新儲存由各自的同步程式寫入該 repo 的 bookmarks.json，GUI 依同步頻率自動重新載入。</p>
 </div>
 <div id="batch">
   <button id="selAll">全部勾選</button>
   <button id="selNone">全部取消</button>
   <span id="selCount">已選 0 篇</span>
-  <button id="batchObsidian" disabled>存到 Obsidian</button>
+  <button id="batchObsidian" class="primary" disabled>存到 Obsidian</button>
   <button id="batchExport" disabled>匯出 .md</button>
   <button id="batchDelete" class="del" disabled>刪除</button>
   <span style="flex:1"></span>
-  <button id="expandAll">全部展開</button>
-  <button id="collapseAll">全部收合</button>
+  <button id="expandAll" class="ghost">全部展開</button>
+  <button id="collapseAll" class="ghost">全部收合</button>
 </div>
 <div id="layout">
   <nav id="timeline"></nav>
@@ -231,7 +317,7 @@ function render(){
   }
   $("#list").innerHTML = "";
   if(!list.length){
-    $("#list").innerHTML = "<p style='color:#888'>這個分類目前沒有項目。</p>";
+    $("#list").innerHTML = "<p class='empty'>這個分類目前沒有項目。</p>";
     updateBatchBar(); return;
   }
   let first = true;
@@ -398,6 +484,20 @@ $("#saveSettings").onclick = async () => {
     $("#msg").textContent = "設定已儲存（本地）";
   }
 };
+const themes = ["system","light","dark"], themeLabel = {system:"主題：自動", light:"主題：淺色", dark:"主題：深色"};
+function applyTheme(){
+  const t = localStorage.getItem("fbsaver-theme") || "system";
+  document.documentElement.dataset.theme =
+    t === "system" ? (matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light") : t;
+  $("#themeBtn").textContent = themeLabel[t];
+}
+$("#themeBtn").onclick = () => {
+  const t = localStorage.getItem("fbsaver-theme") || "system";
+  localStorage.setItem("fbsaver-theme", themes[(themes.indexOf(t) + 1) % 3]);
+  applyTheme();
+};
+matchMedia("(prefers-color-scheme: dark)").addEventListener("change", applyTheme);
+applyTheme();
 restartTimer();
 load();
 </script>
