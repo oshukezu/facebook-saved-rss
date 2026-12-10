@@ -12,7 +12,12 @@
     "お気に入り"
    ],
    "status": "inbox",
-   "updated_at": "2026-12-09T10:43:53.000+08:00"
+   "updated_at": "2026-12-09T10:43:53.000+08:00",
+   "preview": {
+    "text": "最近無意間在 reddit 發現一款神人製作的簡報軟體「#MarkdownPoint 」。不僅免費可商用，而且沒有廣告、不用訂閱，也沒有程式內購買。作者說就算想斗內也不行，喜歡就用下去！\n\n程式介面我覺得比較接近 Keynote，但功能上幾乎結合了Keynote、PowerPoint、After Effects、Motion、Cinema 4D、Blender、Figma、Illustrator 和 Canva。最跳脫框架深得我心的是他的想法與製作形式：先在 #Obsidian 內用插件編輯文字與講稿，然後再到 MarkdownPoint （以JSON的形式）作設計與排版。當然也可以靠 AI agent 協作。\n\n呈現出來的效果很驚人！\n\n自己也還在摸索中，相關連結在留言～",
+    "author": "劉亮",
+    "image": "https://www.facebook.com/photo.php?fbid=10241002711219532&set=gm.1471689021195846&type=3"
+   }
   },
   {
    "id": "1ad0f942f52278c0",
@@ -24,7 +29,12 @@
     "お気に入り"
    ],
    "status": "inbox",
-   "updated_at": "2026-12-08T14:34:37.000+08:00"
+   "updated_at": "2026-12-08T14:34:37.000+08:00",
+   "preview": {
+    "text": "【微縮台灣地圖｜Miniature Taiwan】\n\n把台北盆地做成一座可以逛的3D插畫微縮模型。可以放大看到城市🏬每棟建築插畫細節、 🚗移動車輛、✈️飛機起降、🚈捷運列車移動。\n\n[製作]\n- 使用Claude + Codex，Claude 根據衛星圖等切，透過Codex生成2D插畫圖。然後Claude負責審稿、拼接。\n\n**- 世界尺寸 41,238 × 25,950 px**（約 10.7 億 px）。**528 格圖塊拼接(**每格 2048 × 2048 )\n- 確保Codex生成品質，Claude製作prompt範本與標準參考圖例(道路、樹、水、綠地顏色)，但目前還無法100%一致\n- 使用開源數據：openstreet、政府開放資料、個人GPS路線數據\n- 介面stitch + 我自己寫的OpenPencil套件\n\n[地圖彩蛋][功能]\n\n🚗 忠孝東路車流、淡水線列車、松山機場降落\n\n🎡 兒童新樂園、🚢台北港拖船\n\n⚾ 小巨蛋跑步的人、新莊棒球場全壘打煙火、今年101 攀爬活動\n\n🚴 公路車路線：風櫃嘴與二子坪的公路車\n\n🗺 分類切換與中英介面\n\n[現況]\n\n目前還在為完成，擴圖製作中，逐步增加地圖的小互動，有趣資訊\n\n更新，完成手機版與Loading測試，但遇到觸控與UX問題，明天個網提供網址\n\n[其他]\n\n- 本次專案使用Claude + Remtion + Claude 影片skill + 串 Meta 社群API。會隨著開發進度，自動剪輯、發布影片\n\n- 可到「微縮台灣地圖」查看開發進度，主要是個人的一些技術研究用途\n\n#微縮台灣地圖 #MiniatureTaiwan #插畫地圖 #台北",
+    "author": "HC Chen",
+    "image": "/groups/1224997379198346/permalink/1467717604926321/"
+   }
   },
   {
    "id": "f16010f66531c80f",
@@ -34,7 +44,12 @@
    "saved_at": "2026-12-02T21:10:00.000+08:00",
    "collections": [],
    "status": "inbox",
-   "updated_at": "2026-12-02T21:10:00.000+08:00"
+   "updated_at": "2026-12-02T21:10:00.000+08:00",
+   "preview": {
+    "text": "做 RAG 卡在資料散在 PDF、資料庫、API，不知道怎麼餵給大模型？\n開源框架 LlamaIndex 在 GitHub 有 53,000 多顆星，用資料連接器把 API、PDF、文件、SQL 等資料接進來，再用索引和圖整理好，讓大模型檢索後回答。\n可以先這樣試：\n1️⃣ pip install llama-index-core，再裝你要接的模型套件（OpenAI 或本機 Ollama 都有範例）\n2️⃣ 用 SimpleDirectoryReader 讀進資料夾裡的文件\n3️⃣ 建 VectorStoreIndex，再用 query_engine 對自己的資料發問\n提醒：接雲端模型要自備 API 金鑰、會有費用，金鑰不要寫死在程式裡外流；官方現在主力是另一套雲端平台 LlamaParse，開源框架照樣可以用📌\n你會先拿它問哪種資料？\nA 公司內部文件  B 論文與 PDF  C 資料庫報表\n更多神器在 Threads @0xspeter\n#GitHub #開源 #LlamaIndex #RAG #AI工具",
+    "author": "今天GitHub又瘋了-AI研究所",
+    "image": "/reel/3310833905973935/"
+   }
   },
   {
    "id": "8c11fc228f532b4a",
@@ -46,7 +61,12 @@
     "お気に入り"
    ],
    "status": "inbox",
-   "updated_at": "2026-12-02T21:10:00.000+08:00"
+   "updated_at": "2026-12-02T21:10:00.000+08:00",
+   "preview": {
+    "text": "做 RAG 卡在資料散在 PDF、資料庫、API，不知道怎麼餵給大模型？\n開源框架 LlamaIndex 在 GitHub 有 53,000 多顆星，用資料連接器把 API、PDF、文件、SQL 等資料接進來，再用索引和圖整理好，讓大模型檢索後回答。\n可以先這樣試：\n1️⃣ pip install llama-index-core，再裝你要接的模型套件（OpenAI 或本機 Ollama 都有範例）\n2️⃣ 用 SimpleDirectoryReader 讀進資料夾裡的文件\n3️⃣ 建 VectorStoreIndex，再用 query_engine 對自己的資料發問\n提醒：接雲端模型要自備 API 金鑰、會有費用，金鑰不要寫死在程式裡外流；官方現在主力是另一套雲端平台 LlamaParse，開源框架照樣可以用📌\n你會先拿它問哪種資料？\nA 公司內部文件  B 論文與 PDF  C 資料庫報表\n更多神器在 Threads @0xspeter\n#GitHub #開源 #LlamaIndex #RAG #AI工具",
+    "author": "今天GitHub又瘋了-AI研究所",
+    "image": "/reel/3310833905973935/"
+   }
   },
   {
    "id": "ed7f5c58b6fb4038",
@@ -56,7 +76,12 @@
    "saved_at": "2026-11-18T08:22:25.000+08:00",
    "collections": [],
    "status": "inbox",
-   "updated_at": "2026-11-18T08:22:25.000+08:00"
+   "updated_at": "2026-11-18T08:22:25.000+08:00",
+   "preview": {
+    "text": "轉貼\n用AI學任何事：不寫一行程式，把氣象署36年7萬筆地震資料變成互動3D模型，看見板塊| Claude + Antigravity - YouTube\n\nhttps://www.youtube.com/watch?v=AB3mBFUOFk4\n\n方法\n\n用AI學習-把7萬筆地震變3D模型 - Google 文件\n\nhttps://docs.google.com/document/d/1uWMKK_igsB-MIPe0kexCDId70Fjh62V3Pm1I0etmyVg/edit?tab=t.0\n\n成果\n\n台灣地震 3D 空間分佈 (1990–2025)\n\nhttps://studio-101.github.io/taiwan-earthquake-site/",
+    "author": "陳振宇",
+    "image": "https://www.facebook.com/photo.php?fbid=30200623192858877&set=gm.3780372192130819&type=3"
+   }
   },
   {
    "id": "933783f7b90b6bf4",
@@ -68,7 +93,12 @@
     "お気に入り"
    ],
    "status": "inbox",
-   "updated_at": "2026-11-17T18:23:09.000+08:00"
+   "updated_at": "2026-11-17T18:23:09.000+08:00",
+   "preview": {
+    "text": "終於不用複製貼上！\n──Claude 跟 ChatGPT 各自做擅長的事情，完成後通知對方\n\n我訂閱了 Claude 跟 ChatGPT，因為它們各自擅長不同的任務。\n畫圖，我一定先交給 ChatGPT；\n做動畫，我優先用 Claude。\n\n我設計了一系列角色 IP「KT 和黑糖」，會出現在我社群的影片和圖卡裡。 以前要畫新姿勢、新道具，都是我自己來：請 Claude 寫提示詞，複製貼到 ChatGPT，畫好再下載貼回去。\n\n畫圖的次數越來越多，有時候我還希望 AI 自己判斷「這裡該放什麼圖」。 這時候我想要的是，Claude 能自己把畫圖的需求，丟給擅長畫圖的那位「同事」。 我介入的次數越少越好，讓它們互相協力完成。\n\n剛好看到網路上有人在分享怎麼串接兩個 AI，附上要安裝的程式。 我就問 Claude：「我需要裝這個嗎？」 順便說了我的目的：不想再複製貼上。\n\nClaude 的回答是，不需要裝。\n我需要的是一份交接清單。\n\n■ 交接清單裡寫了什麼\n\n清單是寫給另一個 AI 看的，內容跟同事交接工作差不多：\n\n・要先跟我確認的事：例如角色的眼鏡是黑框還是金框\n・開始前的檢查：畫圖功能能不能用，不能用就停下來告訴我\n・每一批要畫什麼：姿勢、表情、道具，各附參考圖\n・畫完怎麼檢查：眼鏡、髮型、黑糖身上有沒有雜色、圖裡有沒有多出文字\n・不合格怎麼辦：重畫一次，還不行就停下來回報\n・檔案放哪裡、怎麼命名\n\n清單是 Claude 寫的，我只講了需求。\n\n■ 我好奇的是：Claude 怎麼叫 ChatGPT 開工？畫完又怎麼通知 Claude？\n\n答案比我想的簡單。\n\nClaude 和 ChatGPT 都有能直接在電腦上做事的桌面版 Agent：Claude 的叫 Claude Code，ChatGPT 的叫 Codex，而且 Codex 會畫圖。 Claude Code 在背景下一行指令，把清單裡的畫圖任務派給 Codex，然後等它做完。\n\nCodex 畫好，把圖存進資料夾。 Claude 等到 Codex 做完，就去同一個資料夾拿圖，照清單檢查，再接著去背、切圖、歸檔。\n\nCodex 做完，就等於通知了 Claude。 是 Claude 叫 Codex 開工的，它會一直等到 Codex 交件，再接手下一步。 兩個 AI 溝通的地方，就是那個共用的資料夾。\n\n我那天就這樣做出了 32 件角色和道具素材。\n\n■ 有訂閱兩邊的人，可以這樣開始\n\n➊ 打開 Claude 桌面版 App 的「Code」分頁，跟它說：「幫我裝好 Codex，用我的 ChatGPT 帳號登入」。 安裝 Claude 會自己處理，你只要在跳出來的網頁登入。\n\n➋ 講你的需求，最後加一句：「寫成給另一個 AI 照著執行的交接清單」。\n\n➌ 把清單存進資料夾，請 Claude 一併寫好開工指令，貼到 Code 分頁。 我那天實際用的是這段，一樣是 Claude 寫的：\n\n開工 版面互動素材：讀「KT火柴人與黑糖_動畫角色/版面互動素材_生圖與後製指令.md」並照做。每批用最長逾時執行或放背景跑並確認檔案產生；Codex 存檔失敗就改用可寫入工作資料夾的模式重跑；全部完成後跳 Mac 通知給我，並回報結果。\n\n裡面的技術字眼看不懂沒關係，Claude 會照你的需求寫對。\n\n全程不用打開終端機，只在對話框打字，跳出確認視窗時按允許。 之後想多畫一批，改清單裡的一行，再說一次「照做」。\n\n清單每一項怎麼寫、完整步驟，我寫在方格子，連結放在留言。\n\n以後再也不用複製貼上了。\n它們兩個會互相溝通，",
+    "author": "Kangtin You",
+    "image": "https://www.facebook.com/photo.php?fbid=10229431267925178&set=gm.1438132931723998&type=3"
+   }
   },
   {
    "id": "2d4685514e43e8f8",
@@ -78,7 +108,12 @@
    "saved_at": "2026-11-12T23:12:29.000+08:00",
    "collections": [],
    "status": "inbox",
-   "updated_at": "2026-11-12T23:12:29.000+08:00"
+   "updated_at": "2026-11-12T23:12:29.000+08:00",
+   "preview": {
+    "text": "台中牛肉麵霸主最新民調出爐，1. 吳家莊頂級牛肉麵、2. 六六順牛肉麵、3. 聞香牛肉麵前三強，由全台地區八百多萬用戶巨頭企業旗下項目統合出榜單，可惜的提督府三強跌出前十五名，多了一碗、孫山東、門前、手作等\n\n完整名單如下4. 可口牛肉麵、5. 一碗牛肉麵 臺中青島店、6.、7. 大山牛肉麵、8. 孫山東家常麵、9. 小初店、10. 洄味牛肉麵崇德店、11. 上泓園川燙牛肉麵、12. 門前隱味牛肉麵、13. 手作麵館，14. 真川味\n不過有檸檬人認為分享整理榜單或是彙整是為了葉沛特定商家🤣甚至在脆上做文章，包含但不限於台北牛肉麵節、我自己吃過的牛肉麵特輯，要的話也是推宣外送平台或是類似這次的美食平台，還在弄單店不就是太慢了嗎，一次用這麼多店家那甲方會能接受嗎",
+    "author": "台灣找美食",
+    "image": "https://www.facebook.com/photo.php?fbid=1127528476705174&set=a.160293233428708&type=3"
+   }
   },
   {
    "id": "6b1007462278a78a",
@@ -88,7 +123,12 @@
    "saved_at": "2026-11-04T17:07:31.000+08:00",
    "collections": [],
    "status": "inbox",
-   "updated_at": "2026-11-04T17:07:31.000+08:00"
+   "updated_at": "2026-11-04T17:07:31.000+08:00",
+   "preview": {
+    "text": "最近在 X 看到 @Saccc_c 用 AI 做的《小王子》3D 遊戲，畫面美得不得了 🌹 作者花了 16 天，用 Opus 5.5、Tripo、Blender 和 Unity 把小王子的星際旅程做成可以親自探索的遊戲。\n\n看完很受啟發，於是我也試著用一套更精簡的流程來做。\n\n🪐 Little Planet\n一個瑪利歐銀河風格的小星球：小王子要保護他的玫瑰，抵擋一波又一波的猴麵包樹殭屍。可以種星星花、撒種子攻擊、幫玫瑰澆水，還要小心會噴發的火山。\n\n⏱ 開發只用了約 5.5 小時（原作 16 天），而且我一次都沒有碰過 Unity。\n\n■ 工作流程\n・參考圖：ChatGPT Image 2.5\n・3D 模型：Tripo（連骨架都自動綁好）\n・動作：NVIDIA Kimodo（在自己電腦上，用文字生成動作）\n・設計／程式／畫面檢查：全部交給 Opus 5.5\n・Unity：由另一個 Claude 全程操作\n沒有手動打開過 Blender，不需要付費的 Auto-Rig Pro，也不用 Mixamo。\n\n■ 動畫\n走路、跑步、澆水、播種、殭屍的動作，全部是用 NVIDIA Kimodo，像「一個小孩輕快地走路」這樣用一句話描述就生成出來的。一個關鍵影格都沒有手動做。\n\n■ Unity\n我只是給 Claude 下指示，從場景搭建、戰鬥系統、畫面移植，一直到 Windows 和 WebGL 版本，全部由它完成。\n\n■ 超快載入\n網頁版總共只有 14MB，大約 3 秒就能開始玩。\n\n■ 接下來\n整套流程已經大幅精簡，之後要擴充內容，是「幾小時」而不是「幾天」的事。\n\n📚 完整工作流程教學\n每一步我都整理成了詳細教學，只限我的 Facebook 訂閱者觀看：\n・我實際用的每一個工具和設定\n・讓 AI 自己檢查畫面、一輪一輪變好看的方法\n・用一句話生成角色動作的技巧\n・讓 AI 全自動操作 Unity 的流程\n・過程中踩過的坑和解決方法\n想學的話，按我專頁的「訂閱」就可以看到完整教學 👇\n\n當然，原作的世界豐富得多、也更有電影感，還有原著八個章節的故事，非常值得一玩，可以在 X 上搜尋 @Saccc_c 找到。\n我這個只有一個星球加戰鬥，是一個「AI 到底可以多快把好看的3D遊戲做出來」的實驗。\n\n#AI遊戲開發 #小王子 #ClaudeAI #NVIDIA #Kimodo #Unity #獨立遊戲",
+    "author": "AISongMan",
+    "image": "/reel/1417376396582737/"
+   }
   },
   {
    "id": "a3bf3aa922b5857b",
@@ -100,7 +140,12 @@
     "お気に入り"
    ],
    "status": "inbox",
-   "updated_at": "2026-10-24T17:16:58.000+08:00"
+   "updated_at": "2026-10-24T17:16:58.000+08:00",
+   "preview": {
+    "text": "砌左成晚。 燈喺淘寶亂咁淘返嚟。。。",
+    "author": "Ricky Lo",
+    "image": "https://www.facebook.com/photo.php?fbid=10164782408403397&set=gm.28687960350846558&type=3"
+   }
   },
   {
    "id": "35e834063bf57e91",
@@ -110,7 +155,8 @@
    "saved_at": "2026-10-16T19:43:30.000+08:00",
    "collections": [],
    "status": "inbox",
-   "updated_at": "2026-10-16T19:43:30.000+08:00"
+   "updated_at": "2026-10-16T19:43:30.000+08:00",
+   "preview_attempted_at": "2026-12-10T03:51:25.943940+00:00"
   },
   {
    "id": "2af1b6c199caf970",
@@ -122,7 +168,8 @@
     "お気に入り"
    ],
    "status": "inbox",
-   "updated_at": "2026-10-15T00:55:25.000+08:00"
+   "updated_at": "2026-10-15T00:55:25.000+08:00",
+   "preview_attempted_at": "2026-12-10T03:51:25.943940+00:00"
   },
   {
    "id": "abc9cf90f33a48dc",
@@ -134,7 +181,12 @@
     "お気に入り"
    ],
    "status": "inbox",
-   "updated_at": "2026-10-15T00:53:29.000+08:00"
+   "updated_at": "2026-10-15T00:53:29.000+08:00",
+   "preview": {
+    "text": "Claude 額度用完，除了等還能幹嘛？\n\n先破一個誤會：切到便宜的模型沒用，5 小時額度是所有模型共用的。三招都免費 👇\n\n1️⃣ 視窗別關，你去忙你的：新版 Claude Code（v2.1.234 以上、claude.ai 訂閱登入）會在原地等，額度一重置自己接著做\n2️⃣ 換一顆腦：裝 Ollama，打 ollama launch claude，同一個 Claude Code 改用你電腦裡的開源模型，不吃 Claude 額度\n3️⃣ 換手：ChatGPT 免費帳號也能用 Codex 桌面版，叫它先讀你的 CLAUDE.md，接著把小任務做完\n\n★ 下次少爆一點：換新工作就下 /clear，不花額度；/compact 反而要把整段對話重讀一遍\n\n先存起來，下次額度爆了用得到。\n追蹤 @ai.lanrenbao 看更多\n\n畫面來源：\n・Ollama 官方部落格 https://ollama.com/blog/launch\n資料來源：Claude Code 官方文件（errors／interactive-mode／costs）、Claude Help Center、Ollama 文件、OpenAI Codex Pricing\n\n#Claude #ClaudeCode #Ollama #Codex #AI工具 #AI懶人報",
+    "author": "AI懶人報",
+    "image": "/reel/1418960076459288/"
+   }
   },
   {
    "id": "f4d028bf38cc1dc6",
@@ -146,7 +198,12 @@
     "お気に入り"
    ],
    "status": "inbox",
-   "updated_at": "2026-10-04T02:05:44.000+08:00"
+   "updated_at": "2026-10-04T02:05:44.000+08:00",
+   "preview": {
+    "text": "【工程小教室】Cloudflare 開源了一個「把 coding agent 變資安稽核員」的 skill，但真正值得學的是它怎麼馴服 LLM 的不可靠\n​\nCloudflare 在 GitHub 上開源了一個叫 security-audit-skill 的東西（MIT 授權）。一句話：它把你的 coding agent 變成一個資安稽核員，你只要在專案裡跟它說「security audit this codebase」，它就自動跑起來。\n​\n但如果你只看到「哦，又一個 AI 找漏洞工具」，就錯過重點了。這個 skill 是 Cloudflare 內部那套「漏洞探勘 harness」的種子——那套後來長成多階段、跨機隊的系統，而這個開源版，是它最初的單一 repo 起點。真正值錢的，是它怎麼讓一群會唬爛的 LLM，產出你敢信的資安報告。\n​\n▋ 它怎麼跑：六個階段，一條生產線\n​\n它不是叫一個 agent「你去把漏洞找出來」就完事，而是把稽核拆成六道工序，每道工序派不同的隔離 agent：\n​\n1️⃣ Reconnaissance（偵察）\n先畫地圖：架構、信任邊界、輸入面、過去的證據，寫進 architecture.md 跟 coverage-ledger.json。這個 ledger（覆蓋率帳本）是關鍵，後面所有進度都對它記帳。\n​\n2️⃣ Coverage-led hunting（照覆蓋率狩獵）\n從帳本切出一個個單位，派隔離的 hunter 去查，每個 hunter 記錄自己查了什麼，再用「覆蓋率評審」去挑哪裡還有漏網。\n​\n3️⃣ Candidate validation（候選驗證）\n每一個疑似漏洞，都交給一個「全新的、沒參與過發現的」verifier，而且它的任務是「想辦法推翻它」。\n​\n4️⃣ Structured output（結構化輸出）\n把結果寫成 confirmed／needs_validation／rejected 三種紀錄進 findings.json，並用 report-schema.json 驗證格式。\n​\n5️⃣ Independent record verification（獨立複核）\n再派全新 agent 去核對最終的原始碼宣稱。有實質替換的，再上一個獨立 verifier。\n​\n6️⃣ Target-neutral reporting（中立報告）\n最後從「已驗證的紀錄」跟覆蓋率帳本，導出 REPORT.md 等報告。\n​\n＊注意 4、5 兩階段旁邊還掛了兩支零依賴的 Node 驗證器（validate-findings.cjs、validate-coverage-ledger.cjs），在建帳本後、每次改動後、每次替換後都自動跑。這不是給人看的形式，是機器強制的關卡。\n​\n▋ 這才是核心：三個設計，把「LLM 會唬爛」這件事工程化解掉\n​\nLLM 拿來做資安最大的問題就是——它會很有自信地報一個根本不存在的漏洞（幻覺），或很有自信地說「沒問題」。Cloudflare 這套的聰明，全在怎麼把這個不可靠性關進籠子：\n​\n1️⃣ 對抗式驗證：找的人，永遠不能是驗的人\n「檢查一個 finding 的 agent，絕不會是發現它的那個 agent。」而且驗證者的任務不是「確認」，是「證偽」——想辦法推翻它。這一條直接砍掉「自己說自己對」的幻覺迴圈。這跟我寫 LangChain 用 Jev 當評估員那系列是同一個原則：評的人要獨立於做的人，判斷才有意義。\n​\n2️⃣ 三種裁決，把「不確定」做成一等公民\n— confirmed",
+    "author": "工程師米奇",
+    "image": "https://www.facebook.com/photo.php?fbid=1407439334870104&set=a.352784387002276&type=3"
+   }
   },
   {
    "id": "6fa8672450322c62",
@@ -156,7 +213,12 @@
    "saved_at": "2026-08-30T13:29:43.000+08:00",
    "collections": [],
    "status": "inbox",
-   "updated_at": "2026-08-30T13:29:43.000+08:00"
+   "updated_at": "2026-08-30T13:29:43.000+08:00",
+   "preview": {
+    "text": "Learn English with Rabiya 💖  #fyp #EnglishVocabulary #EnglishTips #SpeakEnglish #ESL",
+    "author": "Online English for Kids",
+    "image": "/reel/1319731086595473/"
+   }
   },
   {
    "id": "7a439a1c46317eac",
@@ -168,7 +230,12 @@
     "お気に入り"
    ],
    "status": "inbox",
-   "updated_at": "2026-08-26T10:45:19.000+08:00"
+   "updated_at": "2026-08-26T10:45:19.000+08:00",
+   "preview": {
+    "text": "特斯拉 Model Y 音響系統配備有 15 個揚聲器與 1 個重低音，搭配 2 個擴大機；Model 3 配備 17 個揚聲器、2 個重低音，搭配 2 個擴大機。雖然沒有掛上柏林之聲（Burmester）、Harman Kardon 或 B&O 等高階音響品牌，但特斯拉原廠音響系統仍能提供細節豐富、低音飽滿的聆聽體驗。\n\n為了充分發揮音響硬體實力，特斯拉也提供 5 段等化器（EQ），讓車主能依照個人喜好調整不同頻率的表現，並搭配「沉浸式音效」功能，進一步強化整體環繞感與空間感。\n\n特斯拉官方針對不同車型有提供音頻設定建議清單：",
+    "author": "CJay Tech",
+    "image": "https://www.facebook.com/photo.php?fbid=1589105869274083&set=a.441511007366914&type=3"
+   }
   },
   {
    "id": "23c59797f0c158b3",
@@ -178,7 +245,12 @@
    "saved_at": "2026-08-17T14:32:13.000+08:00",
    "collections": [],
    "status": "inbox",
-   "updated_at": "2026-08-17T14:32:13.000+08:00"
+   "updated_at": "2026-08-17T14:32:13.000+08:00",
+   "preview": {
+    "text": "相信很多朋友\n都知道我們家有在做緊安保姆\n每年至少接一個小孩似乎也成了一個慣例\n就連童軍活動、志工聚會、兄弟會\n大家見面也都會問小孩呢？\n很開心周邊的朋友們都愛著他們\n\n緊安保姆老實說很累\n因為7×24小時在照顧\n而且每年都在夜奶人森\n但不做\n這些等家孩子要去哪\n在台灣社福機構根本不夠收\n然後寄養家庭也沒這麼多\n所以緊安保姆就成了隨時待命的一群人\n社工通常電話來當天就送來了\n而且送來的孩子生活作息一切空白\n我們重新教導跟養成\n還好我已經習慣玩RPG養成遊戲\n但夜奶人森跟無止盡的洗屁股還是會很累\n\n從2022/10/7接到小四開始\n到今年已經的小八\n每個孩子都有奇葩的故事\n說不完的故事\n今年小八因為原生家庭媽媽的反反覆覆\n只帶兩個月就又接回去了\n所以趁空檔\n利用AI 寫了首歌\n送給這些等家的孩子\n\n#借住幸福\n#這社會太多冷酷無情的事\n#我們能做的就是盡量接住你們\n\nhttps://youtu.be/xNCbz2sRbFk?si=ETBYaH7fSTiOT9BT",
+    "author": "Jay Chou",
+    "image": ""
+   }
   },
   {
    "id": "ee448ce2bb3cf732",
@@ -190,7 +262,12 @@
     "お気に入り"
    ],
    "status": "inbox",
-   "updated_at": "2026-07-28T01:46:24.000+08:00"
+   "updated_at": "2026-07-28T01:46:24.000+08:00",
+   "preview": {
+    "text": "小弟開發維護的「Studio0808 全能影音下載器」今天做小小更新改版囉！\n\n這次重點修復了 Facebook 影片下載問題，並將核心組件全部打包預載，新電腦不用再花時間等待下載更新，解壓即用！\n\n大家如果覺得好用，記得到 GitHub 專案幫我按個 ⭐️ Star (星星) 支持一下，感謝大家哦！\n\n⭐ GitHub 專案 ：\nhttps://github.com/begin0808/download\n\n💻 線上說明網頁&下載：\nhttps://begin0808.github.io/download/\n\n歡迎分享給身邊有影音下載需求的朋友喔！\n如果有任何建議也歡迎留言告訴我～😊\n\n#Studio0808 #影音下載器 #免費開源軟體 \n#GitHub #Antigravity",
+    "author": "李佳恩",
+    "image": "https://www.facebook.com/photo.php?fbid=28293900230203001&set=gm.1741332487050959&type=3"
+   }
   },
   {
    "id": "6888f73f994e0afb",
@@ -202,7 +279,12 @@
     "お気に入り"
    ],
    "status": "inbox",
-   "updated_at": "2026-07-25T00:56:03.000+08:00"
+   "updated_at": "2026-07-25T00:56:03.000+08:00",
+   "preview": {
+    "text": "# 介紹一下我自行開發的開源 OpenClaw Dashboard：MCC\n# 我想大家一定會想，在 2026 這個 AI 爆炸的時間點還會缺你這一套 dashboard 嗎 \n> **且聽我解釋一下：**\n\n大家安裝 OpenClaw 等等 Agents，很多人是裝在本地的 Mac 或是本地電腦上，但我習慣放在 *雲端 VPS* 上，以這個需求來說，我需要一套 dashboard 協助我管理一些日常的維運需求，因為我沒有螢幕可以看啊．於是在今年過年後便開始當成 side project 自己慢慢刻，架設在 Ubuntu Linux．目前運作也算穩定，陸續也提供少部分客戶免費使用，不過用的人畢竟不多，想想乾脆開源，用的人多了，這些 token 才值得啊，順便也想透過大家反饋持續改進．\n\n這套 dashboard 整合我自己的工作流，包含每日晨報(含PodCast)，Line 線上客服，排程管理，第二大腦(Obsidian免費同步)，排程備份，等功能．\n\n全部介紹完可能天黑了，我今天先只介紹*晨報功能*：\n> 每日晨報這種老套功能有什麼好介紹的？不就是跟 Agent 講兩句就搞定了嗎？\n\n我本來也是這麼想的，直到發現我越來越貪心，主題一多 agent 竟然 timeout 了？context 也不夠，整個 cron 都跑不了，加上後來又想，乾脆讓系統幫我產出 PodCast 通勤時用聽的，功能越來越多，這不是我一開始想像的晨報啊～\n> **痛點：**\n\n搜尋大量資料卡住、踩到 context 上限、Agent 與程序 timeout、撞上 LLM rate limit，新聞還得去重（你不想看昨天已經看過的重複新聞） ——這件事忽然就沒那麼穩定。 這時一套「分段、明確」的 prompt 系統就有其必要：我們要的是每天穩定的產出，而不是每天像在開獎的不穩定感。\n\n於是，第101個應用，晨報系統誕生了：\n> 晨報系統能幫你什麼？\n## **與 Cron 協作整合**\n\n晨報本質上是 cron ＋ prompt ＋ agent ＋ search 的協作成果。可視化的 Cron 頁面讓你管理每個主題要用哪個 LLM、細部調整 Prompt，讓晨報快速上線、好維護。\n## **成本控管**\n\n便宜的模型用在簡單的 task，敏感、複雜的議題交給歐美主流模型——每個主題各自配置，如何調配由你決定。\n## **主題管理**\n\n需要的主題隨需增加、產出時間自行調整，一切都在你的掌握之中。\n## **Podcast**\n\n晨報沒時間看？用聽的。以免費的 Edge-TTS 把晨報合成為 Podcast 音檔，還可請 Agent 先潤稿。\n## **網址推送，瀏覽器直接開啟**\n\n用 Cloudflare Quick Tunnels ＋ token 驗證，不必自己設定網域，系統會自動把方便又安全的晨報網址推送到你的通訊軟體。\n## **新聞去重**\n\n在產生 prompt 的階段就對來源 URL 去重，避免昨天看過的新聞今天又出現，讓每天的晨報都是新的。\n## **報告產出與匯出**\n\n多主題分段搜尋後合併成單份報告，轉為 HTML、套用你的格式模板，並可同步匯出到 Obsidian vault 長期保存。\n\n> 注意事項：\n* 這個系統是分開主題在不同時間產出各段晨報，避免 agent timeout 以及後端 LLM API 同時大量使用超出 rate limit 限制，做後再整合成一份統整報告．\n* 系統會有對應的預設新聞 templates，不滿意自己瀏覽器中改一",
+    "author": "Ani Chen",
+    "image": "https://www.facebook.com/photo.php?fbid=4098321926987265&set=gm.1738887890628752&type=3"
+   }
   },
   {
    "id": "fcc7451e8bc8b7a0",
@@ -214,7 +296,12 @@
     "お気に入り"
    ],
    "status": "inbox",
-   "updated_at": "2026-07-24T09:20:37.000+08:00"
+   "updated_at": "2026-07-24T09:20:37.000+08:00",
+   "preview": {
+    "text": "又一個大神推出新 Agent Openworker，平替 ChatGPT Work/Claude Cowork\n\n前兩天被訪問口出豪語「全世界只有我一個人帶過 Sam Altman 和  Dario Amodei 」的大神吳恩達也出手了！推出以 APP 形式存在的 AI Agent Openworker，終於打破目前 APP 形式只有 Codex/Cowork 以及 CLI 龍蝦和 Hermes 的獨大局面了！\n\n安裝起來看了一眼功能還十分陽春，但該有的都有。Tool Use、Web search、GitHub、Google 全家桶都能直接啟動，雖然不像商用產品這麼多 Connectors，但已經能動起來了。\n\n如果是商用模型 Claude/GPT/Gemini目前是沒看到訂閱制的，要用 API KEY，但我們怎麼可能這麼凱，當然是用自帶的 DGX Spark 來跑相容端點啊！\n\n用了地端的 Nemotron-3-super 120b，效果不差，幾個工具都接起來用了，陽春歸陽春，但至少我們又有新的 Agent 可玩了。\n\n如果是 macOS 的使用者直接安裝，大家快點裝起來！",
+    "author": "胡嘉璽",
+    "image": "https://www.facebook.com/photo.php?fbid=122173284302977113&set=gm.1738577190659822&type=3"
+   }
   },
   {
    "id": "b06983b5712aca2e",
@@ -226,7 +313,12 @@
     "お気に入り"
    ],
    "status": "inbox",
-   "updated_at": "2026-07-13T02:32:09.000+08:00"
+   "updated_at": "2026-07-13T02:32:09.000+08:00",
+   "preview": {
+    "text": "**KKTerm（乖乖 Term）機房管理模組正式上線嘍！**\n\nKKTerm 是一款支援多平臺(Windows, Mac, Linux)的連線管理工具，把 **終端機、SSH、SFTP、RDP/VNC** 全部收進同一扇視窗，連線清單、跳板、port forwarding 一站搞定；還有一個 **AI Dashboard**，你只要一句話就能生出「自動產生 QR Code」這類專屬小工具。\n\n而這次，我們帶來全新的 **IT Ops 機房管理模組** 🎉 —— 把你散落各地的機房、機櫃與設備完整「畫」出來，規劃、盤點、交接一次到位！\n\n✨ **IT Ops 新功能亮點**\n\n**站台階層一目了然**\n站台 → 機房 → 機櫃 → 裝置層層展開，從台北、新竹到高雄，找設備再也不用翻遍 Excel。\n\n**三種視角自由切換**\n・**正視圖**：機櫃 U 位排列、設備型號、上下架狀態清清楚楚\n・**平面圖**：藍圖式俯瞰整間機房的機櫃佈局\n・**2.5D**：立體等角視角，機房空間感一眼看懂，還能從四個角落旋轉檢視\n\n**拖拉即可佈署**\n機櫃、監視攝影機、空調主機、不斷電系統、環境感測器、煙霧偵測器、滅火器、維修推車…從物件選擇器直接拖進地板格，機房規劃就像玩積木一樣直覺。\n\n**機櫃資訊隨手可查**\n每個機櫃的裝置數量與登錄功耗（可對照機櫃電力容量）直接標在圖上，滑鼠移上去還能看到 U 位使用率、深度與設備清單。\n\n**最重要的功能-管理乖乖~**\n\n機櫃上可以放乖乖並且設定過期日，越接近過期日顏色會變黯淡，提醒管理者該換了！別忘了每座機櫃頂上都能擺一包，保佑機房長長久久、平安順利 😄\n\n**下載連結我放在留言區，覺得好用可以到 Github 給個星，感謝！**\n\n#KKTerm #乖乖Term #ITOps #機房管理 #資料中心 #維運工具 #DataCenter",
+    "author": "蔡文聰",
+    "image": "https://www.facebook.com/photo.php?fbid=10164488451258908&set=gm.1344100223954727&type=3"
+   }
   },
   {
    "id": "bdbb8c31832a8146",
@@ -236,7 +328,12 @@
    "saved_at": "2026-07-12T14:29:31.000+08:00",
    "collections": [],
    "status": "inbox",
-   "updated_at": "2026-07-12T14:29:31.000+08:00"
+   "updated_at": "2026-07-12T14:29:31.000+08:00",
+   "preview": {
+    "text": "拿起已經無法購買中文書的 kindle 進行了幾天的改造，終於可以使用並釋出了。\n\nhttps://github.com/pcedison/kindle-LLM-token-display\n\n有興趣的朋友可以下載試試看，記得 kindle 一定要先越獄成功才能安裝這一個token 額度顯示器",
+    "author": "Marcus Hsieh",
+    "image": "https://www.facebook.com/photo.php?fbid=27998832186369333&set=gm.1729201214930753&type=3"
+   }
   },
   {
    "id": "dcdaa28929ff3043",
@@ -246,7 +343,12 @@
    "saved_at": "2026-07-12T14:29:31.000+08:00",
    "collections": [],
    "status": "inbox",
-   "updated_at": "2026-07-12T14:29:31.000+08:00"
+   "updated_at": "2026-07-12T14:29:31.000+08:00",
+   "preview": {
+    "text": "Contribute to pcedison/kindle-LLM-token-display development by creating an account on GitHub.",
+    "author": "",
+    "image": "https://opengraph.githubassets.com/75b4574f731c459c75243ac5cc8a9a359eb3ce8d150a3c496959732a15179334/pcedison/kindle-LLM-token-display"
+   }
   },
   {
    "id": "a5ad5314506adc9b",
@@ -256,7 +358,12 @@
    "saved_at": "2026-07-11T18:26:50.000+08:00",
    "collections": [],
    "status": "inbox",
-   "updated_at": "2026-07-11T18:26:50.000+08:00"
+   "updated_at": "2026-07-11T18:26:50.000+08:00",
+   "preview": {
+    "text": "把 73 個品牌視覺基因寫成 AI 看得懂的 Markdown，取代整套設計系統\n👇👇👇 完整文章在留言區👇👇👇",
+    "author": "動區動趨 BlockTempo - 由社群而生的區塊鏈媒體 - Media for Blockchain",
+    "image": "https://www.facebook.com/photo.php?fbid=1704303215037431&set=a.392963179504781&type=3"
+   }
   },
   {
    "id": "7d1273206d26db25",
@@ -268,7 +375,12 @@
     "お気に入り"
    ],
    "status": "inbox",
-   "updated_at": "2026-07-02T13:03:59.000+08:00"
+   "updated_at": "2026-07-02T13:03:59.000+08:00",
+   "preview": {
+    "text": "小時候玩《Space Impact》玩到手機沒電還捨不得關機。這次不是單純復刻,而是重新設計了一次:如果船不是一條血條,而是「一整艘會剝落的像素」呢?\n\n打開網頁就能玩,不用安裝、不用註冊\n\n開發者規格表\n\n機型     PIXEL HULL\n\n畫面     126×72 內部解析度,整數倍放大\n\n色彩     嚴格雙色(亮綠底 + 深綠前景)\n\n字型     0 外部字型檔,全手繪點陣字\n\n音效     jsfxr 程序化生成,無音檔\n\n模式     Arcade 8 關 ／ Daily 每日挑戰\n\n三個原版沒有的設計,是這次真正想做的\n\n1️⃣ 船體會「剝落」—— 你的船由十幾顆像素組成,中彈就一顆顆掉,船真的變小、火力變弱;吃到補給再補回來。血條、視覺回饋、風險與獎勵,三件事一次做完。\n\n2️⃣ 每日挑戰,全球同一局——用日期當種子,今天全世界玩家遇到的敵人波次、道具掉落都完全一樣。破關後一鍵複製 emoji 成績去炫耀,連勝紀錄存在瀏覽器裡,不用帳號、沒有後端。\n\n3️⃣ 7 種敵人各自有腦——drone、darter、bomber、diver、俯衝鎖定、鋸齒反彈、砲塔瞄準、群湧包夾,8 關各配一隻獨立造型的 Boss,低血量會暴走加速。過關後還能從 3 張升級卡選 1(連射/ Vampire Survivors。\n\n技術底層\n\nPhaser 4 + TypeScript 6,Vite 8(Rolldown 打包)開發\n\n線上試玩連結跟原始碼放留言區,歡迎按幾下方向鍵回味一下童",
+    "author": "沈弘哲",
+    "image": "https://www.facebook.com/photo.php?fbid=27343872791942143&set=gm.1720731732444368&type=3"
+   }
   },
   {
    "id": "3b0399bc8c6996af",
@@ -278,7 +390,12 @@
    "saved_at": "2026-07-01T08:46:11.000+08:00",
    "collections": [],
    "status": "inbox",
-   "updated_at": "2026-07-01T08:46:11.000+08:00"
+   "updated_at": "2026-07-01T08:46:11.000+08:00",
+   "preview": {
+    "text": "Hundreds of models & providers. One command to find what runs on your hardware. - AlexsJones/llmfit",
+    "author": "",
+    "image": "https://opengraph.githubassets.com/16b1c4c11047964cdeb1ba067a183c26c139b0b11de3f1c6d7e590efa877f09c/AlexsJones/llmfit"
+   }
   },
   {
    "id": "d3ae2e94ea1bffb6",
@@ -288,7 +405,12 @@
    "saved_at": "2026-07-01T08:46:11.000+08:00",
    "collections": [],
    "status": "inbox",
-   "updated_at": "2026-07-01T08:46:11.000+08:00"
+   "updated_at": "2026-07-01T08:46:11.000+08:00",
+   "preview": {
+    "text": "https://github.com/AlexsJones/llmfit\n\n自己把摸索hermes agent最常遇到最靠北的問題感謝在國外論壇有人分享，這裡也分享給台灣各位朋友\n\n在用Hermes Agent常常會：「我今天又看到什麼屌炸天模型？！然後裝了之後才發現電腦相關硬體規格不夠只能…😅🤬」\n\n以上github會針對你設備的硬體規格對於上百種模型適不適合進行建議\n\n自己使用方法：\n\n「1.把以上GitHub丟到你在使用的model, 然後問我目前hermes上的models 幫我做不同評比（請用表格呈現）\n\n2.針對我還沒有裝的開源模型就各種不同面向來說，請各自top 3是什麼？」\n\n這樣你就知道目前你自己裝的模型哪些根本是廢物可刪，哪些可以就這樣趕緊把它們裝好裝滿」\n\nHope it helps, happy building🔨🔨",
+    "author": "Jerry Lai",
+    "image": "/groups/hermesagent/permalink/1360279758843408/"
+   }
   },
   {
    "id": "ae00adc6a8381818",
@@ -298,7 +420,12 @@
    "saved_at": "2026-06-29T17:50:20.000+08:00",
    "collections": [],
    "status": "inbox",
-   "updated_at": "2026-06-29T17:50:20.000+08:00"
+   "updated_at": "2026-06-29T17:50:20.000+08:00",
+   "preview": {
+    "text": "我今天在 X 上看到，Claude Desktop 可以用拖動方式達到視窗分割！\n\n我原本最常使用還是 Claude Code CLI，搭配我很喜歡的 wave terminal 來使用，因為有一個類似於 tmux 的視窗分割，可以讓我同時啟動多個 Claude Code，但前陣子看到被我推坑入 CC 的同事使用 Claude Code Desktop，在開發時 Claude Code 會使用 show_widget，對於資料分析/前端設計/使用者體驗改善非常有幫助，所以最近有時候也會使用桌面版，但每次只能專注在一個對話讓我覺得很不習慣，必須只能透過左邊的 sidebar 手動切換\n\n現在桌面版有這個功能之後我覺得非常棒！接下來應該會更多嘗試使用桌面版，但我想我還是不會離開 CLI 的懷抱 XD",
+    "author": "Maple Kuo",
+    "image": "/groups/gaitech/permalink/1717604519423756/"
+   }
   },
   {
    "id": "e91372e88abac128",
@@ -308,7 +435,12 @@
    "saved_at": "2026-06-22T07:40:02.000+08:00",
    "collections": [],
    "status": "inbox",
-   "updated_at": "2026-06-22T07:40:02.000+08:00"
+   "updated_at": "2026-06-22T07:40:02.000+08:00",
+   "preview": {
+    "text": "大家好，拖大家的福 KKTerm(乖乖Term) 已經達成 200顆星，快3000次下載~\n\n給新朋友們的簡單介紹：\n\nKKTerm 是一款基於 Rust+Tauri 開發的輕量高效連線工具，不僅安裝檔僅約 12MB 且啟動快，還支援 SSH、FTP、RDP 及多視窗混搭佈局，並內建實用無廣告的小工具。\n\n該軟體採用 MIT 授權永久免費，具備自動 tmux 斷線防護、自訂工作區，以及豐富的動態背景與主題色彩。\n\n最近依照 GitHub 網友們的反饋也增加了不少實用功能，希望對大家會有幫助：\n\n1. 全連線同步指令 - 可將鍵盤輸入同步傳到所有開啓連線~一次將同個指令傳到多個機器(感謝 Github 朋友 [Chien096](https://github.com/Chien096))\n\n2. 自動產生 Claude Code/Codex  獨立Profile資料夾，讓同一台機器同時用多個帳號! e.g. Claude Max 5x 太貴訂不起，用兩個 Pro 帳號，但切來切去又很麻煩，就可以透過這個功能把Claude Code CLI的帳號分開。\n\n3. 安裝小幫手可一鍵將實用套件(n8n, Excalidraw 等) 安裝並建立服務，省去在Windows上安裝docker/WSL的麻煩\n\n其他更多功能等你來發掘，歡迎下載來玩玩看，連結放在留言。\n\n祝大家機台乖乖，喜歡的話Github給個星！",
+    "author": "蔡文聰",
+    "image": "https://www.facebook.com/photo.php?fbid=10164396295793908&set=gm.1711954259988782&type=3"
+   }
   },
   {
    "id": "709e7746a056a97e",
@@ -318,7 +450,12 @@
    "saved_at": "2026-06-19T21:49:52.000+08:00",
    "collections": [],
    "status": "inbox",
-   "updated_at": "2026-06-19T21:49:52.000+08:00"
+   "updated_at": "2026-06-19T21:49:52.000+08:00",
+   "preview": {
+    "text": "#積木龍舟步驟圖～#分享！\n端午連假，一起來玩積木！\n祝福 #端午佳節愉快！！😄\n\nP.S. 建議使用微型積木\n#積木桶積木設計 #使用yourblock",
+    "author": "ALEX 積木設計師 / 積木桶積木創作工作室",
+    "image": "https://www.facebook.com/photo.php?fbid=1495047559302447&set=a.427813942692486&type=3"
+   }
   },
   {
    "id": "bdedc050b4a5dfea",
@@ -328,7 +465,12 @@
    "saved_at": "2026-06-18T03:40:10.000+08:00",
    "collections": [],
    "status": "inbox",
-   "updated_at": "2026-06-18T03:40:10.000+08:00"
+   "updated_at": "2026-06-18T03:40:10.000+08:00",
+   "preview": {
+    "text": "總算有人要來統一Agent文檔格式了!!\n\nGoogle Cloud 這周提出了Agent 知識交換格式Open Knowledge Format (OKF) 來解決各式各樣的輸入輸出檔案不一致的問題\n\n我研究了一下, \n基本上OKF就是Markdown + YAML frontmatter index\n有兩個蠻大的優點：\n零工具依賴: 就是 Markdown 檔案, cat、grep、git diff 全部可用\nLLM友好:Agent 可以直接把整個 .md 塞進 context，不需要 parsing SDK\n雙向可讀: 人類和 Agent 看的是同一份文件,不用維護兩套(這個很重要~)\n\n以後Agent 輸入輸出流程就會是:\n輸入（Production）: Agent從 Query/API 抓取 metadata->寫成 OKF bundle\n輸出（Consumption）: Agent 或人類 cat 讀取, LLM 直接載入 context,或進一步視覺化成互動 HTML 圖\n\n[goo.gle/4uGvAEe](http://goo.gle/4uGvAEe)",
+    "author": "李宗倫",
+    "image": "https://www.facebook.com/photo.php?fbid=37073875602196124&set=gm.1708510190333189&type=3"
+   }
   },
   {
    "id": "2f6da63faff2a1c6",
@@ -340,7 +482,12 @@
     "お気に入り"
    ],
    "status": "inbox",
-   "updated_at": "2026-06-17T15:37:05.000+08:00"
+   "updated_at": "2026-06-17T15:37:05.000+08:00",
+   "preview": {
+    "text": "我把一個自己寫的小工具開源了，叫 Relay。一個自己架的短網址 ＋ 點擊分析。\n\n── 為什麼做這個？ ──\n我一直在 FB、IG、Threads 發東西，但老實說，我根本分不清楚哪個平台、哪篇，真的把人帶去點了連結。\n想用工具追蹤，市面上的不是要訂閱費，就是把你的流量數據拿去做自己的生意。我不太想把「誰點了我什麼」這種資料，交到別人手上。\n\n── 所以 Relay 做了什麼？ ──\n它跑在 Cloudflare 上（免費額度就夠用），你貼一個短連結出去，它會幫你記：誰點了、用什麼裝置、從哪個平台來、哪個 A/B 版本贏。重點是——資料 100% 在你自己的資料庫，沒有任何第三方在旁邊看。\n\n── 給想用的人 ──\n它是開源的、MIT、免費。不是一個現成網站，是一包你自己架的程式碼，照 README 走大概十分鐘能架起來，要拿去改成你自己的也都可以。想拿的，repo 我放留言了。\n\n老樣子，我自己最想要的，就是少把資料交出去一點、多留在自己手上一點。",
+    "author": "Guo Crystal",
+    "image": ""
+   }
   },
   {
    "id": "0d56b2938e3b4451",
@@ -352,7 +499,12 @@
     "お気に入り"
    ],
    "status": "inbox",
-   "updated_at": "2026-06-17T03:13:47.000+08:00"
+   "updated_at": "2026-06-17T03:13:47.000+08:00",
+   "preview": {
+    "text": "這兩天 GitHub 討論度最高之一的開源專案 Ponytail\n󠀠\n今天看到一個叫 Ponytail 的開源專案，在社群中有人大量分享。這個專案的起源蠻有趣的，也正中許多人在用 AI 的痛點。雖然現在 AI 在程式實作上，基本能做出各種想得到的功能，但往往會把 5 行能解決的問題，硬是用 500 行的方式來寫。\n󠀠\n而 Ponytail 的作者正是因為受不了，於是做了一個簡單的插件，在 AI 代理運行時，提醒 AI 代理不要再用這種既燒 tokens，又讓維護理解成本變高的方式來實作程式。\n󠀠\n不過為什麼這工具要叫 Ponytail 呢? Ponytail 的中文是馬尾，而在很多工程團隊中，總有一位綁著長馬尾，戴著橢圓眼鏡的大神，平常話不多，但看到過度設計的程式碼，會淡淡地說「這不用這樣寫吧」，然後把長長地程式碼重構成精簡好維護的版本。\n󠀠\n不知為何，看到這個命名由來時，腦中第一時間浮現《Silicon Valley》影集裡的 Gilfoyle (雖然他沒有綁馬尾就是了)。在看到不必要的抽象層級、過度工程的架構，總會冷冷但精闢地用本能來嫌棄。\n󠀠\n回到 PonyTail 這個開源專案，會提醒 AI 代理「不寫程式碼是最容易維護的程式碼」。在實測多種情境下 (例如電子郵件驗證器的實作、限流器的實作等)，使用 Ponytail 讓 AI 代理花費 tokens 數下降超過四成，完成速度提高 3 到 6 倍。\n󠀠\n感興趣的人，我們把 Ponytail 的連結放在下方留言區。\n\n--- \n󠀠\n如果你覺得 ExplainThis 的分享有幫助，想閱讀更深入的內容，歡迎加入 E+ 會員。除了有會員專屬的深度文與影片，探討前後端開發、AI 工程、職涯發展，同時有 Discord 社群一同交流與成長。\n󠀠\n對加入 E+ 會員感興趣的讀者，可以在下方留言看到連結～",
+    "author": "ExplainThis 軟體工程白話聊",
+    "image": "https://www.facebook.com/photo.php?fbid=1007229275598027&set=a.106482409006056&type=3"
+   }
   },
   {
    "id": "c42176c6bccf0aa8",
@@ -362,7 +514,12 @@
    "saved_at": "2026-06-12T11:36:34.000+08:00",
    "collections": [],
    "status": "inbox",
-   "updated_at": "2026-06-12T11:36:34.000+08:00"
+   "updated_at": "2026-06-12T11:36:34.000+08:00",
+   "preview": {
+    "text": "【NotebookLM 對話情境遊戲設計】\n\n受到NotebookLM官方的啟發，Google官方製作了 #SherlockHolmes 的 #推理情境遊戲，主編就想到應該可以把之前古人、SEL的教案來做一點微調處理，於是就有了：\n\n【古人x SEL 冒險遊戲】\n\n🎯 遊戲目標：走進歷史的長河，成為一位古人。 在他們真實的情感困境中做出選擇， 探索你自己的社會情緒能力（SEL）。 沒有標準答案，只有你最真實的反應。\n\n🧭 10 位古人：項羽、韓信、勾踐、廉頗、諸葛亮、藺相如、荊軻、岳飛、李白、曹操\n\n🎬 每一幕的流程\n1️⃣ #讀情境：以第二人稱（「你」）沉浸進入歷史場景，每一幕都標示這一刻發生在古人生命的哪個階段。\n2️⃣ #做選擇：看見 A、B、C 三個選項，輸入你的答案。三個選項都是真實會有的想法，沒有哪個是「壞選擇」。\n3️⃣ #看故事發展：選擇讓故事往前推進，主持人描述接下來發生的事，不評判你的決定。\n4️⃣ #進入下一幕：同一位古人共有 3 幕，依序走完即進入推演。\n\n📊 每一輪情境遊戲結束後，會獲得你的 #SEL冒險報告，完成三幕後，系統自動推演五大維度分數：\n🔍 #自我覺察（SA）：我現在感受到什麼？\n🧘 #自我管理（SM）：我能控制自己的反應嗎？\n🤝 #社會覺察（SOC）：我有考慮到別人的處境嗎？\n💬 #關係技巧（REL）：我如何對待身邊的人？\n⚖️ #負責任決策（RD）：我的選擇考慮過後果嗎？\n\n你將獲得延伸遊玩功能：\n✨ #優勢型人格：你最強的 SEL 側寫描述\n🌱 #成長方向：個這週就能練習的具體行動\n➡️ #推薦下一位古人：最能挑戰你成長維度的下一關\n\n📌 遊戲規則\n✅ 選項沒有對錯，誠實回答比「選對的」更重要\n✅ 分數不代表好壞，只是讓你看見自己的傾向\n✅ 三幕中間不會告訴你分數，結束後才一次揭曉\n✅ 想重來，輸入：重新開始\n✅ 可連續挑戰不同古人，每次推演結果獨立計算\n\n#遊戲連結在留言區  想知道怎麼做的，6/12教學文已公布於粉專煩請自行觀看⚠️（不必留言+1了）\n#數位敘事力期刊 #教育科技 #NotebookLM #情境遊戲 #SEL社會情緒學習",
+    "author": "數位敘事力期刊（Journal of Digital Narrative）",
+    "image": "https://www.facebook.com/photo.php?fbid=122206971206587238&set=a.122108253992587238&type=3"
+   }
   },
   {
    "id": "8052ac7f7eda067b",
@@ -372,7 +529,12 @@
    "saved_at": "2026-06-12T08:26:06.000+08:00",
    "collections": [],
    "status": "inbox",
-   "updated_at": "2026-06-12T08:26:06.000+08:00"
+   "updated_at": "2026-06-12T08:26:06.000+08:00",
+   "preview": {
+    "text": "用了 Fable5 兩天後，真的是回不去了，比 GPT5.5更強大\n\n有點感嘆，寫程式這回事，應該是被消滅了。還記得去年這個時候，還在手刻 nostr relay ，現在要寫一個出來，從兩個月減少到一天吧。\n\n任何是有規格，有前例可循，不管是什麼語言寫的，都可以直接套用過來，沒有門檻。\n\n模型辦不到的，暫時是沒有辦法自己產生資料或收集資料，並且是要沒有前例可循的問題，才有門檻。\n\n這也是為什麼我現在玩的，是閃電網路的訂價模型。因為這問題是 non-deterministic ，沒有最佳數學解的，然後因為所有交易的紀錄，是隱私交易，每個人只能看到流經過自己節點的資料，而沒法看到全域的資料。\n\n瞎子摸象，這個探索的過程，才是未來實用的技能。\n\n可惜我好幾本買來還沒看的軟體工程論，還沒翻開，就已經過期了...",
+    "author": "大齡工程師",
+    "image": ""
+   }
   },
   {
    "id": "ef2ae284c3303fea",
@@ -382,7 +544,12 @@
    "saved_at": "2026-06-09T15:55:23.000+08:00",
    "collections": [],
    "status": "inbox",
-   "updated_at": "2026-06-09T15:55:23.000+08:00"
+   "updated_at": "2026-06-09T15:55:23.000+08:00",
+   "preview": {
+    "text": "用 Claude Code 跟 Codex 久了，我有兩個固定的煩躁點。\n\n  一個是每次開新對話都要重講「我上次做到哪」。/resume\n\n  是能把舊對話叫回來啦，但你得自己記得是哪一個、在列表裡慢慢認，接回來它還把整段舊的全倒進新視窗，一下就塞滿。\n\n  另一個是用量。Claude Code 跟 Codex 各有各的額度，session\n\n  剩多少、本週燒到哪、什麼時候重置，每次都要自己心算，常常做到一半才發現「啊快滿了」。\n\n  所以我做了一隻常駐在 macOS 選單列的小東西，叫 usage🐾。它幫我把這兩件事都顧好：\n\n  🐾 **自動接回** — 一開新對話，它自己接上「上次做到這、接下來大概做這個」，不用打任何指令，也不會把舊東西全倒回來。\n\n  📊 **用量一眼看懂** — Claude Code + Codex 的\n\n  session／本週配額排在一起，剩幾趴、幾點重置、會不會提前用完，選單列瞄一眼就知道。\n\n  📁 **專案報告** — 每個專案燒了多少 token、花了多少錢、趨勢跟排名，攤開給你看。\n\n  🔒 **隱私優先** — 全部只讀你本機的紀錄，零 API 呼叫。不連網、不外傳，順便也不會多燒你的 token。\n\n  老實說配 Claude 4.8 最順，它猜「做到哪、下一步是什麼」猜得意外準。\n\n  它是開源的，我想找幾個對 AI 有興趣的一起搞——會寫的一起寫一起\n\n  debug，會行銷的幫忙讓更多人看到，會設計的讓它更可愛；或你只是好奇想邊做邊學也歡迎。不用很強，肯動手就好。\n\n  想用、或想一起做的，留言或私訊我，安裝方式我放留言區👇",
+    "author": "Lollapalooza Loll",
+    "image": "https://www.facebook.com/photo.php?fbid=27675539092038816&set=gm.1324595389872523&type=3"
+   }
   },
   {
    "id": "38badf3fd7e7f892",
@@ -392,7 +559,12 @@
    "saved_at": "2026-06-07T02:19:02.000+08:00",
    "collections": [],
    "status": "inbox",
-   "updated_at": "2026-06-07T02:19:02.000+08:00"
+   "updated_at": "2026-06-07T02:19:02.000+08:00",
+   "preview": {
+    "text": "遠超我預期的地台，\n超帥～～\n今年要努力擺滿它們！",
+    "author": "張勝嘉",
+    "image": "https://www.facebook.com/photo.php?fbid=26961763936777503&set=gm.2122552615275537&type=3"
+   }
   },
   {
    "id": "fb03e2b756d6c756",
@@ -404,7 +576,12 @@
     "お気に入り"
    ],
    "status": "inbox",
-   "updated_at": "2026-05-18T23:33:23.000+08:00"
+   "updated_at": "2026-05-18T23:33:23.000+08:00",
+   "preview": {
+    "text": "如何從手機連上macOS 上面的Codex App 進行遠端開發(控制)\n\n手機遠端連線 Claude Code 早就有了，從手機上的 Claude App 就可以操作 macOS 上的 Claude Code。昨天 Codex 也有了。不知道是臉書不愛長文還是什麼原因，我發現很多人愛貼新聞但不實際使用，這要實際使用才知道什麼感覺啊！\n\n設定很簡單：\n\n1、手機升級到最新 ChatGPT 的版(蘋果 Android 都可以)\n2、電腦的 Codex App 升級到最新版\n3、在手機上選擇 Codex\n4、在電腦的 Codex App 選擇「設定 Codex 行動版」\n5、然後就照著電腦的步驟一步步做\n6、手機上就會叫你登入 ChatGPT 的帳號就登入就行。\n7、然後你就會發現手機也可以操作 macOS 上的 Codex App 寫程式了。\n\n玩了一下，開多 Agents 也沒問題，看得出來 OpenAI 雖然慢也開始追上來，只是 Anthropic 紮根 Coding Agent 這麼久，要追上也不是一時半刻，但體驗差不多，大家來試試。",
+    "author": "胡嘉璽",
+    "image": "https://www.facebook.com/photo.php?fbid=122161286282977113&set=gm.1680433849807490&type=3"
+   }
   },
   {
    "id": "a28e03e856e17d65",
@@ -416,7 +593,12 @@
     "お気に入り"
    ],
    "status": "inbox",
-   "updated_at": "2026-05-04T01:48:38.000+08:00"
+   "updated_at": "2026-05-04T01:48:38.000+08:00",
+   "preview": {
+    "text": "【 MinerU：把任何 PDF 變成 AI 可讀格式的開源格式 】\n\nPDF 格式最常見的幾個結構不容易被處理，包涵:\n- 圖片\n- 表格\n- 公式\n\n而在 Agent 端為了讓員工們能妥善處理檔案結構，比較好的儲存方式是轉為 md 或是 json 檔，而非 PDF。\n\n於是陸續測試 PDF 相關套件，最終的滿意套件推薦給大家 - MinerU。\n(repo 連結放置於留言)\n\n▋ MinerU\n\nMinerU 是由上海人工智能實驗室 OpenDataLab 開源的文件解析工具，專門把複雜 PDF（含公式、表格、多欄排版、掃描件）轉換成 Markdown 或 JSON，讓 LLM、RAG 系統、Agent 工作流可以直接消化。GitHub 累計 47,500 顆星、3,900 次 Fork，是目前最受歡迎的開源文件解析方案之一。\n\n▋ 為什麼需要它？\n\n一般 PDF 轉文字工具只能抽取純文字，遇到以下情況就爛掉：\n\n- 數學公式 → 變成亂碼\n\n- 表格 → 欄位全部打亂\n\n- 多欄排版 → 讀取順序錯誤\n\n- 掃描件(看起來是字其實是圖) → 完全無法識別\n\nMinerU 專門解決這些問題，輸出的 Markdown 可以直接塞進 LLM，不需要再手動清理。\n\n▋ 十大核心功能\n\n- 自動移除頁首頁尾、頁碼、腳注，確保語意連貫\n\n- 智慧閱讀順序排列，支援單欄、多欄、複雜版面\n\n- 公式自動轉 LaTeX，精準保留數學符號\n\n- 表格自動轉 HTML，保持欄列結構完整\n\n- 圖片、圖說、表格標題、腳注分離提取\n\n- 自動偵測掃描 PDF / 亂碼 PDF 並啟用 OCR\n\n- OCR 支援 84 種語言，包含中文繁簡體\n\n- 多種輸出格式：Markdown、JSON、中間格式\n\n- 支援 CPU / GPU（CUDA）/ Apple Silicon（MPS）\n\n- 跨平台：Windows、Linux、macOS 全支援\n\n▋ 安全性檢查\n\n前情提要：此檢查透過 AIOnDaily安全工具掃描。然而實際使用仍請自行經評估再用。\n\n無 CVE 無 secrets，HIGH findings 都是功能性需求而非後門。可安全使用，但僅限處理可信任的 PDF/Office 文件，不要拿它解析來路不明的惡意文件。\n\n▋ 硬體需求\n\n唯獨硬體需求部分稍大，詳細可以參考以下:\n\n| 項目       | 最低需求          | 建議        |\n| -------- | ------------- | --------- |\n| RAM      | 16GB          | 32GB+     |\n| GPU VRAM | 6GB（pipeline） | 8GB+（vlm） |\n| 磁碟空間     | 20GB（SSD 建議）  | SSD       |\n| Python   | 3.10–3.13     | —         |\n\n▋ 總結\n\n蒐集的論文、技術白皮書、財報，全都是 PDF 格式，丟進 LLM 之前最麻煩的就是「怎麼讓 AI 讀懂格式複雜的文件」。MinerU 解決的正是這個前處理瓶頸，假如搭配 Haystack RAG Pipeline 或是 obsidian 等工具，可以做到一鍵上傳 PDF → 自動解析 → 建立知識庫 → AI 問答的完整流程，而且完全本地執行、資料不出去。",
+    "author": "AIOnDaily｜AI融入日常x工作效率提升x財經",
+    "image": "https://www.facebook.com/photo.php?fbid=122133146775115163&set=a.122098201527115163&type=3"
+   }
   },
   {
    "id": "19c0d209b95e6dc9",
@@ -426,7 +608,12 @@
    "saved_at": "2026-04-23T20:34:53.000+08:00",
    "collections": [],
    "status": "inbox",
-   "updated_at": "2026-04-23T20:34:53.000+08:00"
+   "updated_at": "2026-04-23T20:34:53.000+08:00",
+   "preview": {
+    "text": "既然都使用 NotebookLM 來做簡報了，何不更懶一點，讓你的Claude Code來操作 NotebookLM？",
+    "author": "Raven AI 週報",
+    "image": "/reel/1615981559655819/"
+   }
   },
   {
    "id": "5469ce41c2d84545",
@@ -438,7 +625,12 @@
     "お気に入り"
    ],
    "status": "inbox",
-   "updated_at": "2026-04-16T13:21:30.000+08:00"
+   "updated_at": "2026-04-16T13:21:30.000+08:00",
+   "preview": {
+    "text": "這12個就是我這個月最愛的 AI 工具：\n\nMeta AI = 用 Meta的 AI服務，如影片生成 ；\nGenspark = AI 萬用軍刀，跟Manus相似，也有 Genspark Claw(龍蝦）\nEdge Gallery = 用線下模型 Gemma \nEdge Elo 是一個翻譯工具\nPerplexity = 資料搜集、新聞整合 \nObsidian = 筆記 \nNotebookLM = AI筆記\nVoicenotes = 語音整理",
+    "author": "Isaac Wong",
+    "image": "https://www.facebook.com/photo.php?fbid=1375396867937998&set=a.665451425599216&type=3"
+   }
   },
   {
    "id": "3e2de3ab06750305",
@@ -450,7 +642,12 @@
     "お気に入り"
    ],
    "status": "inbox",
-   "updated_at": "2026-04-15T17:07:13.000+08:00"
+   "updated_at": "2026-04-15T17:07:13.000+08:00",
+   "preview": {
+    "text": "⚡️如何管理你的Claude 開發專案⚡️\n\n避免一來就直接輸入Prompt，對於一個想正式執行的專案，我們可以更系統化的從目錄開始整理搭建\n\n1. 核心指南：CLAUDE.md\n第一步是撰寫 CLAUDE.md。\n這是你給 Claude 的行動準則——包含專案背景、Coding Standards、注意事項等，通通寫在這裡。Claude 每次啟動都會先讀取它，功能等同於開發團隊的 Onboarding文件。\n\n2. 模組化規範：rules/ 目錄\n當內容變多時，就進行拆解。將規則按主題拆分到 rules/ 目錄下，例如：Coding Style一份、測試規範一份、資安要求一份。各司其職，後續維護才方便。\n\n3. 流程自動化：commands/\n將常用流程放在 commands/。\n例如：「跑一遍 Lint 檢查後發 PR」、「產生 Changelog」這類重複性操作，直接定義成指令。之後一句話就能調用，不必每次都重新描述步驟。\n\n4. 智慧情境觸發：skills/\n按上下文自動觸發的邏輯放在 skills/。\n例如：當打開特定類型的檔案時自動執行檢查。這不需要你手動下令，Claude 會根據情境自行判斷是否需要執行。\n\n5. 獨立任務專家：agents/\n需要獨立運行的子代理放在 agents/。\n它們彼此隔離、各解各的任務，不會互相污染 Context。\n\n6. 權限管控：settings.json\n權限部分在 settings.json 裡直接鎖死。\n哪些操作允許執行、哪些需要人工確認、哪些嚴格禁止，白紙黑字寫清楚，確保安全性。\n\n💡 補充：\n✔️.claude/ 其實分為兩個層級：\n1. 專案層級（Project Level）： 位於專案根目錄，會隨著程式碼倉庫（Repo）一起提交（Commit），由團隊全員共享。\n2. 全域層級（Global Level）： 位於 ~/.claude/（使用者目錄），儲存你的個人偏好與跨專案的自動記憶。這部分只屬於你，不會影響到別人。\n\n✔️實際使用上，也會發現：\n1. 「反面案例」更有效\n在 CLAUDE.md 裡寫反面案例比正面規範更有感。\n例如：寫「不要將測試資料Hard Coding」會比寫「請使用 Fixture 管理測試資料」更能降低 Claude 的出錯率。讓 AI 知道「什麼不能做」比「該怎麼做」更精確。\n\n2. 跟Claude說明為什麼：\n與其單純告訴 Claude「使用 TypeScript」，不如說明「因為團隊全端統一使用 TS，所以不要引入 Python 」。帶有Context的指令，能讓 Claude 在遇到Edge Cases時，具備自行判斷的能力。\n\n以上補充也可以Callback到之前整理的: Claude Code原始碼洩漏後，整理原始碼得到的好用prompt技巧，個人感覺真的很實用哦！\nhttps://www.facebook.com/share/p/1CierfTjVq/?mibextid=wwXIfr\n\n#Letitia的學習整理 #用到哪學到哪  #claudecode #skills #Al",
+    "author": "科科 科技人 Tech-Technology",
+    "image": "https://www.facebook.com/photo.php?fbid=883696121390367&set=a.136191746140812&type=3"
+   }
   },
   {
    "id": "df6d6d96dca1478f",
@@ -462,7 +659,12 @@
     "お気に入り"
    ],
    "status": "inbox",
-   "updated_at": "2026-04-15T14:31:08.000+08:00"
+   "updated_at": "2026-04-15T14:31:08.000+08:00",
+   "preview": {
+    "text": "你不知道的 Macbook 特異功能 - 觸控板精密電子秤\n\nApple 為了更好控制觸控版，讓你在輕中重壓的時候會有不同的反饋，因此做了力度感感測器在其中。然而有人發現這個感測器的單位竟然是「克」，因此就興起了「電子秤」的功能。\n\n很簡單，在這邊下載程式直接安裝：\n\n「brew install --cask krishkrosh/apps/trackweight --force」\n\n然後輸入：\n\n「trackweight」就行了。\n\n使用前先把一隻手指頭輕放在觸控板上，然後按下校正程式將手指的力量歸零，之後就可以放重物來測了，手不要亂壓就行。我測是相當準的，大家可以試試。",
+    "author": "胡嘉璽",
+    "image": "https://www.facebook.com/photo.php?fbid=122156904128977113&set=gm.1655444732306402&type=3"
+   }
   },
   {
    "id": "ef34ffa845a6de6c",
@@ -474,7 +676,12 @@
     "お気に入り"
    ],
    "status": "inbox",
-   "updated_at": "2026-03-05T01:25:06.000+08:00"
+   "updated_at": "2026-03-05T01:25:06.000+08:00",
+   "preview": {
+    "text": "【🔥 Obsidian 高階玩家必看！超狂「命令列工具 (CLI)」釋出，筆記自動化再進化！】\n\n你以為 Obsidian 只能打開軟體手動打字嗎？官方全新推出「Obsidian CLI」，讓你能直接透過終端機（Terminal）控制整個筆記庫！不管是結合外部自動化工具、寫腳本，甚至讓 AI 助理幫你測試外掛，都能用語法輕鬆搞定，簡直是極客與效率控的夢幻神器！\n\n✅ 無所不能的終端控制：只要是軟體內能做的事，現在都能用指令完成！例如：一鍵新增每日筆記、全庫搜尋、比對歷史版本、管理標籤。\n🔥 超直覺 TUI 介面：不用死背語法！內建終端使用者介面（TUI），提供指令自動補全與歷史紀錄查詢功能，上手超容易。\n📌 開發者與 AI 的神隊友：提供專屬開發指令，能快速重載社群外掛、截圖或執行 JavaScript，更方便代理式 AI (Agentic tools) 進行測試與除錯。\n\n⚠️ 搶先體驗注意：目前需要 Obsidian 1.12 以上版本，且為 Catalyst 會員專屬的 Early Access 搶先體驗功能喔！",
+    "author": "陳木生",
+    "image": "https://www.facebook.com/photo.php?fbid=10163573080846893&set=gm.1619586629225546&type=3"
+   }
   },
   {
    "id": "d47030f03b30ca1d",
@@ -486,7 +693,12 @@
     "お気に入り"
    ],
    "status": "inbox",
-   "updated_at": "2026-02-18T01:36:29.000+08:00"
+   "updated_at": "2026-02-18T01:36:29.000+08:00",
+   "preview": {
+    "text": "## **平替版“TypeLess\"有人會需要嗎？**\n\n目前只有支援\n## Apple Silicon（M1 / M2 / M3 / M4 / M5）\n## macOS 14.0 Sonoma 以上\n## 響應速度非常快，與原版相差無幾。\n打包格式是 dmg，將檔案拖入應用程式資料夾後，雙擊即可執行。 \n需要自行輸入 API 金鑰，以及麥克風及輔助程式的授權，使用一年的費用應該很難超過原版一個月的費用。因為這是自己需要使用的，所以我應該會想要進一步完善它。如果大家有想要的功能，請隨時告訴我。\n\n[https://github.com/ryanhuge/typegood](https://github.com/ryanhuge/typegood)",
+    "author": "Ryan Chan",
+    "image": "https://www.facebook.com/photo.php?fbid=26482620687989497&set=gm.1609012713616271&type=3"
+   }
   },
   {
    "id": "e0e62346d1407553",
@@ -496,7 +708,12 @@
    "saved_at": "2026-01-03T13:26:55.000+08:00",
    "collections": [],
    "status": "inbox",
-   "updated_at": "2026-01-03T13:26:55.000+08:00"
+   "updated_at": "2026-01-03T13:26:55.000+08:00",
+   "preview": {
+    "text": "Google 剛剛推出了一個超實用的新工具，叫 CodeWiki。\n它完全免費，只要貼上一個 GitHub 專案連結，下一秒，整個程式碼庫就會被轉成 互動式儀表板。\n 用簡單步驟告訴你：這段在幹嘛、為什麼要這樣寫。\n更誇張的是，它還會出現 教學影片，\n 直接講解程式裡的關鍵技巧，非常適合快速學習或回顧。\n而且裡面內建一個 AI 聊天機器人，\n 你可以直接問它：「這個 function 是做什麼的？」\n\n使用方式也超簡單：\n 打開 CodeWiki → 貼上 GitHub Repo URL → 完成。\n它可以處理 高達 140 萬行程式碼，\n 而且原始碼有更新時，分析內容也會自動同步更新。\n\n你可以獲得的功能包括：\n ✔ 視覺化架構圖與流程圖\n ✔ 清楚的程式碼拆解說明\n ✔ 即時 AI 問答\n ✔ 自動同步最新程式碼\n目前僅支援開源專案，但是 完全免費的公開測試版。\n\n#GoogleAI #程式碼理解 #GitHub工具 #AI工程師 #軟體開發 #開源專案 #程式學習 #AI開發工具 #工程師必備 #效率提升",
+    "author": "AIharrylee",
+    "image": "/reel/1428704355482601/"
+   }
   },
   {
    "id": "71392a9ed3a40287",
@@ -508,7 +725,12 @@
     "お気に入り"
    ],
    "status": "inbox",
-   "updated_at": "2025-12-18T23:35:53.000+08:00"
+   "updated_at": "2025-12-18T23:35:53.000+08:00",
+   "preview": {
+    "text": "自己工具自己做-小工具v6 - 自動切圖轉透明背景+upload圖床\n\n工具: Google antigravity\n\nGithub/DEMO: 看留言\n\n免安裝exe: 看留言\n\n應用成果:\n\n1. 成品網站如附檔圖片: 一個介紹怪物的圖鑑網站\n\n你也可以變成寶可夢圖鑑, 或是介紹物品,介紹衣服.\n\n2. 如果切出來的圖片是連續動作, 你也可以做成遊戲人物動畫\n\n使用介紹:\n\n1. 用Gemini 生像素圖, 一次可以很多張(如附圖), 參考prompt: (注意底色要用紫色才好切圖)\n\nA retro pixel art sprite sheet in the classic JRPG style of \"Dragon Quest\" (NES/SNES era). Arranged in a perfectly clean 3x3 grid containing 9 distinct low-level enemy monsters. The selection includes charming and goofy creatures like a blue slime, a dracky bat, a small ghost, a skeleton soldier, a hammerhood goblin, and an angry stump. Each monster sprite is of a uniform, fixed size, centered within its own cell with clear padding. The entire background is a solid, flat, pure hexadecimal color *#FF00FF** (magenta). Hard pixel edges only, no anti-aliasing. 8-bit color palette.*\n\n2.把圖片用軟體打開,切完圖會存到output資料夾\n\n3.檢查切完的圖片是否都符合需求\n\n4.用軟體的upload功能把圖傳到imgbb, 會得到一個JSON, 定義了圖檔名稱跟URL\n\n5.拿JSON跟圖片回去叫Gemini把怪物的資料寫出來,生成一個新JSON.\n\n6.拿新JSON去google ai studio叫他根據這個JSON生成一個怪物圖鑑網站.\n\n透過這種方法你就可以讓google ai studio生出來的網站有你指定的圖片.\n\n大概是這樣, 有很多衍伸玩法, 大家玩看看:D",
+    "author": "Craig Huang",
+    "image": "https://www.facebook.com/photo.php?fbid=10162545237391658&set=gm.1563091624875047&type=3"
+   }
   },
   {
    "id": "c62fbc2a2efed6ae",
@@ -518,7 +740,12 @@
    "saved_at": "2025-12-12T10:19:55.000+08:00",
    "collections": [],
    "status": "inbox",
-   "updated_at": "2025-12-12T10:19:55.000+08:00"
+   "updated_at": "2025-12-12T10:19:55.000+08:00",
+   "preview": {
+    "text": "做個小遊戲 - 霓虹塔防\n\n工具: Google AI Studio + Firebase(排行榜功能)\n\nOpenSource:  https://ai.studio/apps/drive/1aXrANLEMVICcJyaGRH0MAyK-UZtpaw9U\n\nDEMO: https://neon-defense-281620513814.us-west1.run.app/\n\n感想:\n\n1. 這次直接在google ai studio的階段就串接Firebase database, 很方便\n\n2. Google AI Studio 的美術真的很強\n\n3. 當你不知道AI在每個關卡怎麼設計敵人數量,血量,速度的時候,你就叫他做一個管理介面, 可以及時的修改\n\n    等你改完以後,直接截圖, 跟他說請把這個設定填入default值.\n\n    所以這樣一來, 還是不用肉眼改code~~\n\n4. 想玩玩的人可以試試看點上面的OpenSource URL, 然後跟AI說:\n\n   -幫我加入更多關卡, 每個關卡有不同敵人\n\n   -幫我加入雷射砲塔\n\n   -幫我加入砲塔可以回收變成錢幣\n\n   等等功能~~",
+    "author": "Craig Huang",
+    "image": "https://www.facebook.com/photo.php?fbid=10162506145111658&set=gm.1229881942540169&type=3"
+   }
   },
   {
    "id": "3800946416af0a6b",
@@ -530,7 +757,12 @@
     "お気に入り"
    ],
    "status": "inbox",
-   "updated_at": "2025-09-16T11:00:22.000+08:00"
+   "updated_at": "2025-09-16T11:00:22.000+08:00",
+   "preview": {
+    "text": "建議你收藏的斷舍離清單（史上最全）|||建議你收藏的斷舍離清單\n我扔掉這120個東西后，\n整個家都變得干凈 整潔 有序又舒服！\n夏天來了\n今天給大家一份年度斷舍離清單吧！\n大家周末打掃的時候，\n順便做一下斷舍離吧！\n把不要的東西逐步清理掉，\n讓我們的夏天從簡單干凈開始！",
+    "author": "小白帶你聊裝修",
+    "image": "https://www.facebook.com/photo.php?fbid=1169928115190312&set=a.469328025250328&type=3"
+   }
   },
   {
    "id": "5a6ea161c6a829cf",
@@ -540,7 +772,12 @@
    "saved_at": "2025-09-14T15:16:57.000+08:00",
    "collections": [],
    "status": "inbox",
-   "updated_at": "2025-09-14T15:16:57.000+08:00"
+   "updated_at": "2025-09-14T15:16:57.000+08:00",
+   "preview": {
+    "text": "🔥2026 WBC 日本區域賽🔥\n官方已更新了最新座位表與票價了，\n目前是採取有日本隊比賽和無日本隊比賽的兩種售價格。\n\n10/01 開始販售四本隊通票。\n11/01  讀賣巨人季票持有者限定預售票(抽選)。\n12/01 Lawson第一次預售票抽選登記\n12/10 Lawson第二次預售票抽選登記\n✨12/18 Lawson Ticket 預售票開賣\n\n想使用Lawson購票(抽選票)的朋友要注意了！\n• 抽選票均需要日本手機註冊。\n• 抽選中籤的票需至Lawson付款，且票只能寄送，不可使用機台取票。\n• 通票只能刷卡(海外信用卡不好過)。\n\n至於12/18預售票開賣還是需要Lawson Web的會員，但免費會員就能買了。(感謝網友提供資訊)\n海外販票也還要再等等！\n\n但若你有親朋好友在日本工作且有日本門號，\n請他們幫登記抽選不外乎是一個辦法👍\n但Lawson Ticket想要抽選票本身需要付費會員的資格。\n\n有日本隊的比賽絕對是很難搶的，就算有餘票開放給一般售票可能也所剩不多，民眾不妨可鎖定有台灣隊的比賽，除了3/6(五)台日大戰絕對很難搶外，其他的應該都還可以喔！\n\n↓台灣隊的比賽日程↓\n3/5(四) 11:00 澳洲vs台灣(台灣在三壘)\n3/6(五) 18:00 日本vs台灣(台灣在三壘)\n3/7(六) 11:00 捷克vs台灣(台灣在三壘)\n3/8(日) 11:00 台灣vs南韓(台灣在一壘)\n\n總結：\n若你目標是要去日本幫台灣隊加油，強烈建議直接等海外販售頁面比較保險，通常跟你搶的只有台灣人，vs韓國可能含有韓國人，然後記得要買對邊，看台灣的休息室在哪一邊。\n\n想看台日大戰的朋友，機率渺茫但並非完全無，請日本有Lawson Ticket會員的朋友們幫忙抽選吧。\n\n想看日本明星隊跟大谷翔平的朋友，強烈建議參加Lawson Ticket抽選，不然就是在12/18開放免費會員時就要買到票了。\n\n⚾️2026WBC  日本區預賽資訊→https://eatmary.net/5653",
+    "author": "吃貨瑪莉 - 不專業旅人",
+    "image": "https://www.facebook.com/photo.php?fbid=1304690677776069&set=a.234623938116087&type=3"
+   }
   },
   {
    "id": "3734831c9beeae7d",
@@ -552,7 +789,12 @@
     "お気に入り"
    ],
    "status": "inbox",
-   "updated_at": "2025-09-14T15:16:57.000+08:00"
+   "updated_at": "2025-09-14T15:16:57.000+08:00",
+   "preview": {
+    "text": "2026世界棒球經典賽(2026 WORLD BASEBALL CLASSIC)，台灣進入C組位在日本東京的預賽組別，將與日本、韓國、澳洲、捷克爭取分組前兩名的資格進入複賽。C組賽事台灣人只需要買張飛",
+    "author": "",
+    "image": "https://cdn.kikinote.net/gallery/kikinote/c963d732e44198d130710baee8e1c4ee.jpeg"
+   }
   },
   {
    "id": "354dcc2cbd2aa7e0",
@@ -564,7 +806,12 @@
     "お気に入り"
    ],
    "status": "inbox",
-   "updated_at": "2025-08-15T11:34:10.000+08:00"
+   "updated_at": "2025-08-15T11:34:10.000+08:00",
+   "preview": {
+    "text": "我再次宣布名古屋真的不要來\n-\nKapital，店大遊客少貨品齊，店員服務超好情緒價值給的有夠足，沒免稅\n-\nBEAMS，三間店面組成的L角，セール多到SSZ都骨折，可退稅\n-\nconverse tokyo，根本沒人來逛，幾乎想買的都有，來名鐵可以順路看看日本製鞋子，可退稅\n-\n還逛了很多選貨店，基本上都是セール很多，遊客很少，但我已經沒錢ㄌ🥹\n想逛街又去膩了人多又無情的大阪跟東京，名古屋你真的不要來。\n-\n會愛上名古屋",
+    "author": "曾瀚",
+    "image": "https://www.facebook.com/photo.php?fbid=24337157712571474&set=gm.3243715519110696&type=3"
+   }
   },
   {
    "id": "2c9650a2f5414239",
@@ -574,7 +821,12 @@
    "saved_at": "2025-06-06T18:20:23.000+08:00",
    "collections": [],
    "status": "inbox",
-   "updated_at": "2025-06-06T18:20:23.000+08:00"
+   "updated_at": "2025-06-06T18:20:23.000+08:00",
+   "preview": {
+    "text": "#三麗鷗肖像大賞 投票倒數囉!!!\n截圖來看看你今天要投給哪個大明星\n\n投票期間到5/25\n每天都可以替喜歡的大明星投票喔\nhttps://ranking.sanrio.co.jp/zh/\n\n#三麗鷗 #sanrio #布丁狗 #大耳狗 #帕恰狗 #美樂蒂 #酷洛米 #HelloKitty #人魚漢頓 #雙星仙子 #小幽靈花丸 #貝克鴨 #三麗鷗肖像大賞 #2025三麗鷗肖像大賞 #肖像大賞",
+    "author": "Hello Kitty with Sanrio Friends",
+    "image": "/reel/517664518094592/"
+   }
   },
   {
    "id": "d125672213edf1a4",
@@ -584,7 +836,12 @@
    "saved_at": "2025-06-06T18:20:23.000+08:00",
    "collections": [],
    "status": "inbox",
-   "updated_at": "2025-06-06T18:20:23.000+08:00"
+   "updated_at": "2025-06-06T18:20:23.000+08:00",
+   "preview": {
+    "text": "#三麗鷗肖像大賞 投票倒數囉!!!\n截圖來看看你今天要投給哪個大明星\n\n投票期間到5/25\n每天都可以替喜歡的大明星投票喔\nhttps://ranking.sanrio.co.jp/zh/\n\n#三麗鷗 #sanrio #布丁狗 #大耳狗 #帕恰狗 #美樂蒂 #酷洛米 #HelloKitty #人魚漢頓 #雙星仙子 #小幽靈花丸 #貝克鴨 #三麗鷗肖像大賞 #2025三麗鷗肖像大賞 #肖像大賞",
+    "author": "Hello Kitty with Sanrio Friends",
+    "image": "/reel/517664518094592/"
+   }
   },
   {
    "id": "e211ad62086edd79",
@@ -594,7 +851,12 @@
    "saved_at": "2025-05-25T16:02:35.000+08:00",
    "collections": [],
    "status": "inbox",
-   "updated_at": "2025-05-25T16:02:35.000+08:00"
+   "updated_at": "2025-05-25T16:02:35.000+08:00",
+   "preview": {
+    "text": "",
+    "author": "哈哈哈",
+    "image": "/reel/1155413179549828/"
+   }
   },
   {
    "id": "e03a23cb0726484c",
@@ -604,7 +866,12 @@
    "saved_at": "2025-05-25T16:02:35.000+08:00",
    "collections": [],
    "status": "inbox",
-   "updated_at": "2025-05-25T16:02:35.000+08:00"
+   "updated_at": "2025-05-25T16:02:35.000+08:00",
+   "preview": {
+    "text": "",
+    "author": "哈哈哈",
+    "image": "/reel/1155413179549828/"
+   }
   },
   {
    "id": "13eeee4eb3548b89",
@@ -614,7 +881,12 @@
    "saved_at": "2025-04-08T20:10:20.000+08:00",
    "collections": [],
    "status": "inbox",
-   "updated_at": "2025-04-08T20:10:20.000+08:00"
+   "updated_at": "2025-04-08T20:10:20.000+08:00",
+   "preview": {
+    "text": "ChatGPT推出「GPT-4o」圖像生成功能後，立刻靠「生成吉卜力風格」指令在全球掀起熱潮，雖然免費用戶也能使用圖像生成功能，但每日有張數限制，如果玩膩了吉卜力風格，...",
+    "author": "",
+    "image": "https://media.nownews.com/nn_media/thumbnail/2025/04/1743924576128-afc94f6a02464e9f9e62d90f92271ded-1200x678.webp?unShow=false"
+   }
   },
   {
    "id": "964ba65713773807",
@@ -624,7 +896,8 @@
    "saved_at": "2024-10-11T15:21:09.000+08:00",
    "collections": [],
    "status": "inbox",
-   "updated_at": "2024-10-11T15:21:09.000+08:00"
+   "updated_at": "2024-10-11T15:21:09.000+08:00",
+   "preview_attempted_at": "2026-12-10T03:51:25.943940+00:00"
   },
   {
    "id": "d29cc027c3be66bb",
@@ -636,7 +909,12 @@
     "お気に入り"
    ],
    "status": "inbox",
-   "updated_at": "2024-09-02T18:22:11.000+08:00"
+   "updated_at": "2024-09-02T18:22:11.000+08:00",
+   "preview": {
+    "text": "然後一個晚上就這樣過去了\n\n#PK日常 #玩具 #模型 #哥吉拉 #godzilla  #ゴジラ #大叔聊怪獸 #大叔聊玩具 #鋼彈模型 #鋼彈",
+    "author": "大叔不聊了",
+    "image": "https://www.facebook.com/photo.php?fbid=1029172372548936&set=a.539239168208928&type=3"
+   }
   },
   {
    "id": "757726d30190074b",
@@ -648,7 +926,12 @@
     "お気に入り"
    ],
    "status": "inbox",
-   "updated_at": "2024-07-14T04:07:50.000+08:00"
+   "updated_at": "2024-07-14T04:07:50.000+08:00",
+   "preview": {
+    "text": "很開心《SEO 白話文》入選了 Kobo 2024 上半年的暢銷書展，目前有 85 折優惠，目前上架版本也是已經更新的版本。\n⠀⠀⠀⠀\n而且在這兩天，如果在 Kobo 湊滿 555 元（這本+257 元），就能再送 111 ，超級划算。\n⠀⠀⠀⠀\n後續 Q3 也會有導讀會，歡迎有興趣的朋友參考。\n⠀⠀⠀⠀\n以下也附上一些我喜歡的書單，給想湊單的朋友參考（如果你買到 1700 元，會建議 555+555+555，這樣才能拿到 333 哦。\n⠀⠀⠀⠀\n🎈 商管：\n【特特特推】思辨賽局：看穿局勢、創造優勢的策略智慧\n【特推】BCG 問題解決力\n【特推】假說思考\n【特推】論點思考\n【特推】右腦思考\n【特推】策略思考\n【特推】會問問題，才會帶人\n【特推】商業思維（BUSINESS THINKING）\n【特推】FBI 談判術\n【特推】破框思維的技術\n客戶中心策略\nBCG 破解轉型的兩難\nOTPR 敏捷工作法\n好好說話，擁抱高情商\n人生賽局\n教學的技術\n.⠀⠀⠀⠀\n.⠀⠀⠀⠀\n🎈 行銷：\n【特特特推】峰值體驗\n【特特特推】影響力：讓人乖乖聽話的說服術\n【特推】定位：在眾聲喧嘩的市場裡，進駐消費者心靈的最佳方法\n【特推】品牌的技術與藝術\n【特推】廣告教父的自白\n【特推】學品牌：一個40年廣告老師傅的壓箱絕活\n【特推】秒讚：文案女王教你寫入心坎，立刻行動的文案力\n數據為王\n精準企劃\n品牌革命\n人性鍊金術\n公關力：讓客戶、消費者、媒體、政府、投資人都說你好\n價值，從視野開始\n.⠀⠀⠀⠀\n.⠀⠀⠀⠀\n🎈 社科／自科：\n【特特特推】人類大歷史（三部曲）\n【特推】為什麼要睡覺？\n【特推】人慈\n【特推】做自己的生命設計師\n我如何真確理解世界\n超速學習\n不理性的力量\n引爆趨勢\n知識內容寫作課\n.⠀⠀⠀⠀\n.⠀⠀⠀⠀\n🎈 心理學：\n【特特特推】象與騎象人\n【特推】內在獲勝\n【特推】過度努力\n【特推】不再試著修補生命\n也許你該找人聊聊\n【有趣但看人】原生家庭木馬快篩",
+    "author": "邱韜誠",
+    "image": "https://www.facebook.com/photo.php?fbid=7797538880334620&set=gm.3817807705115081&type=3"
+   }
   },
   {
    "id": "3385c46aa68197a3",
@@ -660,7 +943,12 @@
     "お気に入り"
    ],
    "status": "inbox",
-   "updated_at": "2023-12-24T17:16:51.000+08:00"
+   "updated_at": "2023-12-24T17:16:51.000+08:00",
+   "preview": {
+    "text": "「賴清德當選就是總統，就是我的老闆，他是我心目中掃黑英雄 是新北市最好市長 才能大贏林佳龍46萬票，他是最好總統」\n\n你們是有認真在選嗎？",
+    "author": "3Qi.tw 陳柏惟",
+    "image": "https://www.facebook.com/photo.php?fbid=898959658256450&set=a.516603889825364&type=3"
+   }
   },
   {
    "id": "f689d146436e8820",
@@ -672,7 +960,12 @@
     "お気に入り"
    ],
    "status": "inbox",
-   "updated_at": "2023-06-02T21:48:56.000+08:00"
+   "updated_at": "2023-06-02T21:48:56.000+08:00",
+   "preview": {
+    "text": "灰金企業制服，也可以很有質感。\n\n俐落雙色設計 \n穿起來專業、有型，又不會太制式。\n\n✔ 吸濕排汗\n✔ 客製公司Logo\n✔ 30件即可製作\n\n私訊了解價格\n或加LINE ID:@nice123\nhttp://line.me/ti/p/@nice123\n\n更多作品\nhttps://reurl.cc/zOoYke",
+    "author": "【Nice美國棉】 班服 團體服 公司制服訂做",
+    "image": "https://www.facebook.com/photo.php?fbid=1516886513806845&set=a.558578569637649&type=3"
+   }
   },
   {
    "id": "3e1af11099c4bb81",
@@ -682,7 +975,12 @@
    "saved_at": "2023-05-31T10:38:45.000+08:00",
    "collections": [],
    "status": "inbox",
-   "updated_at": "2023-05-31T10:38:45.000+08:00"
+   "updated_at": "2023-05-31T10:38:45.000+08:00",
+   "preview": {
+    "text": "剛好逛到 分享個 Kobo 99 特價書日曆的教學 \n\n如何新增日曆\n* 開啟 Google 日曆\n* 點選右上角 齒輪 > 設定\n* 左側 一般 > 新增日曆 > 加入日曆網址\n* 輸入 https://calendar.google.com/calendar/ical/rcmvnfej75s7c9sjdbic1f55v8%40group.calendar.google.com/public/basic.ics\n* 點選 新增日曆\n\n實際用如圖那樣",
+    "author": "Eric Su",
+    "image": "https://www.facebook.com/photo.php?fbid=6376462449080995&set=gm.3533910270171494&type=3"
+   }
   },
   {
    "id": "434f42e6194eefca",
@@ -694,7 +992,8 @@
     "お気に入り"
    ],
    "status": "inbox",
-   "updated_at": "2023-05-31T10:38:45.000+08:00"
+   "updated_at": "2023-05-31T10:38:45.000+08:00",
+   "preview_attempted_at": "2026-12-10T03:51:25.943940+00:00"
   },
   {
    "id": "05a974d317f80369",
@@ -706,7 +1005,12 @@
     "お気に入り"
    ],
    "status": "inbox",
-   "updated_at": "2023-03-30T18:36:54.000+08:00"
+   "updated_at": "2023-03-30T18:36:54.000+08:00",
+   "preview": {
+    "text": "What a tournament! See you in 2026. #WorldBaseballClassic \n\nhttps://atmlb.com/40uvUHO",
+    "author": "World Baseball Classic",
+    "image": "/worldbaseballclassic/videos/202048935798064/"
+   }
   },
   {
    "id": "aa95ac170b72d672",
@@ -716,7 +1020,12 @@
    "saved_at": "2023-03-14T07:32:24.000+08:00",
    "collections": [],
    "status": "inbox",
-   "updated_at": "2023-03-14T07:32:24.000+08:00"
+   "updated_at": "2023-03-14T07:32:24.000+08:00",
+   "preview": {
+    "text": "如果你也是《哈哈台》的觀眾，可能會知道希子在幾年前搬到了這處即將被拆掉的老國宅，成為了真正的水源路希子。這裡的空間大約9坪，每個月租金8300元，除了窗戶很多很通風外，還附帶了一個小廚房和有浴缸的浴室，以台北市來說CP值極高，只不過租期上驚人地寫著「由即日起至改建止」。",
+    "author": "",
+    "image": "https://www.roomie.tw/app/uploads/2025/08/%E9%A6%96%E5%9C%96-copy-2.jpg"
+   }
   },
   {
    "id": "e8d34b0f983303ce",
@@ -726,7 +1035,12 @@
    "saved_at": "2022-10-23T07:55:30.000+08:00",
    "collections": [],
    "status": "inbox",
-   "updated_at": "2022-10-23T07:55:30.000+08:00"
+   "updated_at": "2022-10-23T07:55:30.000+08:00",
+   "preview": {
+    "text": "你的工作中，很常出現「隕石」嗎？\n_________________\n在日本、台灣的產品經理，時常得面臨「隕石」的襲擊。\n\n什麼是隕石呢？就是在專案進行的過程中，上頭突然天外飛來一筆緊急需求希望你幫忙處理...\n\n相信這樣的場景，在台灣應該不陌生吧！那你是如何面對這些專案呢？是上頭說什麼就趕緊做，弄得自己焦頭爛額？還是有別的辦法呢？",
+    "author": "Project Up 專案管理的生活思維",
+    "image": "/100064346513047/posts/pfbid03eLpwDWw3iWVXrTWZWpGiNw7vQthaPgGiMZbwtrDAHn28fiP7UU3jJ28pc7ikRZTl/"
+   }
   },
   {
    "id": "0622d20dd597ab35",
@@ -738,7 +1052,12 @@
     "お気に入り"
    ],
    "status": "inbox",
-   "updated_at": "2022-10-23T07:55:30.000+08:00"
+   "updated_at": "2022-10-23T07:55:30.000+08:00",
+   "preview": {
+    "text": "我待過幾個不同的產品團隊，團隊文化分別偏向台灣、香港、日本（隕石的故鄉），都是在公司走來走去看得到老闆本人的小型團隊。而...",
+    "author": "",
+    "image": "https://www.projectup.net/images/backend/article/1d98e1de9c52f35ff121536a91972870.jpg"
+   }
   },
   {
    "id": "c743b6cf782f798a",
@@ -748,7 +1067,12 @@
    "saved_at": "2022-08-02T21:45:28.000+08:00",
    "collections": [],
    "status": "inbox",
-   "updated_at": "2022-08-02T21:45:28.000+08:00"
+   "updated_at": "2022-08-02T21:45:28.000+08:00",
+   "preview": {
+    "text": "#數據分析 軟體 Tableau 為何竄紅？目前台灣的商業分析市場中，雖然主要仍透過 Excel 製作數據圖表，但已有許多公司開始導入 #Tableau 作為核心分析工具。Tableau適用在哪些情境？如何幫你減少對 IT 人員的依賴？資料分析師說明：\n\n🚩延伸學習【Tableau實戰】88折優惠中 https://bit.ly/3d1E7zG\n6小時實戰課程，從入門到進階，帶你洞悉數據，決策不再憑感覺！",
+    "author": "經理人月刊MANAGERtoday",
+    "image": "/100064562629407/posts/pfbid0DSLvuHtmVpxi2DeowzK8Pf3rh6U1sxDNnGQSXGxGy3B4HsgmdrsoSbKLyKxyMKy9l/"
+   }
   },
   {
    "id": "1612786dbdf0c962",
@@ -760,7 +1084,12 @@
     "お気に入り"
    ],
    "status": "inbox",
-   "updated_at": "2022-08-02T21:45:28.000+08:00"
+   "updated_at": "2022-08-02T21:45:28.000+08:00",
+   "preview": {
+    "text": "數據分析軟體 Tableau 為何竄紅？與 EXCEL、PPT 差在哪？有哪些特色？適用在哪些情境？如何幫你減少對 IT 人員的依賴？資料分析師說明：",
+    "author": "",
+    "image": "https://image-cdn.learnin.tw/bnextmedia/image/album/2022-03/img-1646207641-55053.png?w=2000&output=webp"
+   }
   },
   {
    "id": "a94477a2ca17020d",
@@ -772,7 +1101,12 @@
     "お気に入り"
    ],
    "status": "inbox",
-   "updated_at": "2022-07-23T10:59:11.000+08:00"
+   "updated_at": "2022-07-23T10:59:11.000+08:00",
+   "preview": {
+    "text": "和麥卡貝網路電視的總經理廖啟璋（Eric）談《木曜4超玩》的爆紅過程，感覺就像看他在玩不斷打怪的遊戲，最後解鎖任務，等級提升，往下一關邁進。",
+    "author": "",
+    "image": "https://image-cdn.learnin.tw/bnextmedia/image/album/2020-01/img-1578629622-18460.jpg?w=2000&output=webp"
+   }
   },
   {
    "id": "c5c0b4719aad3315",
@@ -782,7 +1116,12 @@
    "saved_at": "2022-07-23T10:59:11.000+08:00",
    "collections": [],
    "status": "inbox",
-   "updated_at": "2022-07-23T10:59:11.000+08:00"
+   "updated_at": "2022-07-23T10:59:11.000+08:00",
+   "preview": {
+    "text": "你看過《木曜4超玩》嗎？\n從不被外界看好、沒有人願意下廣告，到現在能取得這樣的成績，總經理 Eric 坦承「我們走過地獄......」",
+    "author": "經理人月刊MANAGERtoday",
+    "image": "/100064562629407/posts/pfbid0edaLpzFH5tW9VfuYnfGAP4eacTNxaebXCSQrRTXifeErHwcSih4XunCeXE7anbLBl/"
+   }
   },
   {
    "id": "defed77cde2b69ec",
@@ -794,7 +1133,12 @@
     "お気に入り"
    ],
    "status": "inbox",
-   "updated_at": "2022-07-23T10:41:26.000+08:00"
+   "updated_at": "2022-07-23T10:41:26.000+08:00",
+   "preview": {
+    "text": "上禮拜去新加坡參加公司為期三天的培訓，其中有一天的培訓，整天的主題都是「領導」，我們花了一個早上來玩丟球遊戲，這個遊戲我...",
+    "author": "",
+    "image": "https://www.projectup.net/images/backend/article/71ba256af90233d092095cbe80a76b40.jpg"
+   }
   },
   {
    "id": "d8c69d20d7d3c2b4",
@@ -806,7 +1150,12 @@
     "お気に入り"
    ],
    "status": "inbox",
-   "updated_at": "2022-07-22T20:12:55.000+08:00"
+   "updated_at": "2022-07-22T20:12:55.000+08:00",
+   "preview": {
+    "text": "1981【第16屆金鐘獎頒獎典禮】\n\n主持人：#鄧麗君 #李季準\n\n新聞局局長致詞：#宋楚瑜\n\n頒獎人：#趙麗蓮教授\n政令宣導及教育文化節目獎：安和樂利的社會+晚安曲+六十分鐘\n\n頒獎人：#魏甦 #陳逸安\n廣播綜藝節目獎：#鄉土之音\n電視綜藝節目獎：#小人物狂想曲\n\n頒獎人：#沈宗琳\n特別獎：#趙麗蓮 #李佩菁\n\n表演節目：#張琍敏 - 摘星+看到楓林小雨\n\n頒獎人：#陳平(#三毛)\n電視編劇獎：#夏美華 台視 #秋水長天\n頒獎人：平平、安安\n電視兒童演員獎：#胡家瑋 台視 秋水長天\n頒獎人：#何貽謀\n電視導播獎：#黃以功 台視 秋水長天\n\n頒獎人：#丁強 #李璇\n電視新聞性節目主持人獎：#熊旅揚\n\n頒獎人：#宋岡陵\n最具潛力新人獎：#馬如風\n\n頒獎人：#紫薇 #李睿舟\n電視綜藝節目主持人獎：#李季準\n\n頒獎人：#崔苔菁 #高凌風\n電視男歌星獎入圍者：#張帝 #費玉清 #劉文正\n電視女歌星獎：#鳳飛飛 #甄妮 #歐陽菲菲\n\n頒獎人：#JohnRitter #約翰瑞特(#三人行)\n電視男演員獎：#李立群\n\n頒獎人：#JackLord #傑克洛德(#檀島警騎)\n電視女演員獎：#蕭芳芳 台視 秋水長天",
+    "author": "台視時光機",
+    "image": "/TTVClassic/videos/385072723715063/"
+   }
   },
   {
    "id": "7697e276d3d5c503",
@@ -818,7 +1167,12 @@
     "お気に入り"
    ],
    "status": "inbox",
-   "updated_at": "2022-07-18T10:45:37.000+08:00"
+   "updated_at": "2022-07-18T10:45:37.000+08:00",
+   "preview": {
+    "text": "# **產品經理該如何寫好產品規格文件**\n\n最近有同學問我，該如何學會寫「好」PRD(Product Requirement Document，可以理解為產品規格文件），他沒有寫PRD的經驗，網路上有查到template，但他還是沒有很確定具體怎麼寫\n\n其實我覺得新手寫PRD比較難的地方，不是在於template要放什麼，而是在於能不能把一件事情描述得「剛剛好清楚」，也就是工程師知道怎麼開發，文件又不至於太冗長沒重點\n\n這是之前產品經理學習營常被問到的問題，我稍微回覆他之後，覺得可以再將流程整理得更清楚一點，所以整理記錄在這裡，之後我在《打造高效產品開發團隊》學程，會進一步說明\n\nPRD開始之前的商業需求、產品目標與指標這些就不用說了，這邊討論的是比較細項的產品規格該怎麼具體長出來，以下是我的流程\n\n**1. 先定義好User story**：需要對齊使用者在什麼情境之下，有什麼樣的需求，所以你需要定義這個功能，還要怎麼樣可以知道你已經滿足了（Acceptance criteria 驗收標準）\n\n這邊一個功能可能有多個user story，未必是一對一的狀態，user story要具體、拆細，並排出順序，確認這一版要滿足那些user story（沒錯，不是這一版要完成哪些功能，而是這一版要滿足那些user story，因為重要的是對使用者有價值）\n\n**2. 定義產品要幫助使用者滿足這個user story的具體流程**，例如搜尋，要定義進入點（哪邊可以搜尋）還有怎麼到下一站，先展開大的頁面流程，要有那些頁面，每頁的目的是什麼\n\n**3. 定義每個頁面裡的小流程**，如何讓使用者在這頁知道他要做什麼，頁面上要用什麼元件，例如要有搜尋框，要有一個搜尋的圖示讓使用者知道要搜什麼\n\n**4. 清楚定義行為「規格」**，這邊是最多新手PM無法寫清楚的地方，因為他的腦中還無法把抽象的需求具象化為可以實作的「規格」\n\n假設是搜尋欄，PM不可能直接畫面上畫一個搜尋欄，就要工程師做，應該要定義：\n\n　- 什麼樣的字元/長度／格式被允許搜尋？使用者放不允許的東西會怎麼樣？\n\n　- 要搜尋什麼東西（代表程式要去哪個資料庫找）\n\n　- 有沒有什麼篩選條件？例如學院的搜尋，可以定義要找影片還是文章；長度是多長，這些都是工程師要搜尋時帶的條件\n\n　- 什麼東西可以被搜到（完整符合全部字元，還是有類似就可以？）\n\n　- 搜尋的呈現、排序，邏輯是什麼，還有一些例外狀況，例如什麼都沒搜到怎麼處理？\n\n　- 點選搜尋結果要去哪裡？\n\n這些還都是非常粗淺的，這些行為都要清楚定義，工程師才寫得出來，否則你們一定來來回回到天荒地老，好不容易做出來的，可能還不是你要的，又要改，還會得罪工程師（死）\n\n他有點疑惑，不知道自己該怎麼想清楚，因為他是新手，難以講太多，我是這樣想的：\n\n其實程式就是input（輸入） -> process（處理） -> output（輸出）\n\nPM要想清楚規格，要做的是定義以下問題：\n\n1. 什麼可以input\n\n2. 限制是什麼，限制以外怎辦\n\n3. 要Output什麼，Output的呈現可能會有什麼狀況要處理？\n\n4. Input到output之間，工程師會需要什麼，才能把process的部分做好\n\n能不能想到「工程師會需要知道」的情況，預先定義好，就是產品經理的功力了\n\n以上稍微整理，歡迎大家補充，幫幫新手小PM~\n\n有任何疑問也可以提出來，我在之後的《打造高效產品開發團隊》學程，會進一步說明\n\n**學程《打造高效軟體開發團隊》學程超早鳥折2000！**",
+    "author": "Evonne Tsai",
+    "image": "https://www.facebook.com/photo.php?fbid=10166483813600228&set=gm.1020867825286989&type=3"
+   }
   },
   {
    "id": "9bcf1a7a7c27f8da",
@@ -830,7 +1184,12 @@
     "お気に入り"
    ],
    "status": "inbox",
-   "updated_at": "2022-07-14T10:33:36.000+08:00"
+   "updated_at": "2022-07-14T10:33:36.000+08:00",
+   "preview": {
+    "text": "#轉職 #工作五年想換工作\n您會如何開始呢？\nA.重新定位自己，整理出自己的職涯故事\nB.針對想投遞職缺進行客製履歷\nC.排列出求職目標的優先次序\nD.設定理想工作期望(薪資、地點、企業文化等)\n\n在這一集Podcast中，想與大家分享當資深職場人正要考慮轉換工作時，可以如何來跨出第一步、以及如何自我盤點、甚至是建立轉換工作的自信。其中將與大家一起來探討：\n\n▌如何綜觀整理自己的職涯經歷？\n▌找好工作，先定義出自己所認為的「好機會」\n▶ #點擊留言區連結收聽完整內容 \n\nHappy Hunting! 🌿\nLynn\n-\n\n❙ 最新開課訊息 ❙\n■ #專屬你的優勢說明書 │ 優勢工作坊\n今年度最後一場實體優勢工作坊 2022/8/20-8/21\n\n■ #一對一職涯諮詢 請洽 ❙\nLINE ID:「@lynncareers」\n#Lynn的思享室 #職場 #獵頭 #能見度 #職場生活 #求職 #經歷 #資深職場人 #資深員工",
+    "author": "Diary of a headhunter 獵頭的日常",
+    "image": "https://www.facebook.com/photo.php?fbid=3252083905113696&set=a.637207904426799&type=3"
+   }
   },
   {
    "id": "d6db77f9afcac19c",
@@ -842,7 +1201,12 @@
     "お気に入り"
    ],
    "status": "inbox",
-   "updated_at": "2022-04-05T17:07:39.000+08:00"
+   "updated_at": "2022-04-05T17:07:39.000+08:00",
+   "preview": {
+    "text": "TextScan 1.5.5 正體中文語系，歡迎下載使用。\n一款識別圖片上文字工具軟體，主要包含文字識別、表格識別、金融卡、證照識別，且支援十多個語種識別。\n特別是禁止拷貝文字的網頁，TextScan 更是好用。\n\n原版載點 Mac App Store：\nhttps://apps.apple.com/cn/app/id1452523807?mt=12\n\n• 正體中文語系套件，適用版本：1.5.5，使用 PKG 安裝檔，簡單易用。\n• 安裝路徑：/Applications/，App 如果不在此位置，安裝程式會提示「找不到主程式」。\n• 清除選項：無。軟體更新後正體中文語系就被覆蓋消失，不需要費心移除問題。\n• 安裝套件(PKG)下載之後，滑鼠點按二下即會啟動安裝。\n\n番邦文字讓您眼花繚亂，無法盡興發揮軟體功能。\nMac中文強迫症提供熟悉的母語界面，能讓您在使用軟體有更好更直觀的體驗。\n有熟悉的母語界面，能夠讓您充分發揮軟體功能。\n\n如果喜歡「Mac中文強迫症」，就請您按讚、分享。\n您的分享也許能幫到朋友，也許他(她)正在尋找我們。\n中文語系載點：https://line.me/ti/g2/IUld72BYKpoP-80FrpUPsyZsXC2NFp9fYbWiYQ?utm_source=invitation&utm_medium=link_copy&utm_campaign=default\n\n#正體中文 #繁體中文 #Mac中文強迫症 #TextScan中文 #文字辨識",
+    "author": "Mac中文化園地",
+    "image": ""
+   }
   },
   {
    "id": "aa37e4b9dd9cf8f3",
@@ -854,7 +1218,12 @@
     "お気に入り"
    ],
    "status": "inbox",
-   "updated_at": "2022-03-05T18:02:14.000+08:00"
+   "updated_at": "2022-03-05T18:02:14.000+08:00",
+   "preview": {
+    "text": "今天要討論的主題是：追太緊很壓迫，追太鬆會掉球，PM該如何追蹤進度？我還是菜鳥PM時，有一個兩難。我當時很菜，常常在RD...",
+    "author": "",
+    "image": "https://www.projectup.net/images/backend/article/4cccc251e3869876f4c8a15c3791be0f.jpg"
+   }
   },
   {
    "id": "2fe4ad4aa45b9f22",
@@ -864,7 +1233,12 @@
    "saved_at": "2022-03-05T18:02:14.000+08:00",
    "collections": [],
    "status": "inbox",
-   "updated_at": "2022-03-05T18:02:14.000+08:00"
+   "updated_at": "2022-03-05T18:02:14.000+08:00",
+   "preview": {
+    "text": "追蹤專案進度的重點不是頻率多高，而是建立信任與順暢的溝通\n_______________________\n\n菜鳥 PM 最兩難的問題之一就是「追進度」，追太緊會讓團隊覺得壓迫，追太鬆如果發現問題才要開始解決，通常都已經要delay了。\n\n本篇作者 Evonne 累積多年的專案管理經驗後，發現專案進度的溝通，問題在信任上，而信任建立在聆聽與理解上。\n\n開始建立信任之後，追蹤進度變得更順利，用什麼專案管理軟體都沒有差別了，而這些經驗可以歸納成五個原則跟大家分享。",
+    "author": "Project Up 專案管理的生活思維",
+    "image": "/100064346513047/posts/pfbid02bzF5uDhYDqEfxv8L5rLUgxKkrczRP6eX1bFW9JmZCbksjamrhepeaj6FsoNKcu3Ml/"
+   }
   },
   {
    "id": "b323e9ec59052c2b",
@@ -874,7 +1248,12 @@
    "saved_at": "2022-03-05T11:26:27.000+08:00",
    "collections": [],
    "status": "inbox",
-   "updated_at": "2022-03-05T11:26:27.000+08:00"
+   "updated_at": "2022-03-05T11:26:27.000+08:00",
+   "preview": {
+    "text": "收錄近 200 個骨灰級遊戲，分為兩片 CD 大小（單片 CD-R 容量為 640 MB）。",
+    "author": "免費資源網",
+    "image": "/100044230279572/posts/pfbid025QLu1HYGiMpHdirGJkUoQVwL8CutqHiqMUG3x2qYXa5qjCqkF2Yf15FTNT3SLTQKl/"
+   }
   },
   {
    "id": "7b21c54b124bf534",
@@ -886,7 +1265,12 @@
     "お気に入り"
    ],
    "status": "inbox",
-   "updated_at": "2022-03-05T11:26:27.000+08:00"
+   "updated_at": "2022-03-05T11:26:27.000+08:00",
+   "preview": {
+    "text": "想重溫小時候玩的 DOS 老遊戲？「絕版遊戲保護工程」收錄近 200 款經典 DOS 與懷舊小遊戲，免費下載，搭配 DOSBox 就能在現在的電腦上遊玩。本文教你下載與執行方式。",
+    "author": "",
+    "image": "https://free.com.tw/wp-content/uploads/2022/02/Screenshot-2022-02-23-12.36.jpg"
+   }
   },
   {
    "id": "82886eaddf66759e",
@@ -898,7 +1282,12 @@
     "お気に入り"
    ],
    "status": "inbox",
-   "updated_at": "2021-12-29T12:17:42.000+08:00"
+   "updated_at": "2021-12-29T12:17:42.000+08:00",
+   "preview": {
+    "text": "# PM面試我這樣考 >> 只剩2成病床的戰地醫院，如何應對不斷湧入的新傷患？\n\n# 摘要\n\n我面試PM時，會有一道必考的情境題，這道題沒有標準答案：只剩2成病床的戰地醫院，如何應對不斷湧入新傷患？\n\n這個題目不是為了考創意，而是為找出求職者日常工作的思維模式，包括他如何定位自己、如何思考、如何設定目標，以及如何採取行動。\n\n從目標、履歷到面試，一次搞定：求職攻略　https://bizthinkers.com/dQ9Fb\n\n成為獨當一面的產品人：產品經理學程　https://bizthinkers.com/5tfDB\n\n　\n\n==\n\n之前學院課程中，我曾經問過PM同學們一個問題：「你覺得從商業角度看，PM的價值在哪？」\n\n這道題，我之前面試PM時很常拿來提問面試者。有時我會獲得一個「承接需求，搞定需求」的答覆，我會進一步問他「這個需求是系統需求還是商業需求？」有時我會獲得一個「帶領公司成功」的答覆，我會進一步問他「從你的角色，你要如何做到這件事？」\n\n有時我也會獲得一些把情境拆得夠仔細的回答「得看公司跟產品當下的狀況，有時我可能會是領頭羊，但有時我會更接近執行端，有時我會去開拓市場，有時又會回過頭來以服務客戶為主，我認為這個角色的定位蠻廣泛的，我可能沒法一句說明清楚，但我可以分享幾個我過往的經驗給你參考。」\n\n有些面試者回答得比較簡潔，但意思跟上面這位差不多，他會說「產品的大小事，有什麼問題就搞定它」。也會有面試者直接回問「看公司要他做什麼，他會扮演那個角色」，這時我會問他「那你期待自己扮演什麼樣的角色呢？」\n\n有一次，我這樣面試面試者，HR的夥伴問我：「為什麼你面試PM都要問這些問題？就按JD的要求來面試不就好了？」\n\n我跟HR說：「JD上有一條是寫面對灰色地帶跟不確定性的能力，這道題就是針對這個需求而問的。這不是職務定位問題，是面試者對自己定位的問題。PM這個職務，他本身怎麼看待自己的角色是很重要的。」\n\n為什麼？我面試PM時，會有一道必考的情境題，這道題沒有標準答案。\n# 源源不絕的戰地傷患，如何應對？\n\n「今天國家正在打仗，距離前線約莫20公里處有個軍醫院，而你是這所醫院的院長，這家醫院有500張病床，60位護士，20位醫師，目前病床已有8成滿，但前線戰情告急，每天仍有50位左右的傷患會被送到醫院來，戰爭看來短期不會停止，身為醫院的最高指揮官，你會如何處理這個局面？」\n\n這道題的資訊很有限，就如同我們面對的每個艱難問題一般，我們得在有限的資訊下決定該採取什麼行動。\n\n多數有經驗的PM，在面對這道題的時候，第一個反應都是先回問幾個問題來釐清一些資訊、掌握現況，並把情境範圍限縮，而這基本上就是面對模糊問題時第一個會採取的行動。\n\n接著，因為資源有限，而且需求來的速度比供應的速度更快，所以做資源配置也是很常見到的舉措，所以檢傷分級是一個常見的動作，把重症與輕症分開，輕症不占用病床，醫生優先醫治重症者。\n\n上面這大概是多數PM都能做到的，接下來則是少部分PM會採取的行動。有些PM會說他會跟後方求援，試圖引入更多的資源，並試著將一些症狀較重，短期醫治不好（等於無法重回戰場），又能承受得了舟車勞頓的病患往後方的其他醫院輸送，減少病床被長期占用的機率。懂得跳脫自己團隊，去思考外部資源的PM也很棒，因為他們看的是整個局，而不是只有自己手邊的事。\n\n根據面試者的回答，我會問的問題還有很多，不是為了考創意，而是在找出他日常工作時的思維模式。\n\n# 1個問題，看出4個層次\n\n案例題聊到一個段落後，我通常會問一個問題：「你覺得你的目標是什麼？」\n\n這個答案很多",
+    "author": "Gipi 商業思維學院院長",
+    "image": "https://www.facebook.com/photo.php?fbid=1022825898270194&set=gm.901227103917729&type=3"
+   }
   },
   {
    "id": "18659b9c7903f368",
@@ -910,7 +1299,12 @@
     "お気に入り"
    ],
    "status": "inbox",
-   "updated_at": "2021-05-01T23:19:50.000+08:00"
+   "updated_at": "2021-05-01T23:19:50.000+08:00",
+   "preview": {
+    "text": "今年大人學第一個重磅線上課程是 --- 矽谷阿雅老師的產品經理課程！\n\n可能有些熟識大人學的朋友會問：「咦？大人學不是已經有一堂實體的產品經理課了嗎？」\n\n是的，我們確實有跟劉恭甫老師合作開發「產品經理必備的骨幹知識與具體產出」，好幾班下來也獲得不少學員的好評，老師運用深入淺出地方式，帶領大家再兩天的時間裡，將格局從專案拉大到產品的層面，從市場分析、產品開發、銷售的角度，讓學員逐步產出屬於自己的「產品計畫書」。\n\n但功夫老師擅長的領域為硬體產品開發，例如半導體、物聯網、機器人等等，因此不少朋友給我們回饋，希望針對軟體產品，如網站、App、電子商務等等，也開一門產品經理的課。\n\n於是，我們邀請到在軟體產品經理界有著豐富經驗的矽谷阿雅老師合作開發這堂「矽谷阿雅的產品經理實戰指南」。\n\n矽谷阿雅是少數有矽谷大廠(如Facebook Ebay Target等)軟體產品經驗的台灣人，而這次，她願意透過大人學，把她的工作經驗轉成結構式的課程教給大家。\n\n針對軟體產品經理，台灣的資源其實相對少。一些開軟體產品經理課程的台灣人，經驗也大多只是台灣經驗。但阿雅有著更大規模更大尺度的自身經驗，她也受過完整大公司的開發流程洗禮。把這些都學會，應該能讓大家對於市場理解、結合軟體產品開發的完整知識，有更全貌的認識。\n\n本課程目前正在火熱預售中，預計5/20將正式上架與大家見面！趕緊手刀下單，以享受預購的早鳥優惠吧！\n>>https://bit.ly/3eualkd\n\n------------------------------------------\nPS.如果你是屬於硬體開發，相當推薦你功夫老師的【205產品經理必備的骨幹知識與具體產出】\n>>https://bit.ly/32CIhFt",
+    "author": "大人學",
+    "image": "/100064808916463/posts/pfbid0Y382FFAXw6LYpQzpBAcDVfJSygpyrid4EiG6JYEeA8N64uYVY7aVxZwSZKtbGHMnl/"
+   }
   },
   {
    "id": "db975fe4f04ba4ea",
@@ -920,7 +1314,12 @@
    "saved_at": "2021-04-10T22:25:36.000+08:00",
    "collections": [],
    "status": "inbox",
-   "updated_at": "2021-04-10T22:25:36.000+08:00"
+   "updated_at": "2021-04-10T22:25:36.000+08:00",
+   "preview": {
+    "text": "影響地圖（Impact Mapping）是一種思考分析的方法: \n\n透過 #視覺化 方式，#建立商業目標 與產品功能的關係，以及背後關聯的假設。目的是讓團隊可以在資訊共享的狀況下，讓業務部門和軟體部門一起討論, 做出正確的產品。\n\n如果你是第一次聽到這個工具，推薦這篇入門的文章給你！",
+    "author": "Project Up 專案管理的生活思維",
+    "image": "/100064346513047/posts/pfbid031Y2RFnR2Qh3rdh9qeJU9VKkWHZ7M4vGn7AZ9RHoe3fgRsDan7w1zae6S7SVE2jDFl/"
+   }
   },
   {
    "id": "ba42965092a4f82b",
@@ -932,7 +1331,12 @@
     "お気に入り"
    ],
    "status": "inbox",
-   "updated_at": "2021-04-10T22:25:36.000+08:00"
+   "updated_at": "2021-04-10T22:25:36.000+08:00",
+   "preview": {
+    "text": "產品經理在工作中，基本上都需要進行需求分析，不同 Case 都有一套協助需求分析的方法，去確定需求的價值、優先等級等，此...",
+    "author": "",
+    "image": "https://www.projectup.net/images/backend/article/01e5582a0a9aef72108da8f387e68d48.jpg"
+   }
   },
   {
    "id": "52b3480a64c25f33",
@@ -944,7 +1348,12 @@
     "お気に入り"
    ],
    "status": "inbox",
-   "updated_at": "2021-03-23T16:44:36.000+08:00"
+   "updated_at": "2021-03-23T16:44:36.000+08:00",
+   "preview": {
+    "text": "日本字體公司 FontWorks 在 2021 年 1 月 15 日提供 Google Fonts 八種開源字體，並開放大眾免費下載使用",
+    "author": "",
+    "image": "http://static1.squarespace.com/static/569cad2869a91a75f816c2f3/569cae71fb36b14cb97da164/60587c47bc125625fc85739a/1665656142926/%E7%B6%B2%E9%A0%81%E7%B8%AE%E5%9C%96.001.jpeg?format=1500w"
+   }
   },
   {
    "id": "36d6b113129ea715",
@@ -954,7 +1363,12 @@
    "saved_at": "2021-03-19T08:20:06.000+08:00",
    "collections": [],
    "status": "inbox",
-   "updated_at": "2021-03-19T08:20:06.000+08:00"
+   "updated_at": "2021-03-19T08:20:06.000+08:00",
+   "preview": {
+    "text": "我以外聘企業轉型顧問的角度參與的Ａ公司的年終報告。\n\n我在默默地觀察整個團隊，總覺得有些不對勁，沒想到當天發生了一件令我意想不到的狀況。\n\n產品部門的副總Andy，去年推出的幾個產品系列業績特別差，在會議上成為大家討論的重要議題，大家七嘴八舌提出看法，突然因為一句情緒性的發言，會議開始失焦。\n\n「你們業務部根本就不會賣這個產品！」Andy在會議室站起來大聲說出重話。\n\n「你們每年推出這麼多產品，每個都說很重要，但是和對手相比都沒有競爭力，能有這種業績應該要偷笑了！」業務部David不甘示弱地回嗆了這句話。\n\n頓時，會議室陷入一片沉寂。\n\n不過這片沉寂到是讓我更加確認，不對勁的根源，應該跟希望「以多而廣」的產品來追求業績成長脫離不了關係。\n\n我立刻在當下跟總經理進行討論並確認，得出一個結論，「公司需要轉型，過去為多而廣的策略，未來要轉型成少而精的策略」。\n\n並且提出了以下三個實用的步驟，是我在輔導企業轉型時蠻常用的實務技巧之一，也分享給大家。",
+    "author": "Project Up 專案管理的生活思維",
+    "image": "/100064346513047/posts/pfbid0gfjw2GsRaZWsCmQQH94BFtGksC7D1b8qXq8R7e4zz4MH6cy1Ujhfosq2wcGJymqAl/"
+   }
   },
   {
    "id": "bb73200e2473f669",
@@ -966,7 +1380,12 @@
     "お気に入り"
    ],
    "status": "inbox",
-   "updated_at": "2021-03-19T08:20:06.000+08:00"
+   "updated_at": "2021-03-19T08:20:06.000+08:00",
+   "preview": {
+    "text": "有家科技公司希望我幫他們進行一個創新產品的輔導案，我提議參加他們公司的經營會議，先瞭解目前公司經營的情形才能有效提出相關...",
+    "author": "",
+    "image": "https://www.projectup.net/images/backend/article/ed73b2a4de887cf2016ace2eba8a5fef.jpg"
+   }
   },
   {
    "id": "64f5004937de12fe",
@@ -978,7 +1397,12 @@
     "お気に入り"
    ],
    "status": "inbox",
-   "updated_at": "2021-02-13T18:33:38.000+08:00"
+   "updated_at": "2021-02-13T18:33:38.000+08:00",
+   "preview": {
+    "text": "｜#吃喝｜上一篇〈平民買醉指南｜價格親民但喝起來很行，酗酒者的「超市紅酒」推薦清單〉，推薦的大多是全聯與頂好的紅酒，而身為資深的酗紅酒者，這篇要跟大家推薦的是我平常最愛去囤貨的地方——美式賣場 @[100064445183800:2048:Costco]！\n\n就個人經驗，我買好事多的 #平價紅酒 幾乎沒有雷過，紅酒採購有眼光到想和他當朋友，所以這次清單不會再用「頭痛指數」評分，而是改以適合「哪些場合」來分門別類：\n\n#平民買醉指南 #紅酒酗酒者\n\n—\n看更多生活細節\n\n-Instagram上的每日展覽 ☞ http://bit.ly/2MwcccP\n-每週五的主編手札 ☞ https://bit.ly/2FA6vG2",
+    "author": "Every little d",
+    "image": "/100064061016870/posts/pfbid02H24VXYVwpmWBysHKxTjAyxtUMUFiqM7oNamnQ6LR2Ri6zYvXTAb6SRxkCirf9FGdl/"
+   }
   },
   {
    "id": "ce00fd8d3929d36a",
@@ -990,7 +1414,12 @@
     "お気に入り"
    ],
    "status": "inbox",
-   "updated_at": "2021-01-14T09:30:00.000+08:00"
+   "updated_at": "2021-01-14T09:30:00.000+08:00",
+   "preview": {
+    "text": "簡報小聚 #56 場 | 懶人包當道，讓專業內容有效傳播​\n即將完售，即刻報名 ► https://www.accupass.com/event/2012180121421682961576\n​\nFeatured Speaker ​ 林長揚 / 簡報、懶人包培訓師​\n​\n【講者介紹】​\n曾任職六年物理治療師，因簡單的起心動念，想幫助大眾主動照護自己的健康，開始研究扁平化設計，並運用在簡報設計，致力於「用扁平化設計與世界溝通」， 簡報具有獨到美感與個人風格，現在從事簡報與懶人包培訓。​\n​\n長揚老師擅長將時事、專業知識轉化成易讀懶人包，讓知識更加流通，目前累積分享次數已突破9萬次，獲得廣大民眾迴響 ! 生動的簡報工作坊教學，更讓學員從實作中學習，學完就記得，馬上就會用，各梯次學員好評不斷 !​\n​\n【分享內容】​\n許多人問長揚老師 : 製作懶人包有公式嗎 ?​\n​\n長揚老師認為，資訊梳理 + 吸睛畫面 = 讓人秒懂，就是好懶人包的黃金公式。​\n​\n如果讓我們拉高觀點來看，在懶人包簡潔易懂的表象中，藏著複雜又縝密的思考，更是集大量資訊、邏輯、說服、傳播於一身的極短簡報。​\n​\n因此無論是個人品牌經營、時事議題脈絡分析、社群廣告、商務提案，甚至是近兩年政府的政策傳遞，都能見到懶人包的身影，各種知識都因為懶人包而更加流通，更多理念因為懶人包而付諸實踐。​\n​\n在本次簡報小聚，長揚老師將濃縮 5 年來製作大量懶人包的精華，告訴觀眾懶人包的現在與未來。​\n​\n​\n簡報小聚 #56 場 | 懶人包當道，讓專業內容有效傳播​\n1 月 21 日，即刻報名 ► https://www.accupass.com/event/2012180121421682961576\n​\n#即將完售​\n#雙人購票也能有早鳥優惠",
+    "author": "BFA簡報",
+    "image": "https://www.facebook.com/photo.php?fbid=1741890365985428&set=a.499530772342211&type=3"
+   }
   },
   {
    "id": "367b591567f64ed7",
@@ -1002,7 +1431,12 @@
     "お気に入り"
    ],
    "status": "inbox",
-   "updated_at": "2020-12-19T21:29:35.000+08:00"
+   "updated_at": "2020-12-19T21:29:35.000+08:00",
+   "preview": {
+    "text": "by Tiago Catarino https://bit.ly/TiagoCatarino_Youtube",
+    "author": "Beyond the Brick",
+    "image": "/BeyondtheBrickTV/videos/386071819342531/"
+   }
   },
   {
    "id": "fedc6e22dc2d38e3",
@@ -1014,7 +1448,12 @@
     "お気に入り"
    ],
    "status": "inbox",
-   "updated_at": "2020-09-23T20:59:44.000+08:00"
+   "updated_at": "2020-09-23T20:59:44.000+08:00",
+   "preview": {
+    "text": "懲罰對一個孩子來說是一件嚴重的事情，在遊戲中我們也極少懲罰玩家，哪怕你玩的再爛，我們都會告訴你：你玩的不錯，還有以下幾種辦法可以讓你變得更強。",
+    "author": "",
+    "image": "https://images.storm.mg/cloud/e78685bdafb64755f7abc9796507079d65bdf0f2.jpg?url=s3%3A%2F%2Fnew-storm-public-resource%2Fgallery%2F571660%2F20180619-123240_U3792_M423722_e17f.jpg&g=sm&h=900&resize=fill&w=1600&format=jpg"
+   }
   },
   {
    "id": "ce15554a32da72cc",
@@ -1024,7 +1463,12 @@
    "saved_at": "2020-09-23T20:59:44.000+08:00",
    "collections": [],
    "status": "inbox",
-   "updated_at": "2020-09-23T20:59:44.000+08:00"
+   "updated_at": "2020-09-23T20:59:44.000+08:00",
+   "preview": {
+    "text": "試試這2招，引導自己的小孩吧～\n---------------------------------\n\n🔥下載﹝風傳媒APP﹞，更多熱門資訊一手掌握\nhttp://bit.ly/2P4VOzg\n\n㊙️LINE好友獨家全新服務\nhttp://bit.ly/3bTyVIZ\n\n🌊加入﹝風傳媒Telegram﹞，獨家內幕搶先看\nhttp://bit.ly/2Ta3nWR",
+    "author": "風生活",
+    "image": "/100064536199526/posts/pfbid05fk5T5rf3XGbGwNQJJ28n48LhXQXjrwKP9dh4WDvhxw9YwUiryrnQ5PoGpKg25K6l/"
+   }
   },
   {
    "id": "34641476d394495d",
@@ -1034,7 +1478,12 @@
    "saved_at": "2020-08-01T14:05:14.000+08:00",
    "collections": [],
    "status": "inbox",
-   "updated_at": "2020-08-01T14:05:14.000+08:00"
+   "updated_at": "2020-08-01T14:05:14.000+08:00",
+   "preview": {
+    "text": "《一則茶室》創辦人 Joyce 當初會接觸到 Podcast 竟然是因為「手機容量滿了要來刪資料，無意間發現一個從未開啟的紫色 icon」，但如今她已成為一位全職自由工作者的 Podcaster。\n\n到底，如何從 0-1 在家成立節目，這是她的新手入門指南：",
+    "author": "Inside 硬塞的網路趨勢觀察",
+    "image": "/100069457538356/posts/pfbid0k9tWbQtFzPLTsqYsLuiBjVuEMYg1vr9isU4mkJhjgFCLDHsMP9KnRoxrKonB9khwl/"
+   }
   },
   {
    "id": "01c510c772bef92b",
@@ -1046,7 +1495,12 @@
     "お気に入り"
    ],
    "status": "inbox",
-   "updated_at": "2020-08-01T14:05:14.000+08:00"
+   "updated_at": "2020-08-01T14:05:14.000+08:00",
+   "preview": {
+    "text": "在家開啟節目是什麼樣的體驗，帶你直擊 Podcast 節目主持人的工作室！",
+    "author": "",
+    "image": "https://bucket-image.inkmaginecms.com/version/social/cabinet/files/consoles/1/teams/1/2022/10/aLpRNPfCo9DrI0pmbN5ItDwGIjQm97mBVyYnJE17.jpg"
+   }
   },
   {
    "id": "6f198596551b9edc",
@@ -1056,7 +1510,12 @@
    "saved_at": "2020-07-11T22:21:04.000+08:00",
    "collections": [],
    "status": "inbox",
-   "updated_at": "2020-07-11T22:21:04.000+08:00"
+   "updated_at": "2020-07-11T22:21:04.000+08:00",
+   "preview": {
+    "text": "又有軟體平台出優惠囉！",
+    "author": "蘋果仁",
+    "image": "/100057767723390/posts/pfbid0fdEpPEPP6sNVu5LzwnESJPeUf6mAaZTucSSzb1ZqHWsfmZV7dfx76jY2xNgfaSEal/"
+   }
   },
   {
    "id": "ed45a4b8b0814f16",
@@ -1068,7 +1527,8 @@
     "お気に入り"
    ],
    "status": "inbox",
-   "updated_at": "2020-07-11T22:21:04.000+08:00"
+   "updated_at": "2020-07-11T22:21:04.000+08:00",
+   "preview_attempted_at": "2026-12-10T03:51:25.943940+00:00"
   },
   {
    "id": "9a86904a46a6f76c",
@@ -1078,7 +1538,12 @@
    "saved_at": "2020-05-26T14:18:09.000+08:00",
    "collections": [],
    "status": "inbox",
-   "updated_at": "2020-05-26T14:18:09.000+08:00"
+   "updated_at": "2020-05-26T14:18:09.000+08:00",
+   "preview": {
+    "text": "身為PHOTOSHOP新手，這個圖層教學你一定要會\n\n學會後就和凌亂的圖層說再見",
+    "author": "天天瘋後製",
+    "image": "/100044311755230/posts/pfbid0Dji4mWtw7GwSgDFvRVwUEMjBXKrF7NYhe7MqUusnrBi9XkHJKgg6ZWNQEXScgsJil/"
+   }
   },
   {
    "id": "fee4d5cc5cd2a602",
@@ -1088,7 +1553,8 @@
    "saved_at": "2020-05-26T14:18:09.000+08:00",
    "collections": [],
    "status": "inbox",
-   "updated_at": "2020-05-26T14:18:09.000+08:00"
+   "updated_at": "2020-05-26T14:18:09.000+08:00",
+   "preview_attempted_at": "2026-12-10T03:51:25.943940+00:00"
   },
   {
    "id": "4497d280a101f637",
@@ -1098,7 +1564,8 @@
    "saved_at": "2020-05-25T15:24:12.000+08:00",
    "collections": [],
    "status": "inbox",
-   "updated_at": "2020-05-25T15:24:12.000+08:00"
+   "updated_at": "2020-05-25T15:24:12.000+08:00",
+   "preview_attempted_at": "2026-12-10T03:51:25.943940+00:00"
   },
   {
    "id": "2eaafe0bf6df6742",
@@ -1108,7 +1575,12 @@
    "saved_at": "2020-05-25T15:24:12.000+08:00",
    "collections": [],
    "status": "inbox",
-   "updated_at": "2020-05-25T15:24:12.000+08:00"
+   "updated_at": "2020-05-25T15:24:12.000+08:00",
+   "preview": {
+    "text": "166款後製合成必使用的水PNG\n\n完全不用去背就可以直接使用喔",
+    "author": "天天瘋後製",
+    "image": "/100044311755230/posts/pfbid02MycQTAiYDy7eknG1UZFVzZpFJwhGPeP6uQr1URXMRPZP7wzkB4PVykozmLzB9t83l/"
+   }
   },
   {
    "id": "82d293456440489e",
@@ -1120,7 +1592,8 @@
     "お気に入り"
    ],
    "status": "inbox",
-   "updated_at": "2020-05-23T22:17:16.000+08:00"
+   "updated_at": "2020-05-23T22:17:16.000+08:00",
+   "preview_attempted_at": "2026-12-10T03:51:25.943940+00:00"
   },
   {
    "id": "478de6be3067ece5",
@@ -1130,7 +1603,12 @@
    "saved_at": "2020-05-23T22:17:16.000+08:00",
    "collections": [],
    "status": "inbox",
-   "updated_at": "2020-05-23T22:17:16.000+08:00"
+   "updated_at": "2020-05-23T22:17:16.000+08:00",
+   "preview": {
+    "text": "如果不在意 Epic Games 的網友，現在又有免費大作可以下載囉～\n\n--\n加入我們Telegram，每天教你更多技巧：http://bit.ly/2U0MP5N",
+    "author": "蘋果仁",
+    "image": "/100057767723390/posts/pfbid02K5RjVpnWh8e7BqbukxRp1LDqLKznDGpzukR5EWFRzCZFfzkDAtM68Aayrx1BLFqhl/"
+   }
   },
   {
    "id": "1d33b71c0edcd920",
@@ -1140,7 +1618,12 @@
    "saved_at": "2020-05-18T19:05:38.000+08:00",
    "collections": [],
    "status": "inbox",
-   "updated_at": "2020-05-18T19:05:38.000+08:00"
+   "updated_at": "2020-05-18T19:05:38.000+08:00",
+   "preview": {
+    "text": "超棒的配樂網站，音樂聽起來超舒服\n\n而且所有配樂都可以商業用途使用喔",
+    "author": "天天瘋後製",
+    "image": "/100044311755230/posts/pfbid0iKr1td36Yfz1AkruNydVronpbXrmX9jKbegVgC1oG7dR2zb1KChjnBMXNiNAiyzrl/"
+   }
   },
   {
    "id": "83a8c563c5a47c66",
@@ -1150,7 +1633,8 @@
    "saved_at": "2020-05-18T19:05:38.000+08:00",
    "collections": [],
    "status": "inbox",
-   "updated_at": "2020-05-18T19:05:38.000+08:00"
+   "updated_at": "2020-05-18T19:05:38.000+08:00",
+   "preview_attempted_at": "2026-12-10T03:51:25.943940+00:00"
   },
   {
    "id": "32b7af4a682515c4",
@@ -1160,7 +1644,12 @@
    "saved_at": "2020-05-17T08:36:10.000+08:00",
    "collections": [],
    "status": "inbox",
-   "updated_at": "2020-05-17T08:36:10.000+08:00"
+   "updated_at": "2020-05-17T08:36:10.000+08:00",
+   "preview": {
+    "text": "頂尖設計師都有個不會告訴你的AI素材庫\n\n有了這圖庫你和頂尖設計師也不遠了",
+    "author": "天天瘋後製",
+    "image": "/100044311755230/posts/pfbid0BDFvRjoAAYoAyPaWLMXBWozfpRVPtMFmNyWtaM6pEuBHrMpFtxwoYxQ1LjbRmjtEl/"
+   }
   },
   {
    "id": "6be1d9707be517fc",
@@ -1172,7 +1661,8 @@
     "お気に入り"
    ],
    "status": "inbox",
-   "updated_at": "2020-05-17T08:36:10.000+08:00"
+   "updated_at": "2020-05-17T08:36:10.000+08:00",
+   "preview_attempted_at": "2026-12-10T03:51:25.943940+00:00"
   },
   {
    "id": "61ac209cdd5eef7d",
@@ -1184,7 +1674,12 @@
     "お気に入り"
    ],
    "status": "inbox",
-   "updated_at": "2020-05-15T10:32:12.000+08:00"
+   "updated_at": "2020-05-15T10:32:12.000+08:00",
+   "preview": {
+    "text": "",
+    "author": "",
+    "image": "//www.vjgamer.com.hk/wp-content/uploads/2020/05/13/67681/asfrseg.jpg"
+   }
   },
   {
    "id": "18ce76de0da80f26",
@@ -1196,7 +1691,12 @@
     "お気に入り"
    ],
    "status": "inbox",
-   "updated_at": "2020-04-17T22:52:57.000+08:00"
+   "updated_at": "2020-04-17T22:52:57.000+08:00",
+   "preview": {
+    "text": "\n▋活動對象：國立臺灣圖書館讀者\n▋活動日期:4/15(三)~5/6(三)\n▋得獎名單\n公布日期：2020/05/15\n公布位置：國立臺灣圖書館HyRead 電子書平台的網站公告。\n領獎步驟： 1、請得獎者於得獎公告中連結回函網頁，並填寫完成。\n                    2、經核對資料後，即將獎品按填寫資訊寄出。",
+    "author": "",
+    "image": "https://sites.google.com/sitesv-images-rt/APXyLQdDeISQGQ46EdOK_9fxcZbQc-YMkgwQI7Jpree45ZrNYPyhF0t-xaORemL9V6gOvynw2MPmYyKkiA70oVI9nYfEovD682tgXX6b89_IP3vzcE6zrrOD24AXBmAwtNmJSUJDE9BBjZnNGvOSV00O2TEC7f9g_OEv-KIVzh8=w16383"
+   }
   },
   {
    "id": "820ccd6b1cc344f6",
@@ -1206,7 +1706,8 @@
    "saved_at": "2020-04-16T09:27:54.000+08:00",
    "collections": [],
    "status": "inbox",
-   "updated_at": "2020-04-16T09:27:54.000+08:00"
+   "updated_at": "2020-04-16T09:27:54.000+08:00",
+   "preview_attempted_at": "2026-12-10T03:51:25.943940+00:00"
   },
   {
    "id": "f78a9cdadda8ce2f",
@@ -1216,7 +1717,12 @@
    "saved_at": "2020-04-16T09:27:54.000+08:00",
    "collections": [],
    "status": "inbox",
-   "updated_at": "2020-04-16T09:27:54.000+08:00"
+   "updated_at": "2020-04-16T09:27:54.000+08:00",
+   "preview": {
+    "text": "這40個PS技能會讓你在PHOTOSHOP新手變的更強",
+    "author": "天天瘋後製",
+    "image": "/100044311755230/posts/pfbid033AiA9VmdJig39BfVvM2aTK29wPFzsvsPkeZHPAJbSSt6ed2WcmbDuXYnPb9xZVKVl/"
+   }
   },
   {
    "id": "07c75283624a5c9b",
@@ -1226,7 +1732,12 @@
    "saved_at": "2020-04-10T09:53:33.000+08:00",
    "collections": [],
    "status": "inbox",
-   "updated_at": "2020-04-10T09:53:33.000+08:00"
+   "updated_at": "2020-04-10T09:53:33.000+08:00",
+   "preview": {
+    "text": "8個UI設計師必收藏的UI & UX設計網站推薦\n\n找尋靈感的設計師來說是個很好的交流地方",
+    "author": "天天瘋後製",
+    "image": "/100044311755230/posts/pfbid0TBgpkyDKXXTLgRbTNFrUMsH6vcgVf7WuAhgenJCSQTJAqtHH4FVDePMjLs6TR66ul/"
+   }
   },
   {
    "id": "d5c826b5c2e9da59",
@@ -1238,7 +1749,8 @@
     "お気に入り"
    ],
    "status": "inbox",
-   "updated_at": "2020-04-10T09:53:33.000+08:00"
+   "updated_at": "2020-04-10T09:53:33.000+08:00",
+   "preview_attempted_at": "2026-12-10T03:51:25.943940+00:00"
   },
   {
    "id": "22c2b874b8c84ee5",
@@ -1250,7 +1762,8 @@
     "お気に入り"
    ],
    "status": "inbox",
-   "updated_at": "2020-04-05T10:03:49.000+08:00"
+   "updated_at": "2020-04-05T10:03:49.000+08:00",
+   "preview_attempted_at": "2026-12-10T03:51:25.943940+00:00"
   },
   {
    "id": "c474ea1f008d4901",
@@ -1260,7 +1773,12 @@
    "saved_at": "2020-04-05T10:03:49.000+08:00",
    "collections": [],
    "status": "inbox",
-   "updated_at": "2020-04-05T10:03:49.000+08:00"
+   "updated_at": "2020-04-05T10:03:49.000+08:00",
+   "preview": {
+    "text": "28款職場人一定要有的keynote模板\n\n不管是職場人還是學生都能使用",
+    "author": "天天瘋後製",
+    "image": "/100044311755230/posts/pfbid02Bcr3eHvKG7ifnsiP2tUctM1HDFr7i1G9Are7TwdUdioFRjNkccpq238FUETUKR14l/"
+   }
   },
   {
    "id": "a8449289b25a985c",
@@ -1272,7 +1790,8 @@
     "お気に入り"
    ],
    "status": "inbox",
-   "updated_at": "2020-04-04T21:28:42.000+08:00"
+   "updated_at": "2020-04-04T21:28:42.000+08:00",
+   "preview_attempted_at": "2026-12-10T03:51:25.943940+00:00"
   },
   {
    "id": "a87a837d6e1fbe3f",
@@ -1282,7 +1801,12 @@
    "saved_at": "2020-04-04T21:28:42.000+08:00",
    "collections": [],
    "status": "inbox",
-   "updated_at": "2020-04-04T21:28:42.000+08:00"
+   "updated_at": "2020-04-04T21:28:42.000+08:00",
+   "preview": {
+    "text": "日本最強大的PNG人物素材圖庫\n\n任何動作和表情都可以在這找到",
+    "author": "天天瘋後製",
+    "image": "/100044311755230/posts/pfbid02eLD9VYLx3M3FNYGLDV8jScZLt88rKpkFm47HNtNNVkLZ1W17Zykn55eXq2u8TfH2l/"
+   }
   },
   {
    "id": "ddc961ade1127e57",
@@ -1292,7 +1816,12 @@
    "saved_at": "2020-03-31T19:47:57.000+08:00",
    "collections": [],
    "status": "inbox",
-   "updated_at": "2020-03-31T19:47:57.000+08:00"
+   "updated_at": "2020-03-31T19:47:57.000+08:00",
+   "preview": {
+    "text": "想要做出數一數二的ICON圖案嗎?\n\n這套強大製作軟體你千萬不要錯過",
+    "author": "天天瘋後製",
+    "image": "/100044311755230/posts/pfbid02AwCiFVK2RTuU8mEXJ8unuzu2vYeiSFvp4kDjhVPyJNC63w6gVFRsTbBecAFoQsYpl/"
+   }
   },
   {
    "id": "0861b2c382a699b8",
@@ -1302,7 +1831,8 @@
    "saved_at": "2020-03-31T19:47:57.000+08:00",
    "collections": [],
    "status": "inbox",
-   "updated_at": "2020-03-31T19:47:57.000+08:00"
+   "updated_at": "2020-03-31T19:47:57.000+08:00",
+   "preview_attempted_at": "2026-12-10T03:51:25.943940+00:00"
   },
   {
    "id": "dea64943c6ff7bcb",
@@ -1314,7 +1844,12 @@
     "お気に入り"
    ],
    "status": "inbox",
-   "updated_at": "2020-03-21T11:47:08.000+08:00"
+   "updated_at": "2020-03-21T11:47:08.000+08:00",
+   "preview": {
+    "text": "幫助居家隔離遠端學習。",
+    "author": "",
+    "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhk.hypebeast.com%2Ffiles%2F2020%2F03%2Fadobe-photoshop-gratuit-indesign-free-for-student-00.jpg?cbr=1&q=90&w=1200&h=630&fit=crop"
+   }
   },
   {
    "id": "5d631b655154a3ac",
@@ -1324,7 +1859,12 @@
    "saved_at": "2020-03-21T11:47:08.000+08:00",
    "collections": [],
    "status": "inbox",
-   "updated_at": "2020-03-21T11:47:08.000+08:00"
+   "updated_at": "2020-03-21T11:47:08.000+08:00",
+   "preview": {
+    "text": "WOW~ 這是多麼天大的消息啊！",
+    "author": "設計大舌頭",
+    "image": "/100064338685897/posts/pfbid0uCRcCpsnx562XrP9XdybCGbsaQSKS486qdSfPdUhv74W1ufVFHHmdN8PQ2uGrB3Ml/"
+   }
   },
   {
    "id": "9982dccd01fd840a",
@@ -1334,7 +1874,8 @@
    "saved_at": "2020-03-16T10:13:36.000+08:00",
    "collections": [],
    "status": "inbox",
-   "updated_at": "2020-03-16T10:13:36.000+08:00"
+   "updated_at": "2020-03-16T10:13:36.000+08:00",
+   "preview_attempted_at": "2026-12-10T03:51:25.943940+00:00"
   },
   {
    "id": "58b5046075ecc93e",
@@ -1344,7 +1885,12 @@
    "saved_at": "2020-03-16T10:13:36.000+08:00",
    "collections": [],
    "status": "inbox",
-   "updated_at": "2020-03-16T10:13:36.000+08:00"
+   "updated_at": "2020-03-16T10:13:36.000+08:00",
+   "preview": {
+    "text": "想要做出屬於自己獨一無二的字體嗎?\n\n這一款字體設計軟體你一定會喜歡!!",
+    "author": "天天瘋後製",
+    "image": "/100044311755230/posts/pfbid02Po7EEwnq2hFfEGSNUMk2PvMQJfDC6YRhxuVjzhHXWzC5HokjLbp6DHzX4KznkPokl/"
+   }
   },
   {
    "id": "4b382422163432f9",
@@ -1356,7 +1902,8 @@
     "お気に入り"
    ],
    "status": "inbox",
-   "updated_at": "2020-03-15T22:04:50.000+08:00"
+   "updated_at": "2020-03-15T22:04:50.000+08:00",
+   "preview_attempted_at": "2026-12-10T03:51:25.943940+00:00"
   },
   {
    "id": "04d184c419221552",
@@ -1366,7 +1913,12 @@
    "saved_at": "2020-03-15T22:04:50.000+08:00",
    "collections": [],
    "status": "inbox",
-   "updated_at": "2020-03-15T22:04:50.000+08:00"
+   "updated_at": "2020-03-15T22:04:50.000+08:00",
+   "preview": {
+    "text": "超可愛的字體開放囉，可商用！\n\n--\n加入我們Telegram，每天教你更多技巧：http://bit.ly/2U0MP5N",
+    "author": "蘋果仁",
+    "image": "/100057767723390/posts/pfbid02umJ8xc9nxdBGrZnUjknQRyUXMVGdM9HenZVCDQefUt22NAK4hW56fcyztHwSF7eVl/"
+   }
   },
   {
    "id": "8fd2414129c913e2",
@@ -1378,7 +1930,12 @@
     "お気に入り"
    ],
    "status": "inbox",
-   "updated_at": "2020-03-11T16:53:21.000+08:00"
+   "updated_at": "2020-03-11T16:53:21.000+08:00",
+   "preview": {
+    "text": "樂高工具車組裝說明分享\n\n#工具車\n#Studio 2.0 軟體製圖\n#歡迎分享，勿作商業用途😆",
+    "author": "大頭趴 BrickHeadz Party & more Toys",
+    "image": "https://www.facebook.com/photo.php?fbid=1090119214688183&set=a.400122998813688&type=3"
+   }
   },
   {
    "id": "33e7b1d146918021",
@@ -1390,7 +1947,8 @@
     "お気に入り"
    ],
    "status": "inbox",
-   "updated_at": "2020-02-15T16:33:09.000+08:00"
+   "updated_at": "2020-02-15T16:33:09.000+08:00",
+   "preview_attempted_at": "2026-12-10T03:51:25.943940+00:00"
   },
   {
    "id": "ba6379836ad29cc6",
@@ -1400,7 +1958,12 @@
    "saved_at": "2020-02-15T16:33:09.000+08:00",
    "collections": [],
    "status": "inbox",
-   "updated_at": "2020-02-15T16:33:09.000+08:00"
+   "updated_at": "2020-02-15T16:33:09.000+08:00",
+   "preview": {
+    "text": "不管你是 PM 還是設計師，都可以看一看別人怎麼「做產品」。",
+    "author": "嫁給 RD 的 UI Designer",
+    "image": "/100044339204000/posts/pfbid08SAznoZapUKSaTDjD7SvqSARkUDGWfyRF1TmaDeVgcMq8ynj3cJL9F7tCUpEaEYbl/"
+   }
   },
   {
    "id": "ad6248a72a3a533c",
@@ -1410,7 +1973,12 @@
    "saved_at": "2020-01-28T19:17:18.000+08:00",
    "collections": [],
    "status": "inbox",
-   "updated_at": "2020-01-28T19:17:18.000+08:00"
+   "updated_at": "2020-01-28T19:17:18.000+08:00",
+   "preview": {
+    "text": "超好用的35款免費三折頁模板\n\n做美工時不再孤單寂寞覺得冷",
+    "author": "天天瘋後製",
+    "image": "/100044311755230/posts/pfbid0YVLE7tJSk2RwzpvMkXkWnYMNgKTkreFisWcympnP8aesW4YUWjiGo23PLfw9wADvl/"
+   }
   },
   {
    "id": "fb1514ef9b90e8df",
@@ -1422,7 +1990,8 @@
     "お気に入り"
    ],
    "status": "inbox",
-   "updated_at": "2020-01-28T19:17:18.000+08:00"
+   "updated_at": "2020-01-28T19:17:18.000+08:00",
+   "preview_attempted_at": "2026-12-10T03:51:25.943940+00:00"
   },
   {
    "id": "c4f63cde1b22b1f2",
@@ -1432,7 +2001,12 @@
    "saved_at": "2019-09-24T10:26:27.000+08:00",
    "collections": [],
    "status": "inbox",
-   "updated_at": "2019-09-24T10:26:27.000+08:00"
+   "updated_at": "2019-09-24T10:26:27.000+08:00",
+   "preview": {
+    "text": "不同於「一人公司」的質疑成長，也不打算像是「閃電擴張」的聰明冒險，台灣新創生態圈的第三種樣態，看起來更像是在追求一條生存的路。",
+    "author": "Inside 硬塞的網路趨勢觀察",
+    "image": "/100069457538356/posts/pfbid0bkvNfiXCPccBuTriVTFwqGAm7RWT5CMCiwJDQcF6atghCw5uzYbmf2PUsS4nxspDl/"
+   }
   },
   {
    "id": "be9a5f6ddfc0d49f",
@@ -1442,7 +2016,12 @@
    "saved_at": "2019-09-24T10:26:27.000+08:00",
    "collections": [],
    "status": "inbox",
-   "updated_at": "2019-09-24T10:26:27.000+08:00"
+   "updated_at": "2019-09-24T10:26:27.000+08:00",
+   "preview": {
+    "text": "網路應用或實體服務的新創如果真的能取得獨特且壟斷的市場地位，就應該將獲得國際創投的資金列為主要目標。",
+    "author": "",
+    "image": "https://bucket-image.inkmaginecms.com/version/social/cabinet/files/consoles/1/teams/1/2022/10/vKtkk1qyHqfRs34jcYoG0ep44nPUhHfvoqNEAJxS.jpg"
+   }
   },
   {
    "id": "9552b685e041d1e4",
@@ -1452,7 +2031,8 @@
    "saved_at": "2019-09-17T19:04:07.000+08:00",
    "collections": [],
    "status": "inbox",
-   "updated_at": "2019-09-17T19:04:07.000+08:00"
+   "updated_at": "2019-09-17T19:04:07.000+08:00",
+   "preview_attempted_at": "2026-12-10T03:51:25.943940+00:00"
   },
   {
    "id": "ba4a0bc626c1bd9b",
@@ -1462,7 +2042,12 @@
    "saved_at": "2019-09-17T19:04:07.000+08:00",
    "collections": [],
    "status": "inbox",
-   "updated_at": "2019-09-17T19:04:07.000+08:00"
+   "updated_at": "2019-09-17T19:04:07.000+08:00",
+   "preview": {
+    "text": "誰說只有PS才能去背，illustrator也可以去背\n\n快速illustrator 去背教學，AI透明背景去背轉換",
+    "author": "天天瘋後製",
+    "image": "/100044311755230/posts/pfbid0Ww1syWmvpZNjDjEENw6YBeWA5JnMWAN7ukiiHavuYH1FBZgGA8jfVQcvXPFuWvoDl/"
+   }
   },
   {
    "id": "6f3ddf0b301435ba",
@@ -1472,7 +2057,12 @@
    "saved_at": "2019-09-11T13:00:55.000+08:00",
    "collections": [],
    "status": "inbox",
-   "updated_at": "2019-09-11T13:00:55.000+08:00"
+   "updated_at": "2019-09-11T13:00:55.000+08:00",
+   "preview": {
+    "text": "面試時，怎樣挑出真正有經驗的PM？\n————————————————————\n好PM真難找，有時候打著燈籠也找不到！\n\n通常我都會問五個問題，從他的回答中，去看他怎麼看問題、會在意哪些事情。通常都能篩選掉多數不適任的人選。\n\n是哪五個呢？",
+    "author": "Project Up 專案管理的生活思維",
+    "image": "/100064346513047/posts/pfbid037SQ7nP9agreqMQFJm42sA1ETj3Z3H9j2TZTaZKW1jTkB1gFSfATLoLyRfwGJDHGzl/"
+   }
   },
   {
    "id": "e6cb934fcf4a30bd",
@@ -1482,7 +2072,8 @@
    "saved_at": "2019-09-11T13:00:55.000+08:00",
    "collections": [],
    "status": "inbox",
-   "updated_at": "2019-09-11T13:00:55.000+08:00"
+   "updated_at": "2019-09-11T13:00:55.000+08:00",
+   "preview_attempted_at": "2026-12-10T03:51:25.943940+00:00"
   },
   {
    "id": "e851d1fbf33e7756",
@@ -1492,7 +2083,12 @@
    "saved_at": "2019-08-20T13:15:38.000+08:00",
    "collections": [],
    "status": "inbox",
-   "updated_at": "2019-08-20T13:15:38.000+08:00"
+   "updated_at": "2019-08-20T13:15:38.000+08:00",
+   "preview": {
+    "text": "這網頁字型讓人看了心曠神怡\n\n22款免費網頁英文字型下載\n\n全文連結: https://www.crazy-tutorial.com/76198.html",
+    "author": "天天瘋後製",
+    "image": "/100044311755230/posts/pfbid076JirJSGtstGFBPpWWX9J2x8aWzJF3QxdqFi8aeoFNbRLJHXdKRVC2ESViWfkjyFl/"
+   }
   },
   {
    "id": "62e868697eb4fef6",
@@ -1502,7 +2098,8 @@
    "saved_at": "2019-08-20T13:15:38.000+08:00",
    "collections": [],
    "status": "inbox",
-   "updated_at": "2019-08-20T13:15:38.000+08:00"
+   "updated_at": "2019-08-20T13:15:38.000+08:00",
+   "preview_attempted_at": "2026-12-10T03:51:25.943940+00:00"
   },
   {
    "id": "95b490ba488bc27b",
@@ -1512,7 +2109,12 @@
    "saved_at": "2019-08-19T19:19:07.000+08:00",
    "collections": [],
    "status": "inbox",
-   "updated_at": "2019-08-19T19:19:07.000+08:00"
+   "updated_at": "2019-08-19T19:19:07.000+08:00",
+   "preview": {
+    "text": "26款瘋後製精選手寫字體下載\n\n可以商業用途且支持繁體中文",
+    "author": "天天瘋後製",
+    "image": "/100044311755230/posts/pfbid02CT7nH79oSb4ZCiUZx5Qar9XUFjQFmpj1fGxo54s4f3m6x83RWz3Umv5YadTYnnZSl/"
+   }
   },
   {
    "id": "ad4a928ca7ede6bc",
@@ -1522,7 +2124,8 @@
    "saved_at": "2019-08-19T19:19:07.000+08:00",
    "collections": [],
    "status": "inbox",
-   "updated_at": "2019-08-19T19:19:07.000+08:00"
+   "updated_at": "2019-08-19T19:19:07.000+08:00",
+   "preview_attempted_at": "2026-12-10T03:51:25.943940+00:00"
   },
   {
    "id": "ebe5d93f6daf3346",
@@ -1532,7 +2135,8 @@
    "saved_at": "2019-08-04T23:08:16.000+08:00",
    "collections": [],
    "status": "inbox",
-   "updated_at": "2019-08-04T23:08:16.000+08:00"
+   "updated_at": "2019-08-04T23:08:16.000+08:00",
+   "preview_attempted_at": "2026-12-10T03:51:25.943940+00:00"
   },
   {
    "id": "defa48ac8c832ac2",
@@ -1542,7 +2146,12 @@
    "saved_at": "2019-08-04T23:08:16.000+08:00",
    "collections": [],
    "status": "inbox",
-   "updated_at": "2019-08-04T23:08:16.000+08:00"
+   "updated_at": "2019-08-04T23:08:16.000+08:00",
+   "preview": {
+    "text": "想要讓你的照片上擁有活潑感覺\n\n這一款日本的熊本字體你可以玩玩看\n\n#支援繁體中文",
+    "author": "天天瘋後製",
+    "image": "/100044311755230/posts/pfbid02mh7WK1F4sp3NbphXK5Pr5dfG97RePGAQYFrxDj4N8QQBLvz9orntffbcBNCTc4rXl/"
+   }
   },
   {
    "id": "f20a47c57b301fe9",
@@ -1552,7 +2161,12 @@
    "saved_at": "2019-08-02T11:39:40.000+08:00",
    "collections": [],
    "status": "inbox",
-   "updated_at": "2019-08-02T11:39:40.000+08:00"
+   "updated_at": "2019-08-02T11:39:40.000+08:00",
+   "preview": {
+    "text": "這可能是文案人目前最佳的職場環境之一了，小夥伴們！快丟履歷吧！",
+    "author": "潮文案",
+    "image": ""
+   }
   },
   {
    "id": "b894e5f4835ec233",
@@ -1562,7 +2176,12 @@
    "saved_at": "2019-07-30T17:45:20.000+08:00",
    "collections": [],
    "status": "inbox",
-   "updated_at": "2019-07-30T17:45:20.000+08:00"
+   "updated_at": "2019-07-30T17:45:20.000+08:00",
+   "preview": {
+    "text": "34款大公司簡報必備的『流程圖符號』\n\n輕鬆讓你完美呈現出簡報的獨特美感",
+    "author": "天天瘋後製",
+    "image": "/100044311755230/posts/pfbid0degEPQ2hQK6pW5Ats5anxKCCKCzdem9azMJCnsthBrFUzRtJa2aLLynAvwvevNBtl/"
+   }
   },
   {
    "id": "f4e5335ce6dbaca7",
@@ -1572,7 +2191,8 @@
    "saved_at": "2019-07-30T17:45:20.000+08:00",
    "collections": [],
    "status": "inbox",
-   "updated_at": "2019-07-30T17:45:20.000+08:00"
+   "updated_at": "2019-07-30T17:45:20.000+08:00",
+   "preview_attempted_at": "2026-12-10T03:51:25.943940+00:00"
   },
   {
    "id": "f7a005be1583f60d",
@@ -1582,7 +2202,12 @@
    "saved_at": "2019-07-29T11:25:25.000+08:00",
    "collections": [],
    "status": "inbox",
-   "updated_at": "2019-07-29T11:25:25.000+08:00"
+   "updated_at": "2019-07-29T11:25:25.000+08:00",
+   "preview": {
+    "text": "想破腦袋都還不知道怎麼設計封面嗎?\n\n用看看這幾套專業封面模版後你會發現你很不一樣",
+    "author": "天天瘋後製",
+    "image": "/100044311755230/posts/pfbid0s2goVY8otbcg4HQnGy5P1RtqCad7mh5qb3Vuo8nvb6bJt4VdLDoUdPvEuZqUqPfl/"
+   }
   },
   {
    "id": "856a4386f55ed319",
@@ -1592,7 +2217,8 @@
    "saved_at": "2019-07-29T11:25:25.000+08:00",
    "collections": [],
    "status": "inbox",
-   "updated_at": "2019-07-29T11:25:25.000+08:00"
+   "updated_at": "2019-07-29T11:25:25.000+08:00",
+   "preview_attempted_at": "2026-12-10T03:51:25.943940+00:00"
   },
   {
    "id": "8c2f3a7a38c20229",
@@ -1602,7 +2228,12 @@
    "saved_at": "2019-07-27T03:07:50.000+08:00",
    "collections": [],
    "status": "inbox",
-   "updated_at": "2019-07-27T03:07:50.000+08:00"
+   "updated_at": "2019-07-27T03:07:50.000+08:00",
+   "preview": {
+    "text": "入侵紅火蟻 （以下簡稱紅火蟻） 個性兇殘，防治困難，許多遭到入侵的國家皆很頭痛，包括台灣。中研院生物多樣性中心的王忠信副研究員，多年來持續研究紅火蟻，發現紅火蟻的社群行為，是由六百多個基因鎖在一起的「超級基因」所調控。近年來，他積極尋找超級基因上面、決定蟻后氣味以及工蟻辨識氣味的關鍵基因，希望能開發出更有效的防治餌藥，誘騙工蟻暗殺自己的蟻后。",
+    "author": "",
+    "image": "https://pansci.asia/wp-content/uploads/2019/07/52a58f74ef64aa897d16c885c989a94f-1020x490.png"
+   }
   },
   {
    "id": "0d5593abf0c1c9a3",
@@ -1612,7 +2243,12 @@
    "saved_at": "2019-07-27T03:07:50.000+08:00",
    "collections": [],
    "status": "inbox",
-   "updated_at": "2019-07-27T03:07:50.000+08:00"
+   "updated_at": "2019-07-27T03:07:50.000+08:00",
+   "preview": {
+    "text": "#研之有物　多年前有一群螞蟻界的「火爆浪子」入侵台灣，當時在社會上引發的關注不下於近期的秋行軍蟲，牠們就是在許多國家都惡名昭彰的 #紅火蟻。\n　\n紅火蟻有毒、攻擊性極強，再加上幾乎什麼都吃，被牠們入侵的區域往往會引發生態大浩劫。多年來中研院持續研究對抗紅火蟻的方法，現在研究團隊最新的目標是：讓工蟻暗殺自己的蟻后！\n　\n#有考慮用薔薇炸彈嗎（喂）\n　\n延伸閱讀：\n如何用CRISPR 技術，揭開螞蟻複雜社會行為之謎？——《科學月刊》\nhttps://pansci.asia/archives/119035",
+    "author": "PanSci 科學新聞網",
+    "image": "/100069853305849/posts/pfbid02G1k37KUJ5Qwypn9w3FvSF2EadRhsrTmYSiCZF5dLNXSUjxjbQNjDYm9HuwFECKTWl/"
+   }
   },
   {
    "id": "2fecf0db2d193530",
@@ -1622,7 +2258,12 @@
    "saved_at": "2019-07-02T02:41:04.000+08:00",
    "collections": [],
    "status": "inbox",
-   "updated_at": "2019-07-02T02:41:04.000+08:00"
+   "updated_at": "2019-07-02T02:41:04.000+08:00",
+   "preview": {
+    "text": "日本配音師都推薦使用的特殊音效網站  \n  \n  \n  \n身為新手不能不知道的好素材",
+    "author": "天天瘋後製",
+    "image": "/100044311755230/posts/pfbid02FGc1U2iDXkNRZtzKWQotWbrjpDFAyvHboP95yogjjpC46VEL2t7XJe4eHqJT3NCUl/"
+   }
   },
   {
    "id": "60e8c2b8f5ff64ba",
@@ -1632,7 +2273,8 @@
    "saved_at": "2019-07-02T02:41:04.000+08:00",
    "collections": [],
    "status": "inbox",
-   "updated_at": "2019-07-02T02:41:04.000+08:00"
+   "updated_at": "2019-07-02T02:41:04.000+08:00",
+   "preview_attempted_at": "2026-12-10T03:51:25.943940+00:00"
   },
   {
    "id": "447b175ab3b3e581",
@@ -1642,7 +2284,12 @@
    "saved_at": "2019-06-06T11:03:30.000+08:00",
    "collections": [],
    "status": "inbox",
-   "updated_at": "2019-06-06T11:03:30.000+08:00"
+   "updated_at": "2019-06-06T11:03:30.000+08:00",
+   "preview": {
+    "text": "#原文索取 #免費PPT模板\n\n募資簡報、產品發表、財務分析、求職適合的免費PPT模板一次給你，趕快到 @[100070435257022:2048:TC Incubator 提攜 孵化]",
+    "author": "TC Demo Show",
+    "image": "/100063894162424/posts/pfbid0jfAcv7PXq43zTn4v8c13n34xSGu3wcnaUD7HBLePS83XpYBXSy2fiuP3ZAEE9vrJl/"
+   }
   },
   {
    "id": "943bc099f78efc87",
@@ -1654,7 +2301,8 @@
     "お気に入り"
    ],
    "status": "inbox",
-   "updated_at": "2019-05-21T17:42:10.000+08:00"
+   "updated_at": "2019-05-21T17:42:10.000+08:00",
+   "preview_attempted_at": "2026-12-10T03:51:25.943940+00:00"
   },
   {
    "id": "9b8fc582348d378c",
@@ -1664,7 +2312,12 @@
    "saved_at": "2019-04-23T10:14:00.000+08:00",
    "collections": [],
    "status": "inbox",
-   "updated_at": "2019-04-23T10:14:00.000+08:00"
+   "updated_at": "2019-04-23T10:14:00.000+08:00",
+   "preview": {
+    "text": "雨傘產業在台灣曾是非常火紅的行業，三十年前的那個時代我們台灣可是有「雨傘王國」的稱號。\n\n不過隨著生活品質提升加上產業外移，曾經很多家庭的客廳都是雨傘的家庭代工廠，到現在雨傘工廠在台灣已不復見！\n\n雨傘業現在則是非常傳統的行業了，從業的人員年紀也都比較大一點，以至於11年前，29歲就出道賣傘的傘王我就自稱為「傘界金城武」依我的年紀跟我的顏值，這真的不是隨便說說空穴來風的！（這句成語這樣用對嗎？😂😂😂）\n\n很開心在我們的努力下\n有非常多年輕的夥伴們加入了我們團隊，一起努力的要讓雨傘這個行業變得更好更有價值！\n\n為了提供更好的傘，我們不斷地尋找或研發兼顧功能性且防風耐用的好傘。當雨傘在風雨中真的不幸折損時，我們也提供了讓人不敢置信的「終身免費維修」服務❤️\n\n這一切都是希望我們的價值可以讓所有人在使用雨傘時能有更好的體驗。\n\n在公司中我最佩服的就是雨傘維修師們，他們不但每天要維修大量受傷的傘，而且還要能耐住性子做著一再重複性的工作，工作時受傷見血更是家常便飯，年輕人肯做這樣的工作真的是值得肯定！\n\n他們不但拯救了無數人心愛的傘，客人看到修好的傘常常都露出看不出原本是哪裡壞了的驚喜笑容。\n\n重生的雨傘更是讓我們的地球減輕許多負擔，我常常笑著說「我們每年修的傘排列起來大概是幾10棟台北101的高度，但我們都不敢說」😂😂😂\n\n不過真正敢說的是我們雨傘王真的是環保愛地球的綠色企業啦！\n\n好啦！說那麼多就是要介紹我們公司幕後默默的帥氣英雄們！\n\n沒有你們！我們一點都不帥！😂😂😂",
+    "author": "雨傘王",
+    "image": "https://www.facebook.com/photo.php?fbid=10156909593175330&set=a.640255248132295&type=3"
+   }
   },
   {
    "id": "fd976a65af9c23ed",
@@ -1674,7 +2327,8 @@
    "saved_at": "2019-04-14T13:48:19.000+08:00",
    "collections": [],
    "status": "inbox",
-   "updated_at": "2019-04-14T13:48:19.000+08:00"
+   "updated_at": "2019-04-14T13:48:19.000+08:00",
+   "preview_attempted_at": "2026-12-10T03:51:25.943940+00:00"
   },
   {
    "id": "1ecaa34f37316f4d",
@@ -1684,7 +2338,12 @@
    "saved_at": "2019-03-03T17:48:19.000+08:00",
    "collections": [],
    "status": "inbox",
-   "updated_at": "2019-03-03T17:48:19.000+08:00"
+   "updated_at": "2019-03-03T17:48:19.000+08:00",
+   "preview": {
+    "text": "很多繁體中文的用戶對於電子書的內容是否「直排」有很大的執念，在大大小小的討論區都經常可以看到有人在詢問如何轉直排。「偽直排」字型的原理是把所有字型逆時針轉 90 度，用戶再把 E-Reader 順時針轉 90 度，因此就變成跟直排一樣了。將檔案複製到 E-Reader 的「/Fonts」資料夾，閱讀電子書時的字型選「H-MingLan-v2」或「H-明蘭-v2」即可。…",
+    "author": "",
+    "image": "http://here.vixual.net/blog/images/2019/03/Kobo/Calibre_Remove_Font_s.png"
+   }
   },
   {
    "id": "c8cdb7c681c7259a",
@@ -1694,7 +2353,12 @@
    "saved_at": "2018-11-30T12:25:54.000+08:00",
    "collections": [],
    "status": "inbox",
-   "updated_at": "2018-11-30T12:25:54.000+08:00"
+   "updated_at": "2018-11-30T12:25:54.000+08:00",
+   "preview": {
+    "text": "Mac 想用雙系統的話，除了 Bootcamp 和虛擬機（如 Parallels Desktop）以外，也可以試試看這個神奇的產品。\n\n把隨身碟或轉接座插上 Mac，就可以切換成 Windows 系統，等於把 Windows 筆電帶在身上；而且效能跟價格都很不錯，參考看看，蠻厲害的產品！",
+    "author": "蘋果仁",
+    "image": "/100057767723390/posts/pfbid0nCVSKWXWChn7edn1YAGfxuFjfbCKaoaSx6Lwn4YppyJnXJMw7M2DufwfbFUJBERUl/"
+   }
   },
   {
    "id": "8964e30568891874",
@@ -1704,7 +2368,8 @@
    "saved_at": "2018-11-30T12:25:54.000+08:00",
    "collections": [],
    "status": "inbox",
-   "updated_at": "2018-11-30T12:25:54.000+08:00"
+   "updated_at": "2018-11-30T12:25:54.000+08:00",
+   "preview_attempted_at": "2026-12-10T03:51:25.943940+00:00"
   },
   {
    "id": "f281fbe7507cf771",
@@ -1714,7 +2379,12 @@
    "saved_at": "2018-11-23T21:40:33.000+08:00",
    "collections": [],
    "status": "inbox",
-   "updated_at": "2018-11-23T21:40:33.000+08:00"
+   "updated_at": "2018-11-23T21:40:33.000+08:00",
+   "preview": {
+    "text": "瑜伽老師說：脹氣的人做起來可能會打嗝，有些人也可能會放屁......\n#健康小編走錯頻\n\n🍆愛吃愛健康🥕http://bit.ly/2CpUdzT",
+    "author": "食尚玩家",
+    "image": "/supertastesupertaste/videos/355820545189032/"
+   }
   },
   {
    "id": "f6f1cff99d2636c9",
@@ -1724,7 +2394,8 @@
    "saved_at": "2018-11-09T12:36:59.000+08:00",
    "collections": [],
    "status": "inbox",
-   "updated_at": "2018-11-09T12:36:59.000+08:00"
+   "updated_at": "2018-11-09T12:36:59.000+08:00",
+   "preview_attempted_at": "2026-12-10T03:51:25.943940+00:00"
   },
   {
    "id": "8c87a07eb599c14b",
@@ -1734,7 +2405,12 @@
    "saved_at": "2018-11-09T12:36:59.000+08:00",
    "collections": [],
    "status": "inbox",
-   "updated_at": "2018-11-09T12:36:59.000+08:00"
+   "updated_at": "2018-11-09T12:36:59.000+08:00",
+   "preview": {
+    "text": "仔細研究韓國瑜的網路現象跟操作痕跡，越看越毛。",
+    "author": "Inside 硬塞的網路趨勢觀察",
+    "image": "/100069457538356/posts/pfbid0d6Zyqp8xTsUnEkrfcPhEeniMGCWWAJ8v3wrqt6VHR4Gz8FqTweo79Zy5xnHyqEy6l/"
+   }
   },
   {
    "id": "4bc649c8878de5b1",
@@ -1744,7 +2420,8 @@
    "saved_at": "2018-06-02T02:34:23.000+08:00",
    "collections": [],
    "status": "inbox",
-   "updated_at": "2018-06-02T02:34:23.000+08:00"
+   "updated_at": "2018-06-02T02:34:23.000+08:00",
+   "preview_attempted_at": "2026-12-10T03:51:25.943940+00:00"
   },
   {
    "id": "f4dfcc8e96770c21",
@@ -1754,7 +2431,12 @@
    "saved_at": "2018-04-27T20:41:05.000+08:00",
    "collections": [],
    "status": "inbox",
-   "updated_at": "2018-04-27T20:41:05.000+08:00"
+   "updated_at": "2018-04-27T20:41:05.000+08:00",
+   "preview": {
+    "text": "做專案，最常用到「甘特圖」。該怎麼畫出這張圖？#Excel內建圖表 就能做到！\n\n簡單4步驟，馬上讓專案排程一目了然～>>",
+    "author": "經理人月刊MANAGERtoday",
+    "image": "/100064562629407/posts/pfbid02LVE4eriotCp88Yf4eKqqRBQaxUqJgpJx41Q2p7NEj9j2B9YY4HQBWi9brEyWDy2fl/"
+   }
   },
   {
    "id": "0a8bc758a2d85193",
@@ -1764,7 +2446,12 @@
    "saved_at": "2018-04-27T20:41:05.000+08:00",
    "collections": [],
    "status": "inbox",
-   "updated_at": "2018-04-27T20:41:05.000+08:00"
+   "updated_at": "2018-04-27T20:41:05.000+08:00",
+   "preview": {
+    "text": "甘特圖是什麼？使用 Excel 能製作甘特圖？想讓團隊成員一眼看出工作項目、專案進度，用 Excel 就能完成！4 步驟製作甘特圖，完成專案進度表：",
+    "author": "",
+    "image": "https://image-cdn.learnin.tw/bnextmedia/image/album/2018-04/img-1524638176-63989.jpg?w=2000&output=webp"
+   }
   },
   {
    "id": "9ca78e8159fb14c2",
@@ -1774,7 +2461,12 @@
    "saved_at": "2018-04-25T05:13:01.000+08:00",
    "collections": [],
    "status": "inbox",
-   "updated_at": "2018-04-25T05:13:01.000+08:00"
+   "updated_at": "2018-04-25T05:13:01.000+08:00",
+   "preview": {
+    "text": "「導遊說的為什麼跟我曾讀過的歷史大相逕庭？歌功頌德的習性附著在金氏政權已久，敬愛的元帥勤政愛民形象，對照農村路邊那些瘦弱黝黑等著搭便車的臉。這樣的北韓，幾分虛實，幾分真假。」",
+    "author": "",
+    "image": "https://storage.ghost.io/c/bd/52/bd52a4c1-eed6-4103-b487-e9a77365f6b3/content/images/size/w1280/theinitium-com/wp-content/uploads/2018/04/d45cda5c952e42dcab76f8e022477a6b.jpg"
+   }
   },
   {
    "id": "a3389d50de700add",
@@ -1784,7 +2476,8 @@
    "saved_at": "2018-04-22T19:00:28.000+08:00",
    "collections": [],
    "status": "inbox",
-   "updated_at": "2018-04-22T19:00:28.000+08:00"
+   "updated_at": "2018-04-22T19:00:28.000+08:00",
+   "preview_attempted_at": "2026-12-10T03:51:25.943940+00:00"
   },
   {
    "id": "8bb3d116a6a38ee5",
@@ -1794,7 +2487,12 @@
    "saved_at": "2018-04-02T21:54:06.000+08:00",
    "collections": [],
    "status": "inbox",
-   "updated_at": "2018-04-02T21:54:06.000+08:00"
+   "updated_at": "2018-04-02T21:54:06.000+08:00",
+   "preview": {
+    "text": "這顏色看了人會被美暈，日本色彩總是迷人\n\n250套日系色彩含色票代碼 \n\n#免費使用  #日本色彩學 \n\n#留言感謝是一種美德\n#喜歡請自行分享收藏\n#新手留言簽到\n\n瘋後製寵物社團限量招生中: https://goo.gl/bRhyU5\n\n瘋後製line教學群組傳送門: https://goo.gl/Cv6y5d\n\n瘋後製YOUTUBE教學傳送門: https://goo.gl/HpJra8\n\n瘋後製 instagram: https://goo.gl/939fQf",
+    "author": "天天瘋後製",
+    "image": "/100044311755230/posts/pfbid02TmyhVPJPbrVBvCgmYHRmv7HtRFYWbcA2Ja7TWJJw9x2yi5F29re4LZzjD7C3U1xwl/"
+   }
   },
   {
    "id": "2303517a851fbef3",
@@ -1804,7 +2502,12 @@
    "saved_at": "2018-03-12T10:06:34.000+08:00",
    "collections": [],
    "status": "inbox",
-   "updated_at": "2018-03-12T10:06:34.000+08:00"
+   "updated_at": "2018-03-12T10:06:34.000+08:00",
+   "preview": {
+    "text": "這個素材好到我不推不行!!  什麼動作都有\n\n#可商業用途  #免費下載 #小編淚推\n\n#留言感謝是一種美德\n#喜歡請自行分享收藏\n#新手留言簽到\n\n瘋後製寵物社團限量招生中: https://goo.gl/bRhyU5\n\n瘋後製line教學群組傳送門: https://goo.gl/Cv6y5d\n\n瘋後製YOUTUBE教學傳送門: https://goo.gl/HpJra8\n\n瘋後製 instagram: https://goo.gl/939fQf",
+    "author": "天天瘋後製",
+    "image": "/100044311755230/posts/pfbid0241JvxuXVsAJZNfBEQX1e2MZrecv8KAgi7T6LFtR3WgQr4p6WfpY4a8UvpT7AffCwl/"
+   }
   },
   {
    "id": "fee87711defe4aee",
@@ -1814,7 +2517,12 @@
    "saved_at": "2018-01-01T10:02:56.000+08:00",
    "collections": [],
    "status": "inbox",
-   "updated_at": "2018-01-01T10:02:56.000+08:00"
+   "updated_at": "2018-01-01T10:02:56.000+08:00",
+   "preview": {
+    "text": "這網站超猛的!!  設計人的天堂\n\n247款 SVG 下載到飽  \n\n#留言感謝是一種美德\n\n瘋後製line教學群組傳送門: https://goo.gl/Cv6y5d",
+    "author": "天天瘋後製",
+    "image": "/100044311755230/posts/pfbid02yjWdM4mooW4j7czKWDDgvCvTxVhmyYy4xJnhcUCpV3TtgxN4X3kZh8XChNkdqWRkl/"
+   }
   },
   {
    "id": "3bdabf0c1514fdca",
@@ -1824,7 +2532,8 @@
    "saved_at": "2018-01-01T10:02:56.000+08:00",
    "collections": [],
    "status": "inbox",
-   "updated_at": "2018-01-01T10:02:56.000+08:00"
+   "updated_at": "2018-01-01T10:02:56.000+08:00",
+   "preview_attempted_at": "2026-12-10T03:51:25.943940+00:00"
   },
   {
    "id": "d42bab45df9f2ac4",
@@ -1834,7 +2543,12 @@
    "saved_at": "2017-12-12T21:47:20.000+08:00",
    "collections": [],
    "status": "inbox",
-   "updated_at": "2017-12-12T21:47:20.000+08:00"
+   "updated_at": "2017-12-12T21:47:20.000+08:00",
+   "preview": {
+    "text": "怎麼選擇適合你的 ＃prototype 工具呢 ?\n\n還要一個一個註冊來試嗎？\n\n其實可以到這個網站看看：\nhttp://www.prototypr.io/prototyping-tools/\n\n已經幫你用各種條件分類好了，透過篩選，應該很快就能選到適合的工具了！",
+    "author": "設計大舌頭",
+    "image": "https://www.facebook.com/photo.php?fbid=1463091037140656&set=a.553570046797613&type=3"
+   }
   },
   {
    "id": "ad2857258536242b",
@@ -1844,7 +2558,12 @@
    "saved_at": "2017-11-26T00:59:39.000+08:00",
    "collections": [],
    "status": "inbox",
-   "updated_at": "2017-11-26T00:59:39.000+08:00"
+   "updated_at": "2017-11-26T00:59:39.000+08:00",
+   "preview": {
+    "text": "你還在線上學習 #網頁爬蟲 嗎？🕷\n\n網頁爬蟲入門容易～因此網路上常有網頁爬蟲的教學影片\n但在自學或執行的過程中 ✍ \n往往會遇到困難卻不知道如何解決 😫😫😫\n\n#所以編編還是喜歡有講師有助教可以問的實體課程\n　\n這次 台灣資料科學年會 推出了初階的實作課程\n循序漸進地給你 #最最最 完整的網路爬蟲教學 🕸\n　\n#終於有入門實作課程 #見到助教就開問 #想報名的快+1\n　\n➡ 網頁爬蟲是資料收集的重要方法 ⬅\n也是想要進行 #資料分析 的 #第一步\n若你已懂 python 想找點什麼來練習的話\n網頁爬蟲是你 #唯一 的選擇 (喂~誇張了~)\n　\n現在就報名學習使用 #Python 撰寫網路爬蟲吧！\n打造屬於你自己的網頁爬蟲 #Crawler\n撰寫自己的成就感 (✪‿✪)ノ\n　\nʕ⊙ᴥ⊙ʔ 報名傳送門 >> https://goo.gl/AT52rW",
+    "author": "台灣資料科學年會",
+    "image": "/100069949067921/posts/pfbid026pFY7HbEzRnc8DuZq4kP8HZwf2BmcjsLkzBqh8LL51hxJFXkGqq6PGmun8pnQHssl/"
+   }
   },
   {
    "id": "20985cf50aa2dbe3",
@@ -1854,7 +2573,12 @@
    "saved_at": "2017-11-26T00:59:39.000+08:00",
    "collections": [],
    "status": "inbox",
-   "updated_at": "2017-11-26T00:59:39.000+08:00"
+   "updated_at": "2017-11-26T00:59:39.000+08:00",
+   "preview": {
+    "text": "本課程利用六個小時的時間，從最基本的HTML網頁結構開始，透過範例與實戰練習帶您學會爬取網頁文字資料並解析其結構與內容，再運用簡單的資料視覺化與資料分析，帶您實際走一回資料分析的歷程。而下午會進一步介紹檔案的爬蟲、從爬取網頁到爬取網站、模擬人類行為的爬蟲程式，以及現代複雜的網頁設計中，爬蟲程式有可能遭遇的問題。",
+    "author": "",
+    "image": "http://cdn.lnk.pics/1FATA-62540.jpg"
+   }
   },
   {
    "id": "08161a2cc32dbe2f",
@@ -1864,7 +2588,12 @@
    "saved_at": "2017-10-23T23:24:25.000+08:00",
    "collections": [],
    "status": "inbox",
-   "updated_at": "2017-10-23T23:24:25.000+08:00"
+   "updated_at": "2017-10-23T23:24:25.000+08:00",
+   "preview": {
+    "text": "大概兩年前開始，因為我自己製作簡報、寫文章用圖的需要，我開始在電腦玩物陸續研究與分享了許多免費圖庫，而記得那時候寫的第一篇免費圖庫文章，就是：「向量圖庫免費下載！設計師一定要知道的五個專業圖庫 」，向量圖檔是用在設計稿上可隨意放大縮小而不失真的圖檔。",
+    "author": "",
+    "image": "https://image-cdn.learnin.tw/bnextmedia/image/album/2017-10/img-1508485083-46611.png?w=2000&output=webp"
+   }
   },
   {
    "id": "db460efb25a754ac",
@@ -1874,7 +2603,12 @@
    "saved_at": "2017-10-23T23:24:25.000+08:00",
    "collections": [],
    "status": "inbox",
-   "updated_at": "2017-10-23T23:24:25.000+08:00"
+   "updated_at": "2017-10-23T23:24:25.000+08:00",
+   "preview": {
+    "text": "想讓簡報、提案計畫美美的、更有設計感，但不會用電腦繪圖，每次交報告時總覺得「可以做得更好」？\n\n沒關係！你可以免費使用日本 illustAC 裡面的圖庫資料！超過 9 萬張專業設計圖免費下載，趕快分享給需要的朋友們吧 >>>",
+    "author": "經理人月刊MANAGERtoday",
+    "image": "/100064562629407/posts/pfbid022g6fKcvqWKBx2HkxArXgCQEb1K7aqR256KfGZ57JY19ST8ZEoErVnJNxBXJtV8J3l/"
+   }
   },
   {
    "id": "040f3ace45dbf1e7",
@@ -1884,7 +2618,8 @@
    "saved_at": "2017-07-21T09:10:29.000+08:00",
    "collections": [],
    "status": "inbox",
-   "updated_at": "2017-07-21T09:10:29.000+08:00"
+   "updated_at": "2017-07-21T09:10:29.000+08:00",
+   "preview_attempted_at": "2026-12-10T03:51:25.943940+00:00"
   },
   {
    "id": "0b9497a50a59f3de",
@@ -1894,7 +2629,8 @@
    "saved_at": "2017-07-07T12:08:58.000+08:00",
    "collections": [],
    "status": "inbox",
-   "updated_at": "2017-07-07T12:08:58.000+08:00"
+   "updated_at": "2017-07-07T12:08:58.000+08:00",
+   "preview_attempted_at": "2026-12-10T03:51:25.943940+00:00"
   },
   {
    "id": "fee49c92cd685592",
@@ -1904,7 +2640,8 @@
    "saved_at": "2017-07-07T12:08:58.000+08:00",
    "collections": [],
    "status": "inbox",
-   "updated_at": "2017-07-07T12:08:58.000+08:00"
+   "updated_at": "2017-07-07T12:08:58.000+08:00",
+   "preview_attempted_at": "2026-12-10T03:51:25.943940+00:00"
   },
   {
    "id": "870c56d8e8d2ea6e",
@@ -1914,7 +2651,8 @@
    "saved_at": "2017-06-25T22:09:39.000+08:00",
    "collections": [],
    "status": "inbox",
-   "updated_at": "2017-06-25T22:09:39.000+08:00"
+   "updated_at": "2017-06-25T22:09:39.000+08:00",
+   "preview_attempted_at": "2026-12-10T03:51:25.943940+00:00"
   },
   {
    "id": "fb12ecc71eefbd91",
@@ -1924,7 +2662,8 @@
    "saved_at": "2017-06-10T08:43:24.000+08:00",
    "collections": [],
    "status": "inbox",
-   "updated_at": "2017-06-10T08:43:24.000+08:00"
+   "updated_at": "2017-06-10T08:43:24.000+08:00",
+   "preview_attempted_at": "2026-12-10T03:51:25.943940+00:00"
   },
   {
    "id": "20b136089462c272",
@@ -1934,7 +2673,12 @@
    "saved_at": "2017-06-10T08:43:24.000+08:00",
    "collections": [],
    "status": "inbox",
-   "updated_at": "2017-06-10T08:43:24.000+08:00"
+   "updated_at": "2017-06-10T08:43:24.000+08:00",
+   "preview": {
+    "text": "深度好文，適合深夜發...",
+    "author": "Gimi Kao",
+    "image": "/585993433/posts/pfbid02V7WyHHANk4xKAMLK6HbKLdSJHoZP53kNvEEzLLdCA4gqwovHr2878rDt679Sd1BPl/"
+   }
   },
   {
    "id": "d9e8cd25da722a12",
@@ -1944,7 +2688,12 @@
    "saved_at": "2017-06-07T12:16:35.000+08:00",
    "collections": [],
    "status": "inbox",
-   "updated_at": "2017-06-07T12:16:35.000+08:00"
+   "updated_at": "2017-06-07T12:16:35.000+08:00",
+   "preview": {
+    "text": "Find information, resources and relevant links for loveshares.cc. This domain may be for sale.",
+    "author": "",
+    "image": ""
+   }
   },
   {
    "id": "a04e51054c65b072",
@@ -1954,7 +2703,8 @@
    "saved_at": "2017-06-07T12:16:35.000+08:00",
    "collections": [],
    "status": "inbox",
-   "updated_at": "2017-06-07T12:16:35.000+08:00"
+   "updated_at": "2017-06-07T12:16:35.000+08:00",
+   "preview_attempted_at": "2026-12-10T03:51:25.943940+00:00"
   },
   {
    "id": "1947399700051a31",
@@ -1964,7 +2714,12 @@
    "saved_at": "2017-06-01T03:24:37.000+08:00",
    "collections": [],
    "status": "inbox",
-   "updated_at": "2017-06-01T03:24:37.000+08:00"
+   "updated_at": "2017-06-01T03:24:37.000+08:00",
+   "preview": {
+    "text": "Find information, resources and relevant links for loveshares.cc. This domain may be for sale.",
+    "author": "",
+    "image": ""
+   }
   },
   {
    "id": "5c7f9f53af1797c8",
@@ -1974,7 +2729,8 @@
    "saved_at": "2017-04-13T04:08:08.000+08:00",
    "collections": [],
    "status": "inbox",
-   "updated_at": "2017-04-13T04:08:08.000+08:00"
+   "updated_at": "2017-04-13T04:08:08.000+08:00",
+   "preview_attempted_at": "2026-12-10T03:51:25.943940+00:00"
   },
   {
    "id": "7514b5873550490a",
@@ -1984,7 +2740,12 @@
    "saved_at": "2017-03-26T22:14:00.000+08:00",
    "collections": [],
    "status": "inbox",
-   "updated_at": "2017-03-26T22:14:00.000+08:00"
+   "updated_at": "2017-03-26T22:14:00.000+08:00",
+   "preview": {
+    "text": "新年伊始，不如來看看各方達人分享自己的閱讀經驗與解決之道，也許能讓苦於忙碌的你茅塞頓開。",
+    "author": "",
+    "image": "https://bucket-image.inkmaginecms.com/version/social/1/image/2024/05/86ffe911-58f4-40a7-8cf1-dd8f476c327b.jpg"
+   }
   },
   {
    "id": "1e44247b25ee8190",
@@ -1994,7 +2755,8 @@
    "saved_at": "2017-03-19T19:16:10.000+08:00",
    "collections": [],
    "status": "inbox",
-   "updated_at": "2017-03-19T19:16:10.000+08:00"
+   "updated_at": "2017-03-19T19:16:10.000+08:00",
+   "preview_attempted_at": "2026-12-10T03:51:25.943940+00:00"
   },
   {
    "id": "c19708109863ffe6",
@@ -2004,7 +2766,12 @@
    "saved_at": "2017-03-19T19:16:10.000+08:00",
    "collections": [],
    "status": "inbox",
-   "updated_at": "2017-03-19T19:16:10.000+08:00"
+   "updated_at": "2017-03-19T19:16:10.000+08:00",
+   "preview": {
+    "text": "Evil Icons 是一套簡單、乾淨 SVG 圖示，開放原始碼，對於開發者來說只要幾行程式碼就能輕鬆調用，支援 Rails、Sprockets、Node.js、Gulp、Grunt 和 CDN，如果你想要自己稍作修改或重新設計，Evil Icons 還提供 SVG、AI 及 Sketch 圖示格式下載。",
+    "author": "",
+    "image": "https://free.com.tw/wp-content/uploads/2016/12/Evil-Icons2016-12-25_1310.png"
+   }
   },
   {
    "id": "12fab4fec63b0d71",
@@ -2014,7 +2781,12 @@
    "saved_at": "2017-03-01T22:24:41.000+08:00",
    "collections": [],
    "status": "inbox",
-   "updated_at": "2017-03-01T22:24:41.000+08:00"
+   "updated_at": "2017-03-01T22:24:41.000+08:00",
+   "preview": {
+    "text": "真心覺得生活中能活用的小技巧永遠分享不完，直接寫成百科全書可能還收錄不完，只能說有太多神人在發明萬用的生活技巧。今天這一趴的生活大全分享一樣延續前幾篇的高實用性，重複部分就不多提，直接看有哪些新招可以",
+    "author": "",
+    "image": "https://images.gamme.com.tw/news2/2017/84/42/qaCZpKSZlKKbrqQ.jpg"
+   }
   },
   {
    "id": "aeace74634482f65",
@@ -2024,7 +2796,8 @@
    "saved_at": "2017-03-01T22:14:22.000+08:00",
    "collections": [],
    "status": "inbox",
-   "updated_at": "2017-03-01T22:14:22.000+08:00"
+   "updated_at": "2017-03-01T22:14:22.000+08:00",
+   "preview_attempted_at": "2026-12-10T03:51:25.943940+00:00"
   },
   {
    "id": "e5b0bc6e8d088b65",
@@ -2034,7 +2807,8 @@
    "saved_at": "2017-03-01T22:14:22.000+08:00",
    "collections": [],
    "status": "inbox",
-   "updated_at": "2017-03-01T22:14:22.000+08:00"
+   "updated_at": "2017-03-01T22:14:22.000+08:00",
+   "preview_attempted_at": "2026-12-10T03:51:25.943940+00:00"
   },
   {
    "id": "c86864b680bf1916",
@@ -2044,7 +2818,12 @@
    "saved_at": "2016-10-11T09:15:00.000+08:00",
    "collections": [],
    "status": "inbox",
-   "updated_at": "2016-10-11T09:15:00.000+08:00"
+   "updated_at": "2016-10-11T09:15:00.000+08:00",
+   "preview": {
+    "text": "Find information, resources and relevant links for infographics.tw. This domain may be for sale.",
+    "author": "",
+    "image": ""
+   }
   },
   {
    "id": "647c25a4e6c7d63e",
@@ -2054,7 +2833,8 @@
    "saved_at": "2016-08-19T10:25:54.000+08:00",
    "collections": [],
    "status": "inbox",
-   "updated_at": "2016-08-19T10:25:54.000+08:00"
+   "updated_at": "2016-08-19T10:25:54.000+08:00",
+   "preview_attempted_at": "2026-12-10T03:51:25.943940+00:00"
   },
   {
    "id": "e33f5ec1ed7fe56c",
@@ -2064,7 +2844,8 @@
    "saved_at": "2016-08-14T22:07:48.000+08:00",
    "collections": [],
    "status": "inbox",
-   "updated_at": "2016-08-14T22:07:48.000+08:00"
+   "updated_at": "2016-08-14T22:07:48.000+08:00",
+   "preview_attempted_at": "2026-12-10T03:51:25.943940+00:00"
   },
   {
    "id": "1f61ed286915156e",
@@ -2074,7 +2855,8 @@
    "saved_at": "2016-08-14T22:07:48.000+08:00",
    "collections": [],
    "status": "inbox",
-   "updated_at": "2016-08-14T22:07:48.000+08:00"
+   "updated_at": "2016-08-14T22:07:48.000+08:00",
+   "preview_attempted_at": "2026-12-10T03:51:25.943940+00:00"
   },
   {
    "id": "fa82cfa39ea891d2",
@@ -2084,7 +2866,12 @@
    "saved_at": "2016-07-10T00:58:13.000+08:00",
    "collections": [],
    "status": "inbox",
-   "updated_at": "2016-07-10T00:58:13.000+08:00"
+   "updated_at": "2016-07-10T00:58:13.000+08:00",
+   "preview": {
+    "text": "分享各種行動工作技巧、雲端生活應用，善用數位工具改變你我的工作效率與生活品質。",
+    "author": "",
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhpYndHYm6onFjgLVFPUyvTZlPGRxJfDyejWRzseV1-Ku00-J7_c7FzmftmpaHB_6mjpmo_QNZg3Q7Gas0RLeUHeb6c0PztgHnIlucm532tuHV8T-cg2FnvE3SzUEExv7ojfivPzw/w1200-h630-p-k-no-nu/Trello+Manage+Your+Money-00.png"
+   }
   },
   {
    "id": "71e15c650f31ed07",
@@ -2094,7 +2881,8 @@
    "saved_at": "2016-07-10T00:58:13.000+08:00",
    "collections": [],
    "status": "inbox",
-   "updated_at": "2016-07-10T00:58:13.000+08:00"
+   "updated_at": "2016-07-10T00:58:13.000+08:00",
+   "preview_attempted_at": "2026-12-10T03:51:25.943940+00:00"
   },
   {
    "id": "71fbfce2643446b2",
@@ -2104,7 +2892,8 @@
    "saved_at": "2016-07-06T07:56:03.000+08:00",
    "collections": [],
    "status": "inbox",
-   "updated_at": "2016-07-06T07:56:03.000+08:00"
+   "updated_at": "2016-07-06T07:56:03.000+08:00",
+   "preview_attempted_at": "2026-12-10T03:51:25.943940+00:00"
   },
   {
    "id": "66b999801cbd126b",
@@ -2114,7 +2903,12 @@
    "saved_at": "2016-07-06T07:56:03.000+08:00",
    "collections": [],
    "status": "inbox",
-   "updated_at": "2016-07-06T07:56:03.000+08:00"
+   "updated_at": "2016-07-06T07:56:03.000+08:00",
+   "preview": {
+    "text": "根據今年 5 月份審計部的統計，政府自 101 年起，已經花了超過 2.5 億元台幣，共開發了 278 個 App。不過，其中有些 App 開發之後就完全形同孤兒，長達一年沒有更新，或是下載次數只有幾百次，甚至還有些民間做的比政府單位更好的 App 。 這種現象普遍存在政府各單位的 App 上，其中...",
+    "author": "",
+    "image": "https://img.technews.tw/wp-content/uploads/2016/07/05105919/app-development-authority-by-the-government.jpg"
+   }
   },
   {
    "id": "55de76c9e4af6c8f",
@@ -2124,7 +2918,8 @@
    "saved_at": "2015-08-06T10:59:00.000+08:00",
    "collections": [],
    "status": "inbox",
-   "updated_at": "2015-08-06T10:59:00.000+08:00"
+   "updated_at": "2015-08-06T10:59:00.000+08:00",
+   "preview_attempted_at": "2026-12-10T03:51:25.943940+00:00"
   },
   {
    "id": "3047d939ee59de23",
@@ -2134,7 +2929,8 @@
    "saved_at": "2015-08-06T10:59:00.000+08:00",
    "collections": [],
    "status": "inbox",
-   "updated_at": "2015-08-06T10:59:00.000+08:00"
+   "updated_at": "2015-08-06T10:59:00.000+08:00",
+   "preview_attempted_at": "2026-12-10T03:51:25.943940+00:00"
   },
   {
    "id": "9350a79e100e29f9",
@@ -2144,7 +2940,12 @@
    "saved_at": "2015-08-06T10:59:00.000+08:00",
    "collections": [],
    "status": "inbox",
-   "updated_at": "2015-08-06T10:59:00.000+08:00"
+   "updated_at": "2015-08-06T10:59:00.000+08:00",
+   "preview": {
+    "text": "跨國買Apple商品，賺的是價差，除了在官網買還可以怎麼便宜入手？若購買27 吋(3.4GHz)iMac，台灣定價NT$63,900，以現在(2014.09.24)日幣匯率，在日本官網折回台幣可以NT$55,922元購入，可省下近NT$8,000元！現場購買帶回家，電器商場Yodobashi 退8%稅，一樣省下近NT$8,000",
+    "author": "",
+    "image": "https://www.soft4fun.net/wp-content/uploads/2014/09/save.jpg"
+   }
   }
  ]
 }
