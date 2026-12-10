@@ -163,6 +163,7 @@
     <button data-f="all">全部</button>
   </span>
   <button id="sync">重新載入</button>
+  <button id="scanBtn" title="在 GitHub 上檢查外部連結是否失效並重抓預覽（Facebook 貼文需由 Facebook 同步處理）">掃描更新</button>
   <button id="settingsBtn">設定</button>
   <button id="themeBtn" class="ghost" title="切換主題"></button>
   <span id="msg"></span>
@@ -190,7 +191,8 @@
   <label>Repo <input id="ghRepo"></label><br><br>
   <label>同步頻率（分鐘） <input id="syncMin" type="number" min="15" step="15" style="width:72px"></label>
   <span class="muted">預設 60，最快 15</span><br><br>
-  <label>GitHub token（選填，同步變更用） <input id="ghToken" type="password"></label><br><br>
+  <label>GitHub token（選填，同步變更與「掃描更新」用） <input id="ghToken" type="password"></label>
+  <span class="muted">需要此 repo 的 Contents 與 Actions 讀寫權限</span><br><br>
   <button id="saveSettings" class="primary">儲存設定</button>
   <p class="muted" style="margin:8px 0 0">每位使用者設定自己的帳號與資料來源 repo；Facebook 新儲存由各自的同步程式寫入該 repo 的 bookmarks.json，GUI 依同步頻率自動重新載入。</p>
 </div>
@@ -547,6 +549,47 @@ document.querySelectorAll("[data-f]").forEach(b => b.onclick = () => {
 });
 $("#q").oninput = render;
 $("#sync").onclick = load;
+
+// 「掃描更新」: start the scan-bookmarks workflow on GitHub, wait for it, then reload.
+const ghHeaders = () => ({Authorization:"Bearer " + settings.token, Accept:"application/vnd.github+json"});
+const actionsUrl = path => "https://api.github.com/repos/" + settings.owner + "/" + settings.repo + "/actions/workflows/scan-bookmarks.yml" + path;
+async function latestScanRun(){
+  const r = await fetch(actionsUrl("/runs?event=workflow_dispatch&per_page=1&t=" + Date.now()), {headers:ghHeaders()});
+  return r.ok ? ((await r.json()).workflow_runs || [])[0] : null;
+}
+$("#scanBtn").onclick = async () => {
+  const btn = $("#scanBtn");
+  if(!settings.token){
+    $("#msg").textContent = "掃描需要 GitHub token：請到「設定」填入有 Contents 與 Actions 讀寫權限的 token";
+    return;
+  }
+  btn.disabled = true;
+  try{
+    const before = await latestScanRun();
+    const res = await fetch(actionsUrl("/dispatches"), {method:"POST",
+      headers:{...ghHeaders(), "Content-Type":"application/json"}, body:JSON.stringify({ref:"main"})});
+    if(res.status === 403 || res.status === 404){
+      $("#msg").textContent = "無法啟動掃描（" + res.status + "）：token 需要 Actions 讀寫權限，或 repo 還沒有 scan-bookmarks 工作流程";
+      return;
+    }
+    if(!res.ok){ $("#msg").textContent = "無法啟動掃描（" + res.status + "）"; return; }
+    const started = Date.now();
+    while(Date.now() - started < 8 * 60 * 1000){
+      $("#msg").textContent = "掃描中…已 " + Math.round((Date.now() - started) / 1000) + " 秒（檢查外部連結並重抓預覽）";
+      await new Promise(r => setTimeout(r, 8000));
+      const run = await latestScanRun();
+      if(!run || (before && run.id === before.id)) continue;
+      if(run.status !== "completed") continue;
+      if(run.conclusion !== "success"){ $("#msg").textContent = "掃描失敗，請到 GitHub Actions 查看紀錄"; return; }
+      await load();
+      const dead = merged().filter(it => it.link_status === "dead").length;
+      $("#msg").textContent += " · 掃描完成，" + (dead ? dead + " 篇原文可能已失效" : "沒有發現失效連結");
+      return;
+    }
+    $("#msg").textContent = "掃描還在跑，稍後按「重新載入」看結果";
+  }catch(e){ $("#msg").textContent = "掃描失敗：" + e.message; }
+  finally{ btn.disabled = false; }
+};
 
 // --- User profiles: switch accounts by switching data source + token ---
 function getProfiles(){
