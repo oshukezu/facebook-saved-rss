@@ -150,8 +150,9 @@ function download(blob, name){
 async function writeBack(){
   let token = settings.token;
   if(!token){
-    token = prompt("貼上 GitHub token 才能把變更同步回去（只存在這個瀏覽器，取消則只存本地）：");
-    if(!token) return;
+    if(localStorage.getItem("fbsaver-no-token")) return; // user declined before; use Settings to add one later
+    token = prompt("貼上 GitHub token 才能把變更同步回去（只存在這個瀏覽器，取消則只存本地、之後不再提示）：");
+    if(!token){ localStorage.setItem("fbsaver-no-token", "1"); return; }
     settings.token = token = token.trim();
     localStorage.setItem("fbsaver-settings", JSON.stringify(settings));
   }
@@ -303,6 +304,7 @@ $("#saveSettings").onclick = async () => {
   settings.syncMin = Math.max(15, Number($("#syncMin").value) || 60);
   settings.token = $("#ghToken").value.trim();
   localStorage.setItem("fbsaver-settings", JSON.stringify(settings));
+  if(settings.token) localStorage.removeItem("fbsaver-no-token");
   restartTimer(); load();
   if(settings.token){
     try{
