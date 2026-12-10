@@ -18,7 +18,7 @@ function sanitize(name) {
   return (name || "bookmark").replace(/[\\/:*?"<>|#^[\]]/g, " ").replace(/\s+/g, " ").trim().slice(0, 80) || "bookmark";
 }
 function noteBody(it) {
-  const tags = (it.collections || []).map(c => "  - " + c).join("\n");
+  const tags = [...new Set([...(it.collections || []), ...(it.tags || [])])].map(c => "  - " + c).join("\n");
   return "---\ntitle: " + JSON.stringify(it.title) +
     "\nsource: " + it.url +
     "\nsaved_at: " + it.saved_at +
