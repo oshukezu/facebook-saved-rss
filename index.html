@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Facebook Saver</title>
+<style>
+  body{font-family:system-ui,-apple-system,"Noto Sans TC",sans-serif;margin:0;background:#f6f6f4;color:#222}
+  header{position:sticky;top:0;background:#fff;border-bottom:1px solid #ddd;padding:10px 16px;display:flex;gap:8px;flex-wrap:wrap;align-items:center;z-index:2}
+  header b{font-size:18px;margin-right:8px}
+  input[type=search]{flex:1;min-width:160px;padding:7px 10px;border:1px solid #ccc;border-radius:8px}
+  button{padding:6px 12px;border:1px solid #ccc;background:#fff;border-radius:8px;cursor:pointer}
+  button.on{background:#222;color:#fff}
+  main{max-width:860px;margin:0 auto;padding:12px}
+  .item{background:#fff;border:1px solid #e2e2e2;border-radius:12px;padding:12px 14px;margin:10px 0}
+  .item input.title{width:100%;font-size:16px;font-weight:600;border:none;border-bottom:1px dashed transparent;padding:2px 0;background:transparent}
+  .item input.title:focus{outline:none;border-bottom-color:#999}
+  .meta{color:#888;font-size:12px;margin:4px 0 8px}
+  .row{display:flex;gap:6px;flex-wrap:wrap}
+  .row a{padding:6px 12px;border:1px solid #ccc;border-radius:8px;color:#222;text-decoration:none;font-size:14px}
+  .del{color:#b00}
+  #msg{color:#666;font-size:13px}
+</style>
+</head>
+<body>
+<header>
+  <b>Facebook Saver</b>
+  <input type="search" id="q" placeholder="搜尋標題…">
+  <button data-f="inbox" class="on">未處理</button>
+  <button data-f="obsidian">已存 Obsidian</button>
+  <button data-f="deleted">已刪除</button>
+  <button data-f="all">全部</button>
+  <button id="sync">重新載入</button>
+  <span id="msg"></span>
+</header>
+<main id="list"></main>
+<script>
+const DATA_URL = "https://raw.githubusercontent.com/oshukezu/facebook-saved-rss/main/bookmarks.json";
+const API_URL  = "https://api.github.com/repos/oshukezu/facebook-saved-rss/contents/bookmarks.json";
+let items = [], filter = "inbox";
+const overlay = JSON.parse(localStorage.getItem("fbsaver-overlay") || "{}");
+const $ = s => document.querySelector(s);
+
+function saveOverlay(){ localStorage.setItem("fbsaver-overlay", JSON.stringify(overlay)); }
+function merged(){ return items.map(it => ({...it, ...(overlay[it.id]||{})})); }
+
+async function load(){
+  $("#msg").textContent = "載入中…";
+  const r = await fetch(DATA_URL + "?t=" + Date.now());
+  items = (await r.json()).items;
+  $("#msg").textContent = "共 " + items.length + " 篇";
+  render();
+}
+
+function md(it){
+  const tags = (it.collections||[]).map(c => "  - " + c).join("\n");
+  return "---\ntitle: " + JSON.stringify(it.title) +
+    "\nsource: " + it.url +
+    "\nsaved_at: " + it.saved_at +
+    "\ntype: " + (it.type||"") +
+    (tags ? "\ntags:\n" + tags : "") +
+    "\n---\n\n# " + it.title + "\n\n原文：" + it.url + "\n\n## 筆記\n\n";
+}
+function download(it){
+  const name = it.title.replace(/[\\/:*?"<>|#^\[\]]/g," ").trim().slice(0,80) || "bookmark";
+  const a = document.createElement("a");
+  a.href = URL.createObjectURL(new Blob([md(it)], {type:"text/markdown"}));
+  a.download = name + ".md"; a.click(); URL.revokeObjectURL(a.href);
+}
+
+// Optional write-back: a fine-grained GitHub PAT (only this repo, Contents RW)
+// stored only in this browser. With it, edits/deletes/Obsidian marks reach
+// bookmarks.json, which the Obsidian plugin polls. Without it, changes stay local.
+async function writeBack(){
+  let token = localStorage.getItem("fbsaver-token");
+  if(!token){
+    token = prompt("貼上 GitHub token 才能把變更同步回去（只存在這個瀏覽器，取消則只存本地）：");
+    if(!token) return;
+    localStorage.setItem("fbsaver-token", token.trim());
+  }
+  try{
+    const cur = await (await fetch(API_URL, {headers:{Authorization:"Bearer "+token}})).json();
+    const remote = JSON.parse(decodeURIComponent(escape(atob(cur.content.replace(/\n/g,"")))));
+    remote.items = remote.items.map(it => ({...it, ...(overlay[it.id]||{})}));
+    remote.count = remote.items.length;
+    const body = {message:"Update bookmarks from GUI", sha:cur.sha,
+      content:btoa(unescape(encodeURIComponent(JSON.stringify(remote,null,1))))};
+    const res = await fetch(API_URL, {method:"PUT",
+      headers:{Authorization:"Bearer "+token,"Content-Type":"application/json"},
+      body:JSON.stringify(body)});
+    $("#msg").textContent = res.ok ? "已同步回 GitHub" : "同步失敗 " + res.status;
+    if(res.ok){ items = remote.items; }
+  }catch(e){ $("#msg").textContent = "同步失敗：" + e.message; }
+}
+
+function setField(it, patch){
+  overlay[it.id] = {...(overlay[it.id]||{}), ...patch, updated_at:new Date().toISOString()};
+  saveOverlay(); render(); writeBack();
+}
+
+function render(){
+  const q = $("#q").value.trim().toLowerCase();
+  const list = merged().filter(it =>
+    (filter==="all" || it.status===filter) &&
+    (!q || it.title.toLowerCase().includes(q)));
+  $("#list").innerHTML = "";
+  for(const it of list){
+    const div = document.createElement("div"); div.className = "item";
+    const input = document.createElement("input");
+    input.className = "title"; input.value = it.title;
+    input.title = "直接編輯書籤名，離開欄位即儲存";
+    input.onchange = () => setField(it, {title: input.value});
+    const meta = document.createElement("div"); meta.className = "meta";
+    meta.textContent = [it.saved_at?.slice(0,10), it.type, (it.collections||[]).join("、")].filter(Boolean).join(" · ");
+    const row = document.createElement("div"); row.className = "row";
+    const open = document.createElement("a");
+    open.href = it.url; open.target = "_blank"; open.textContent = "開啟原文";
+    const ob = document.createElement("button"); ob.textContent = "存到 Obsidian";
+    ob.onclick = () => setField(it, {status:"obsidian"});
+    const dl = document.createElement("button"); dl.textContent = "匯出 .md";
+    dl.onclick = () => download(it);
+    const del = document.createElement("button");
+    del.textContent = it.status==="deleted" ? "還原" : "刪除";
+    del.className = "del";
+    del.onclick = () => setField(it, {status: it.status==="deleted" ? "inbox" : "deleted"});
+    row.append(open, ob, dl, del);
+    div.append(input, meta, row);
+    $("#list").append(div);
+  }
+  if(!list.length) $("#list").innerHTML = "<p style='color:#888'>這個分類目前沒有項目。</p>";
+}
+document.querySelectorAll("[data-f]").forEach(b => b.onclick = () => {
+  filter = b.dataset.f;
+  document.querySelectorAll("[data-f]").forEach(x => x.classList.toggle("on", x===b));
+  render();
+});
+$("#q").oninput = render;
+$("#sync").onclick = load;
+load();
+</script>
+</body>
+</html>
